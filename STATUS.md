@@ -26,3 +26,14 @@ bash kingdom/tests/run.sh "$PWD/vcmi" /tmp/wog-config07
 1. Zamknąć kartę decyzji i kontrakt grafik. Dokończyć walidację AI, zdolności, klasy i rejestrację artefaktów. Zweryfikować ładowanie nakładki w VCMI.
 2. Zintegrować uprawnienia, transakcje, miasta, pełny zakres umiejętności i kolejkę. Dodać migrację i testy prawdziwych zapisów, AI, PL/EN oraz widoczności mapy.
 3. Przyjąć oryginalne grafiki z licencjami, sprawdzić UI i rozgrywkę z modami. Dopiero po bramkach jeden workflow Intel i DMG, SHA-256 oraz próba na Monterey.
+
+## Pilotaż graficzny Castle
+
+Źródła kontraktu i lokalnego pomiaru są w kingdom/reference07. Odtworzenie z katalogu repozytorium wymaga Python 3, Inkscape oraz checkoutu vcmi 1.7.3. Użyć nowego, pustego katalogu docelowego.
+
+```sh
+python3 -B kingdom/reference07/test_reference.py
+python3 -B kingdom/reference07/build.py vcmi /tmp/VCMI_V07_Asset_References
+```
+
+Potwierdzono 38 rekordów struktur, 165 bazowych eksportów oraz 10 ikon i 30 warstw pilotażowych. Generator układu zachowuje wszystkie stare identyfikatory, dodaje 10 stanów w 6 miejscach, przenosi Silos poza pole Targowiska, sprawdza liczbę i geometrię pól. To propozycja, bez włączenia do klienta. Pomiary LOD i analiza kolizji przeszły na danych syntetycznych. Brak oryginalnych LOD i listy 6 frakcji modowych. 21 pozycji panoramy wymaga odczytu wymiarów, 9 pozycji Akademii ma proponowane 80×68. Nie wykonano pełnego buildu ani finalnych grafik.
