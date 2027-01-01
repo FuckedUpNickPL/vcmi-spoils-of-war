@@ -1,0 +1,20 @@
+name: Extract source kit
+on:
+  push:
+    branches: [enhanced-v0.4]
+    paths: ['.github/workflows/extract-source.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          mkdir -p original-source
+          unzip -o VCMI_1.7.3_Spoils_of_War_Intel_source.zip -d original-source
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add original-source
+          git diff --cached --quiet || git commit -m "Extract original v0.1 source kit"
+          git push origin HEAD:enhanced-v0.4
