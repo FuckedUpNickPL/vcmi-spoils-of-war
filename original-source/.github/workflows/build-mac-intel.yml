@@ -1,0 +1,85 @@
+name: Build VCMI 1.7.3 Spoils of War (Intel Mac)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "12.0"
+      VCMI_PACKAGE_FILE_NAME: "VCMI-1.7.3-Spoils-of-War-Intel"
+      VCMI_PACKAGE_NAME_SUFFIX: "(Spoils of War)"
+      VCMI_PACKAGE_GOLDMASTER: "OFF"
+    steps:
+      - name: Checkout patch repository
+        uses: actions/checkout@v6
+        with:
+          path: patch-repo
+          persist-credentials: false
+
+      - name: Checkout the exact upstream VCMI version
+        uses: actions/checkout@v6
+        with:
+          repository: vcmi/vcmi
+          ref: "1.7.3"
+          path: vcmi
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Select Xcode 16.2
+        run: |
+          set -euo pipefail
+          developer="/Applications/Xcode_16.2.app/Contents/Developer"
+          test -d "$developer"
+          echo "DEVELOPER_DIR=$developer" >> "$GITHUB_ENV"
+          DEVELOPER_DIR="$developer" xcrun clang++ --version
+          test "$(uname -m)" = x86_64
+
+      - name: Apply exact patch and test rules
+        working-directory: vcmi
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse --short=7 HEAD)" = d9c2c7e
+          git apply --check ../patch-repo/spoils-of-war-1.7.3.patch
+          git apply ../patch-repo/spoils-of-war-1.7.3.patch
+          xcrun clang++ -std=c++17 -Wall -Wextra -Werror -Iserver/battles ../patch-repo/tests/test_spoils.cpp -o /tmp/test_spoils
+          /tmp/test_spoils
+
+      - name: Restore official Intel dependencies for 1.7.3
+        working-directory: vcmi
+        shell: bash
+        run: |
+          set -e
+          pipx install conan
+          source CI/install_conan_dependencies.sh dependencies-mac-intel
+          conan profile detect
+          conan install . --output-folder=conan-generated --build=never \
+            --profile=dependencies/conan_profiles/macos-intel \
+            --profile=dependencies/conan_profiles/base/apple-system
+
+      - name: Configure for Intel and Monterey
+        working-directory: vcmi
+        run: |
+          set -euo pipefail
+          cmake --preset macos-conan-ninja-release \
+            -DCMAKE_OSX_ARCHITECTURES=x86_64 -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0
+
+      - name: Compile
+        working-directory: vcmi
+        run: cmake --build --preset macos-conan-ninja-release --parallel 3
+
+      - name: Package
+        working-directory: vcmi/out/build/macos-conan-ninja-release
+        run: cpack -C Release -G DragNDrop -D CPACK_PACKAGE_FILE_NAME=VCMI-1.7.3-Spoils-of-War-Intel
+
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: VCMI-1.7.3-Spoils-of-War-Intel
+          path: vcmi/out/build/macos-conan-ninja-release/*.dmg
+          if-no-files-found: error

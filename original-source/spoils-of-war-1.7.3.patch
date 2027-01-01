@@ -1,0 +1,362 @@
+diff --git a/lib/serializer/ESerializationVersion.h b/lib/serializer/ESerializationVersion.h
+index 3011bf6..2117ebc 100644
+--- a/lib/serializer/ESerializationVersion.h
++++ b/lib/serializer/ESerializationVersion.h
+@@ -64,7 +64,9 @@ enum class ESerializationVersion : int32_t
+ 	BONUS_TRIGGER, // bonus that allows triggered effects in combat
+ 
+ 	RELEASE_170 = HOTA_MAP_STACK_COUNT,
+-	CURRENT = BONUS_TRIGGER,
++	// Private 1.7.3 fork save format: avoid colliding with near-term upstream versions.
++	SPOILS_OF_WAR_173 = 173001,
++	CURRENT = SPOILS_OF_WAR_173,
+ };
+ 
+ static_assert(ESerializationVersion::MINIMAL <= ESerializationVersion::CURRENT, "Invalid serialization version definition!");
+diff --git a/server/CGameHandler.cpp b/server/CGameHandler.cpp
+index cc9c07d..9df3ab6 100644
+--- a/server/CGameHandler.cpp
++++ b/server/CGameHandler.cpp
+@@ -15,6 +15,9 @@
+ #include "ServerNetPackVisitors.h"
+ #include "ServerSpellCastEnvironment.h"
+ #include "battles/BattleProcessor.h"
++#include "battles/SpoilsOfWar.h"
++
++#include <limits>
+ #include "processors/HeroPoolProcessor.h"
+ #include "processors/NewTurnProcessor.h"
+ #include "processors/PlayerMessageProcessor.h"
+@@ -1123,6 +1126,24 @@ void CGameHandler::setOwner(const CGObjectInstance * obj, const PlayerColor owne
+ {
+ 	PlayerColor oldOwner = gameState().getOwner(obj->id);
+ 
++	// Record the captor before changing ownership: the loss check below may
++	// immediately eliminate the previous owner. Retaking any town resets credit.
++	if (oldOwner != owner && dynamic_cast<const CGTownInstance *>(obj))
++	{
++		if (owner.isValidPlayer())
++			spoilsLastConqueror.erase(owner);
++		if (oldOwner.isValidPlayer())
++		{
++			const auto * previous = gameInfo().getPlayerState(oldOwner, false);
++			if (previous && previous->status == EPlayerStatus::INGAME && previous->getTowns().size() == 1)
++			{
++				spoilsLastConqueror.erase(oldOwner);
++				if (owner.isValidPlayer() && gameInfo().getPlayerRelations(oldOwner, owner) == PlayerRelations::ENEMIES)
++					spoilsLastConqueror[oldOwner] = owner;
++			}
++		}
++	}
++
+ 	setObjPropertyID(obj->id, ObjProperty::OWNER, owner);
+ 
+ 	std::set<PlayerColor> playerColors = {owner, oldOwner};
+@@ -3607,6 +3628,63 @@ bool CGameHandler::buildBoat(ObjectInstanceID objid, PlayerColor playerID)
+ 	return true;
+ }
+ 
++void CGameHandler::transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination)
++{
++	if (!loser.isValidPlayer() || !victor.isValidPlayer() || loser == victor || gameState().getMap().battleOnly)
++		return;
++	const auto * losingPlayer = gameInfo().getPlayerState(loser, false);
++	const auto * winningPlayer = gameInfo().getPlayerState(victor, false);
++	if (!losingPlayer || !winningPlayer || losingPlayer->status != EPlayerStatus::INGAME ||
++		winningPlayer->status != EPlayerStatus::INGAME || gameInfo().getPlayerRelations(loser, victor) != PlayerRelations::ENEMIES)
++		return;
++
++	const auto gold = static_cast<std::int64_t>(losingPlayer->resources[EGameResID::GOLD]);
++	const auto winnerGold = static_cast<std::int64_t>(winningPlayer->resources[EGameResID::GOLD]);
++	const auto cap = std::min<std::int64_t>(GameConstants::PLAYER_RESOURCES_CAP, std::numeric_limits<TResource>::max());
++	const auto amount = spoilsOfWar::goldTransfer(gold, winnerGold, cap,
++		elimination ? spoilsOfWar::FULL_TREASURY_BPS : std::min(basisPoints, spoilsOfWar::MAX_BATTLE_BPS));
++	if (amount <= 0)
++		return;
++
++	// Apply both authoritative resource changes before checking scenario conditions.
++	// The regular SetResources overload would recursively check loss conditions.
++	SetResources debit;
++	debit.mode = ChangeValueMode::RELATIVE;
++	debit.player = loser;
++	debit.res[EGameResID::GOLD] = -static_cast<TResource>(amount);
++	sendAndApply(static_cast<CPackForClient &>(debit));
++
++	SetResources credit;
++	credit.mode = ChangeValueMode::RELATIVE;
++	credit.player = victor;
++	credit.res[EGameResID::GOLD] = static_cast<TResource>(amount);
++	sendAndApply(static_cast<CPackForClient &>(credit));
++
++	logGlobal->info("Spoils of War: %d gold, %s -> %s (%s)", amount, loser.toString(), victor.toString(),
++		elimination ? "elimination" : "battle");
++
++	if (winningPlayer->isHuman())
++	{
++		InfoWindow info;
++		info.player = victor;
++		info.text.appendRawString(std::string(elimination ? "Enemy eliminated! Treasury captured: " : "Spoils of war: ") + std::to_string(amount) + " gold.");
++		info.components.emplace_back(ComponentType::RESOURCE, GameResID(EGameResID::GOLD), static_cast<TResource>(amount));
++		sendAndApply(info);
++	}
++}
++
++void CGameHandler::rememberSpoilsHeroLoss(PlayerColor loser, PlayerColor victor)
++{
++	if (!loser.isValidPlayer() || !victor.isValidPlayer() || loser == victor)
++		return;
++	const auto * previous = gameInfo().getPlayerState(loser, false);
++	const auto * recipient = gameInfo().getPlayerState(victor, false);
++	if (previous && recipient && previous->status == EPlayerStatus::INGAME && recipient->status == EPlayerStatus::INGAME &&
++		previous->getTowns().empty() && previous->getHeroes().size() == 1 &&
++		gameInfo().getPlayerRelations(loser, victor) == PlayerRelations::ENEMIES)
++		spoilsLastConqueror[loser] = victor;
++}
++
+ void CGameHandler::checkVictoryLossConditions(const std::set<PlayerColor> & playerColors)
+ {
+ 	for (auto playerColor : playerColors)
+@@ -3649,6 +3727,19 @@ void CGameHandler::checkVictoryLossConditionsForPlayer(PlayerColor player)
+ 
+ 	if (victoryLossCheckResult.victory() || victoryLossCheckResult.loss())
+ 	{
++		// Transfer on actual defeat, never on a scenario victory or unrelated loss.
++		// Standard no-town defeat can happen immediately or after seven days.
++		if (victoryLossCheckResult.loss() && !p->enteredLosingCheatCode &&
++			(gameState().checkForStandardLoss(player) || (p->getTowns().empty() && p->daysWithoutCastle.value_or(0) >= 7)))
++		{
++			const auto it = spoilsLastConqueror.find(player);
++			if (it != spoilsLastConqueror.end())
++			{
++				const auto recipient = it->second;
++				spoilsLastConqueror.erase(it); // consume once
++				transferWarSpoils(player, recipient, spoilsOfWar::FULL_TREASURY_BPS, true);
++			}
++		}
+ 		InfoWindow iw;
+ 		getVictoryLossMessage(player, victoryLossCheckResult, iw);
+ 		sendAndApply(iw);
+diff --git a/server/CGameHandler.h b/server/CGameHandler.h
+index b95ae06..b4e11c3 100644
+--- a/server/CGameHandler.h
++++ b/server/CGameHandler.h
+@@ -63,6 +63,9 @@ class CGameHandler : public Environment, public IGameEventCallback
+ {
+ 	IGameServer & server;
+ 
++	// The player who took an opponent's final town or defeated their final hero.
++	std::map<PlayerColor, PlayerColor> spoilsLastConqueror;
++
+ public:
+ 	std::unique_ptr<HeroPoolProcessor> heroPool;
+ 	std::unique_ptr<BattleProcessor> battles;
+@@ -271,6 +274,11 @@ public:
+ 			h & *statistics;
+ 		}
+ 
++		if (h.hasFeature(Handler::Version::SPOILS_OF_WAR_173))
++			h & spoilsLastConqueror;
++		else if (!h.saving)
++			spoilsLastConqueror.clear();
++
+ 
+ #if SCRIPTING_ENABLED
+ 		JsonNode scriptsState;
+@@ -311,6 +319,10 @@ public:
+ 	void checkVictoryLossConditions(const std::set<PlayerColor> & playerColors);
+ 	void checkVictoryLossConditionsForAll();
+ 
++	// Spoils of War: server-authoritative transfers, without nested victory checks.
++	void transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination);
++	void rememberSpoilsHeroLoss(PlayerColor loser, PlayerColor victor);
++
+ 	vstd::RNG & getRandomGenerator() override;
+ 
+ //#if SCRIPTING_ENABLED
+diff --git a/server/battles/BattleProcessor.cpp b/server/battles/BattleProcessor.cpp
+index 7823aa3..9b71058 100644
+--- a/server/battles/BattleProcessor.cpp
++++ b/server/battles/BattleProcessor.cpp
+@@ -89,6 +89,9 @@ void BattleProcessor::restartBattle(const BattleID & battleID, const CArmedInsta
+ 		assert(lastBattleQuery->belligerents[BattleSide::DEFENDER] == battle->getSideArmy(BattleSide::DEFENDER));
+ 	}
+ 
++	// Replay has no payout: discard the unconfirmed battle's snapshot.
++	resultProcessor->forgetSpoilsRates(battleID);
++
+ 	BattleCancelled bc;
+ 	bc.battleID = battleID;
+ 	gameHandler->sendAndApply(bc);
+@@ -109,6 +112,7 @@ void BattleProcessor::startBattle(const CArmedInstance *army1, const CArmedInsta
+ 
+ 	const auto * battle = gameHandler->gameState().getBattle(battleID);
+ 	assert(battle);
++	resultProcessor->snapshotSpoilsRates(*battle);
+ 	
+ 	//add battle bonuses based from player state only when attacks neutral creatures
+ 	const auto * attackerInfo = gameHandler->gameInfo().getPlayerState(army1->getOwner(), false);
+diff --git a/server/battles/BattleResultProcessor.cpp b/server/battles/BattleResultProcessor.cpp
+index 4a8da26..62b658d 100644
+--- a/server/battles/BattleResultProcessor.cpp
++++ b/server/battles/BattleResultProcessor.cpp
+@@ -9,6 +9,8 @@
+  */
+ #include "StdInc.h"
+ #include "BattleResultProcessor.h"
++#include "SpoilsOfWar.h"
++#include "../../lib/mapObjects/CGHeroInstance.h"
+ #include "battle/BattleInfo.h"
+ 
+ #include "../CGameHandler.h"
+@@ -38,6 +40,51 @@ BattleResultProcessor::BattleResultProcessor(CGameHandler * gameHandler)
+ {
+ }
+ 
++void BattleResultProcessor::snapshotSpoilsRates(const CBattleInfoCallback & battle)
++{
++	BattleSideArray<int> rates{};
++	const auto battleID = battle.getBattle()->getBattleID();
++	if (gameHandler->gameState().getMap().battleOnly)
++		return;
++
++	std::uint64_t bestLevel = 1;
++	std::uint64_t bestArmy = 0;
++	for (const auto & entry : gameHandler->gameState().players)
++	{
++		const auto & player = entry.second;
++		if (player.status != EPlayerStatus::INGAME)
++			continue;
++		for (const auto * hero : player.getHeroes())
++		{
++			if (!hero)
++				continue;
++			bestLevel = std::max(bestLevel, static_cast<std::uint64_t>(hero->level));
++			bestArmy = std::max(bestArmy, static_cast<std::uint64_t>(hero->getArmyStrength()));
++		}
++	}
++
++	for (const auto side : {BattleSide::ATTACKER, BattleSide::DEFENDER})
++	{
++		const auto * army = battle.battleGetArmyObject(side);
++		if (army)
++			bestArmy = std::max(bestArmy, static_cast<std::uint64_t>(army->getArmyStrength()));
++	}
++
++	for (const auto side : {BattleSide::ATTACKER, BattleSide::DEFENDER})
++	{
++		const auto * hero = battle.battleGetFightingHero(side);
++		const auto * army = battle.battleGetArmyObject(side);
++		if (hero && army)
++			rates[side] = spoilsOfWar::battleBasisPoints(hero->level, army->getArmyStrength(), bestLevel, bestArmy);
++	}
++	spoilsRates[battleID] = rates;
++}
++
++void BattleResultProcessor::forgetSpoilsRates(const BattleID & battleID)
++{
++	spoilsRates.erase(battleID);
++}
++
+ CasualtiesAfterBattle::CasualtiesAfterBattle(const CBattleInfoCallback & battle, BattleSide sideInBattle):
+ 	army(battle.battleGetArmyObject(sideInBattle))
+ {
+@@ -594,6 +641,7 @@ void BattleResultProcessor::battleFinalize(const BattleID & battleID, const Batt
+ 	// Remove beaten hero
+ 	if(loserHero)
+ 	{
++		gameHandler->rememberSpoilsHeroLoss(finishingBattle->loser, finishingBattle->victor);
+ 		RemoveObject ro(loserHero->id, finishingBattle->victor);
+ 		gameHandler->sendAndApply(ro);
+ 	}
+@@ -650,9 +698,23 @@ void BattleResultProcessor::battleFinalize(const BattleID & battleID, const Batt
+ 	ended.loser = finishingBattle->loser;
+ 	gameHandler->sendAndApply(ended);
+ 
++	// Pay only once the accepted battle is fully resolved and its UI has closed.
++	// A replay, retreat, surrender or draw never earns a battle payout.
++	if (!finishingBattle->isDraw() && result.result == EBattleResult::NORMAL)
++	{
++		const auto it = spoilsRates.find(battleID);
++		if (it != spoilsRates.end())
++		{
++			const int bps = it->second[CBattleInfoEssentials::otherSide(finishingBattle->winnerSide)];
++			spoilsRates.erase(it);
++			gameHandler->transferWarSpoils(finishingBattle->loser, finishingBattle->victor, bps, false);
++		}
++	}
++
+ 	//handle victory/loss of engaged players
+ 	gameHandler->checkVictoryLossConditions({finishingBattle->loser, finishingBattle->victor});
+ 
++	forgetSpoilsRates(battleID);
+ 	finishingBattles.erase(battleID);
+ 	battleResults.erase(battleID);
+ }
+diff --git a/server/battles/BattleResultProcessor.h b/server/battles/BattleResultProcessor.h
+index 4190ab9..18818b2 100644
+--- a/server/battles/BattleResultProcessor.h
++++ b/server/battles/BattleResultProcessor.h
+@@ -71,11 +71,14 @@ class BattleResultProcessor : boost::noncopyable
+ 
+ 	std::map<BattleID, std::unique_ptr<BattleResult>> battleResults;
+ 	std::map<BattleID, std::unique_ptr<FinishingBattleHelper>> finishingBattles;
++	std::map<BattleID, BattleSideArray<int>> spoilsRates;
+ 
+ public:
+ 	explicit BattleResultProcessor(CGameHandler * gameHandler);
+ 
+ 	bool battleIsEnding(const CBattleInfoCallback & battle) const;
++	void snapshotSpoilsRates(const CBattleInfoCallback & battle);
++	void forgetSpoilsRates(const BattleID & battleID);
+ 
+ 	void setBattleResult(const CBattleInfoCallback & battle, EBattleResult resultType, BattleSide victoriusSide);
+ 	void endBattle(const CBattleInfoCallback & battle); //ends battle
+diff --git a/server/battles/SpoilsOfWar.h b/server/battles/SpoilsOfWar.h
+new file mode 100644
+index 0000000..6a0d1c0
+--- /dev/null
++++ b/server/battles/SpoilsOfWar.h
+@@ -0,0 +1,43 @@
++/*
++ * Spoils of War - original gameplay rules for VCMI 1.7.3.
++ * Compatible with the engine's GNU GPL v2.0 or later license.
++ */
++#pragma once
++
++#include <algorithm>
++#include <cstdint>
++
++namespace spoilsOfWar
++{
++	inline constexpr int MAX_BATTLE_BPS = 1500;  // 15.00%
++	inline constexpr int FULL_TREASURY_BPS = 10000;
++	inline constexpr int HERO_WEIGHT_BPS = 600;  // up to 6.00%
++	inline constexpr int ARMY_WEIGHT_BPS = 900;  // up to 9.00%
++	static_assert(HERO_WEIGHT_BPS + ARMY_WEIGHT_BPS == MAX_BATTLE_BPS);
++	inline constexpr std::uint64_t MIN_LEVEL_BENCHMARK = 5;
++	inline constexpr std::uint64_t MIN_ARMY_BENCHMARK = 5000; // creature AI value
++
++	inline int battleBasisPoints(std::uint64_t level, std::uint64_t army,
++		std::uint64_t bestLevel, std::uint64_t bestArmy)
++	{
++		const auto levelDenominator = std::max(bestLevel, MIN_LEVEL_BENCHMARK) - 1;
++		const auto levelProgress = level > 1 ? level - 1 : 0;
++		const auto armyDenominator = std::max(bestArmy, MIN_ARMY_BENCHMARK);
++		const long double levelRatio = static_cast<long double>(std::min(levelProgress, levelDenominator)) / levelDenominator;
++		const long double armyRatio = static_cast<long double>(std::min(army, armyDenominator)) / armyDenominator;
++		const auto bps = static_cast<int>(levelRatio * HERO_WEIGHT_BPS + armyRatio * ARMY_WEIGHT_BPS);
++		return std::clamp(bps, 0, MAX_BATTLE_BPS);
++	}
++
++	inline std::int64_t goldTransfer(std::int64_t loserGold, std::int64_t winnerGold,
++		std::int64_t cap, int basisPoints)
++	{
++		if (loserGold <= 0 || winnerGold < 0 || cap <= winnerGold || basisPoints <= 0)
++			return 0;
++		const auto bps = std::min(basisPoints, FULL_TREASURY_BPS);
++		// Compute floor(loserGold * bps / 10000) without overflow.
++		const auto proposed = (loserGold / FULL_TREASURY_BPS) * bps
++			+ (loserGold % FULL_TREASURY_BPS) * bps / FULL_TREASURY_BPS;
++		return std::min(proposed, cap - winnerGold);
++	}
++}
