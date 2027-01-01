@@ -1,0 +1,16 @@
+name: Enhanced rules tests
+on:
+  push:
+    branches: [enhanced-v0.4]
+    paths: ['enhanced/**', '.github/workflows/enhanced-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: g++ -std=c++17 -Wall -Wextra -Werror enhanced/test_rules.cpp -o /tmp/enhanced-tests
+      - run: /tmp/enhanced-tests
