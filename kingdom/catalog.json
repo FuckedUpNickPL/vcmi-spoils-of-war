@@ -1,0 +1,449 @@
+{
+  "sets": {
+    "castle": {
+      "id": "castleRegalia",
+      "pl": "Przymierze Niebios",
+      "en": "Covenant of Heaven",
+      "effectsPL": "+50% wskrzeszenia aniołów, +15% HP aniołów, +1 morale armii, +10% obrażeń Zamku.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "seraphCrown",
+          "pl": "Korona Serafinów",
+          "en": "Seraph Crown",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "heavenlySword",
+          "pl": "Miecz Niebios",
+          "en": "Sword of Heaven",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "eternalAmulet",
+          "pl": "Amulet Wiecznego Życia",
+          "en": "Amulet of Eternal Life",
+          "proposedSlot": "NECK"
+        }
+      ]
+    },
+    "rampart": {
+      "id": "rampartRegalia",
+      "pl": "Dziedzictwo Smoków",
+      "en": "Legacy of Dragons",
+      "effectsPL": "+20% HP smoków, +15% ich obrażeń, +1 szybkości Bastionu, +10% obrażeń dystansowych Bastionu.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "emeraldCrown",
+          "pl": "Korona Szmaragdów",
+          "en": "Emerald Crown",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "goldenHeart",
+          "pl": "Serce Złotego Smoka",
+          "en": "Heart of the Golden Dragon",
+          "proposedSlot": "NECK"
+        },
+        {
+          "id": "forestRing",
+          "pl": "Pierścień Pradawnego Lasu",
+          "en": "Ring of the Ancient Forest",
+          "proposedSlot": "RING"
+        }
+      ]
+    },
+    "tower": {
+      "id": "towerRegalia",
+      "pl": "Potęga Tytanów",
+      "en": "Might of Titans",
+      "effectsPL": "+25% obrażeń dystansowych tytanów i władców gromów, +25% pioruna, +10% HP Fortecy, +2 ataku strzelców Fortecy.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "stormCrown",
+          "pl": "Korona Burz",
+          "en": "Crown of Storms",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "lightningSceptre",
+          "pl": "Berło Piorunów",
+          "en": "Sceptre of Lightning",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "titanCore",
+          "pl": "Rdzeń Tytana",
+          "en": "Titan Core",
+          "proposedSlot": "MISC"
+        }
+      ]
+    },
+    "inferno": {
+      "id": "infernoRegalia",
+      "pl": "Władza Otchłani",
+      "en": "Dominion of the Abyss",
+      "effectsPL": "+25% obrażeń diabłów/baronów, +10 pp petryfikacji, +1 szybkości Inferno, +15% odporności na obrażenia ognia.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "hellCrown",
+          "pl": "Korona Piekieł",
+          "en": "Crown of Hell",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "doomBlade",
+          "pl": "Ostrze Zagłady",
+          "en": "Blade of Doom",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "demonHeart",
+          "pl": "Serce Demona",
+          "en": "Demon Heart",
+          "proposedSlot": "MISC"
+        }
+      ]
+    },
+    "necropolis": {
+      "id": "necropolisRegalia",
+      "pl": "Pakt Nieśmiertelności",
+      "en": "Pact of Immortality",
+      "effectsPL": "+15 pp drenażu krwawych smoków, +20% HP smoków Nekropolii, +10% HP pozostałych nieumarłych, +1 szybkości Nekropolii.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "deadCrown",
+          "pl": "Korona Umarłych",
+          "en": "Crown of the Dead",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "eternalBook",
+          "pl": "Księga Wieczności",
+          "en": "Book of Eternity",
+          "proposedSlot": "MISC"
+        },
+        {
+          "id": "soulAmulet",
+          "pl": "Amulet Dusz",
+          "en": "Amulet of Souls",
+          "proposedSlot": "NECK"
+        }
+      ]
+    },
+    "dungeon": {
+      "id": "dungeonRegalia",
+      "pl": "Krew Smoczych Władców",
+      "en": "Blood of the Dragon Lords",
+      "effectsPL": "+2 szybkości smoków, +20% obrażeń smoków, +15% HP smoków, +10% obrażeń Lochu.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "blackCrown",
+          "pl": "Korona Czarnego Smoka",
+          "en": "Crown of the Black Dragon",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "bloodyClaw",
+          "pl": "Krwawy Szpon",
+          "en": "Bloody Claw",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "abyssHeart",
+          "pl": "Serce Otchłani",
+          "en": "Heart of the Abyss",
+          "proposedSlot": "MISC"
+        }
+      ]
+    },
+    "stronghold": {
+      "id": "strongholdRegalia",
+      "pl": "Dziedzictwo Kolosów",
+      "en": "Legacy of Colossi",
+      "effectsPL": "+5 ataku behemotów, +20% HP behemotów, +1 kontratak widmowych, +15% obrażeń fizycznych Twierdzy.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "colossusHelm",
+          "pl": "Hełm Kolosa",
+          "en": "Helm of the Colossus",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "ancestralClaws",
+          "pl": "Szpony Przodków",
+          "en": "Claws of the Ancestors",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "titanBelt",
+          "pl": "Pas Tytanicznej Siły",
+          "en": "Belt of Titanic Strength",
+          "proposedSlot": "MISC"
+        }
+      ]
+    },
+    "fortress": {
+      "id": "fortressRegalia",
+      "pl": "Tajemnica Bagien",
+      "en": "Secret of the Marsh",
+      "effectsPL": "+5 obrony hydry, regeneracja 15% zamiast 10%, +20% HP hydry, +10% redukcji fizycznej Cytadeli.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "hydraCrown",
+          "pl": "Korona Hydry",
+          "en": "Hydra Crown",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "ancientFang",
+          "pl": "Kieł Pradawnej Bestii",
+          "en": "Fang of the Ancient Beast",
+          "proposedSlot": "RIGHT_HAND"
+        },
+        {
+          "id": "marshAmulet",
+          "pl": "Amulet Bagien",
+          "en": "Swamp Amulet",
+          "proposedSlot": "NECK"
+        }
+      ]
+    },
+    "conflux": {
+      "id": "confluxRegalia",
+      "pl": "Wieczny Płomień",
+      "en": "Eternal Flame",
+      "effectsPL": "Odrodzenie 75% zamiast 60%, +20% obrażeń feniksów, +1 szybkości Wrót, +15% HP żywiołaków.",
+      "proposedSlot": "HEAD",
+      "parts": [
+        {
+          "id": "fireCrown",
+          "pl": "Korona Ognia",
+          "en": "Crown of Fire",
+          "proposedSlot": "HEAD"
+        },
+        {
+          "id": "phoenixFeather",
+          "pl": "Pióro Feniksa",
+          "en": "Phoenix Feather",
+          "proposedSlot": "MISC"
+        },
+        {
+          "id": "rebirthCrystal",
+          "pl": "Kryształ Odrodzenia",
+          "en": "Crystal of Rebirth",
+          "proposedSlot": "MISC"
+        }
+      ]
+    },
+    "dragon": {
+      "id": "ancientHeart",
+      "pl": "Serce Pradawnego Smoka",
+      "en": "Heart of the Ancient Dragon",
+      "effectsPL": "+5 A/D, +20% HP, +15% obrażeń fizycznych i magicznych, +2 szybkości, zniżka 20% na pradawne transformacje; zastępuje odpowiednie premie składników.",
+      "proposedSlot": "MISC",
+      "parts": [
+        {
+          "id": "faerieEye",
+          "pl": "Oko Czarodziejskiego",
+          "en": "Eye of the Faerie Dragon",
+          "proposedSlot": "MISC",
+          "effectPL": "+10% obrażeń zaklęć smoków"
+        },
+        {
+          "id": "rustFang",
+          "pl": "Kieł Rdzawego",
+          "en": "Fang of the Rust Dragon",
+          "proposedSlot": "NECK",
+          "effectPL": "+3 ataku"
+        },
+        {
+          "id": "crystalScale",
+          "pl": "Łuska Kryształowego",
+          "en": "Scale of the Crystal Dragon",
+          "proposedSlot": "TORSO",
+          "effectPL": "+10% HP"
+        },
+        {
+          "id": "azureHorn",
+          "pl": "Róg Błękitnego",
+          "en": "Horn of the Azure Dragon",
+          "proposedSlot": "HEAD",
+          "effectPL": "+1 szybkości"
+        }
+      ]
+    }
+  },
+  "specializations": {
+    "marksman": {
+      "pl": "Mistrz Strzelców",
+      "en": "Master of Archers",
+      "skills": [
+        "archery",
+        "offence",
+        "logistics",
+        "leadership"
+      ],
+      "route": "Gelu/Tarnum, strzelcy"
+    },
+    "archmage": {
+      "pl": "Arcymag",
+      "en": "Archmage",
+      "skills": [
+        "wisdom",
+        "intelligence",
+        "sorcery",
+        "airMagic"
+      ],
+      "route": "Dracon, magowie"
+    },
+    "dragons": {
+      "pl": "Władca Smoków",
+      "en": "Dragon Lord",
+      "skills": [
+        "offence",
+        "armorer",
+        "resistance",
+        "fireMagic"
+      ],
+      "route": "Mutare/Mutare Drake"
+    },
+    "sky": {
+      "pl": "Mistrz Niebios",
+      "en": "Master of the Skies",
+      "skills": [
+        "leadership",
+        "offence",
+        "armorer",
+        "wisdom"
+      ],
+      "route": "gryfy/anioły"
+    },
+    "storms": {
+      "pl": "Władca Burz",
+      "en": "Storm Lord",
+      "skills": [
+        "archery",
+        "intelligence",
+        "airMagic",
+        "wisdom"
+      ],
+      "route": "Solmyr, dżiny/magowie/tytani"
+    },
+    "hell": {
+      "pl": "Władca Piekieł",
+      "en": "Lord of Hell",
+      "skills": [
+        "offence",
+        "fireMagic",
+        "sorcery",
+        "armorer"
+      ],
+      "route": "Xeron, diabły/demony"
+    },
+    "dead": {
+      "pl": "Władca Umarłych",
+      "en": "Lord of the Dead",
+      "skills": [
+        "necromancy",
+        "earthMagic",
+        "intelligence",
+        "wisdom"
+      ],
+      "route": "Isra/Vidomina, nieumarli"
+    },
+    "beasts": {
+      "pl": "Mistrz Bestii",
+      "en": "Master of Beasts",
+      "skills": [
+        "offence",
+        "armorer",
+        "logistics",
+        "resistance"
+      ],
+      "route": "Kilgor, behemoty"
+    },
+    "marsh": {
+      "pl": "Władca Bagien",
+      "en": "Lord of the Marsh",
+      "skills": [
+        "armorer",
+        "offence",
+        "resistance",
+        "earthMagic"
+      ],
+      "route": "Adrienne, hydry/wiwerny"
+    },
+    "elements": {
+      "pl": "Władca Żywiołów",
+      "en": "Lord of the Elements",
+      "skills": [
+        "fireMagic",
+        "airMagic",
+        "earthMagic",
+        "wisdom"
+      ],
+      "route": "Luna, żywiołaki/feniksy"
+    }
+  },
+  "upgrades": {
+    "archangel": "supremeArchangel",
+    "goldDragon": "diamondDragon",
+    "titan": "lordOfThunder",
+    "archDevil": "hellBaron",
+    "ghostDragon": "bloodDragon",
+    "blackDragon": "darknessDragon",
+    "ancientBehemoth": "ghostBehemoth",
+    "chaosHydra": "hellHydra",
+    "phoenix": "sacredPhoenix"
+  },
+  "buildings": {
+    "royalPalace": [
+      "Pałac Królewski",
+      "Royal Palace"
+    ],
+    "tradeCenter": [
+      "Centrum Handlowe",
+      "Trade Center"
+    ],
+    "royalBarracks": [
+      "Królewskie Koszary",
+      "Royal Barracks"
+    ],
+    "academy1": [
+      "Akademia I",
+      "Academy I"
+    ],
+    "academy2": [
+      "Akademia II",
+      "Academy II"
+    ],
+    "academy3": [
+      "Akademia III",
+      "Academy III"
+    ],
+    "legendaryDwelling": [
+      "Legendarne Siedlisko",
+      "Legendary Dwelling"
+    ],
+    "dwellingExpansion1": [
+      "Rozbudowa Siedliska I",
+      "Dwelling Expansion I"
+    ],
+    "dwellingExpansion2": [
+      "Rozbudowa Siedliska II",
+      "Dwelling Expansion II"
+    ],
+    "greatCitadel": [
+      "Wielka Cytadela",
+      "Grand Citadel"
+    ]
+  }
+}

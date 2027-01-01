@@ -1,0 +1,423 @@
+{
+  "status": "design parameters; specification takes precedence; not engine config",
+  "units": {
+    "supremeArchangel": {
+      "attack": 40,
+      "defense": 40,
+      "hp": 500,
+      "damageMin": 75,
+      "damageMax": 75,
+      "speed": 18,
+      "gold": 10000,
+      "rareResource": "gems",
+      "rareAmount": 4
+    },
+    "diamondDragon": {
+      "attack": 36,
+      "defense": 36,
+      "hp": 500,
+      "damageMin": 60,
+      "damageMax": 75,
+      "speed": 16,
+      "gold": 9000,
+      "rareResource": "crystal",
+      "rareAmount": 3
+    },
+    "lordOfThunder": {
+      "attack": 32,
+      "defense": 32,
+      "hp": 600,
+      "damageMin": 60,
+      "damageMax": 75,
+      "speed": 12,
+      "gold": 10000,
+      "rareResource": "gems",
+      "rareAmount": 3
+    },
+    "hellBaron": {
+      "attack": 35,
+      "defense": 37,
+      "hp": 450,
+      "damageMin": 45,
+      "damageMax": 60,
+      "speed": 17,
+      "gold": 9000,
+      "rareResource": "mercury",
+      "rareAmount": 3
+    },
+    "bloodDragon": {
+      "attack": 28,
+      "defense": 26,
+      "hp": 500,
+      "damageMin": 38,
+      "damageMax": 75,
+      "speed": 16,
+      "gold": 7000,
+      "rareResource": "mercury",
+      "rareAmount": 2
+    },
+    "darknessDragon": {
+      "attack": 33,
+      "defense": 33,
+      "hp": 600,
+      "damageMin": 60,
+      "damageMax": 75,
+      "speed": 17,
+      "gold": 9500,
+      "rareResource": "sulfur",
+      "rareAmount": 3
+    },
+    "ghostBehemoth": {
+      "attack": 25,
+      "defense": 25,
+      "hp": 600,
+      "damageMin": 45,
+      "damageMax": 75,
+      "speed": 15,
+      "gold": 9000,
+      "rareResource": "crystal",
+      "rareAmount": 2
+    },
+    "hellHydra": {
+      "attack": 25,
+      "defense": 27,
+      "hp": 550,
+      "damageMin": 38,
+      "damageMax": 68,
+      "speed": 11,
+      "gold": 7500,
+      "rareResource": "sulfur",
+      "rareAmount": 2
+    },
+    "sacredPhoenix": {
+      "attack": 28,
+      "defense": 28,
+      "hp": 400,
+      "damageMin": 45,
+      "damageMax": 60,
+      "speed": 21,
+      "gold": 6500,
+      "rareResource": "mercury",
+      "rareAmount": 3
+    }
+  },
+  "buildings": {
+    "royalPalace": {
+      "gold": 40000,
+      "wood": 20,
+      "ore": 20,
+      "rareTotal": 10
+    },
+    "tradeCenter": {
+      "gold": 15000,
+      "wood": 10,
+      "ore": 10,
+      "rareTotal": 0
+    },
+    "royalBarracks": {
+      "gold": 25000,
+      "wood": 15,
+      "ore": 15,
+      "rareTotal": 5
+    },
+    "academy1": {
+      "gold": 7500,
+      "wood": 5,
+      "ore": 5,
+      "rareTotal": 0
+    },
+    "academy2": {
+      "gold": 15000,
+      "wood": 10,
+      "ore": 10,
+      "rareTotal": 5
+    },
+    "academy3": {
+      "gold": 30000,
+      "wood": 15,
+      "ore": 15,
+      "rareTotal": 10
+    },
+    "legendaryDwelling": {
+      "gold": 45000,
+      "wood": 20,
+      "ore": 20,
+      "rareTotal": 20
+    },
+    "dwellingExpansion1": {
+      "gold": 40000,
+      "wood": 15,
+      "ore": 15,
+      "rareTotal": 15
+    },
+    "dwellingExpansion2": {
+      "gold": 75000,
+      "wood": 25,
+      "ore": 25,
+      "rareTotal": 25
+    },
+    "greatCitadel": {
+      "gold": 50000,
+      "wood": 30,
+      "ore": 30,
+      "rareTotal": 10
+    }
+  },
+  "specialization": {
+    "levels": [
+      15,
+      20,
+      25,
+      30,
+      40
+    ],
+    "discountPct": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "requiredExpertSkills": 3
+  },
+  "discounts": {
+    "wand": 0,
+    "dwelling": 10,
+    "set": 30,
+    "cap": 40,
+    "dragonHeart": 20
+  },
+  "academy": {
+    "efficiencyPct": 85,
+    "specialistPct": 95,
+    "feePct": 25
+  },
+  "palaceDailyExtra": 2000,
+  "dragon": {
+    "levels": [
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "crystalPerFiveWeekly": 1,
+    "crystalPlayerCap": 20,
+    "phoenixRebirthPct": 60,
+    "phoenixSetRebirthPct": 75
+  },
+  "skills": {
+    "expertThresholds": [
+      15,
+      25,
+      40
+    ],
+    "luck": {
+      "levels": [
+        1,
+        15,
+        25,
+        40
+      ],
+      "chance": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    "sorcery": {
+      "levels": [
+        1,
+        15,
+        25,
+        40
+      ],
+      "extraCastChance": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "damagePct": [
+        10,
+        20,
+        30
+      ]
+    },
+    "leadership": {
+      "levels": [
+        15,
+        25,
+        40,
+        50,
+        60,
+        70
+      ],
+      "foreignFactions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fearIgnore": [
+        25,
+        50,
+        75
+      ],
+      "negativeMoraleIgnore": [
+        0,
+        0,
+        75
+      ]
+    },
+    "water": {
+      "heal": [
+        2,
+        3,
+        5
+      ],
+      "cleanse": [
+        0,
+        15,
+        25
+      ],
+      "firstHitReduction": [
+        5,
+        10,
+        15
+      ]
+    },
+    "fire": {
+      "burnPct": [
+        10,
+        15,
+        20
+      ],
+      "rounds": [
+        2,
+        2,
+        3
+      ]
+    },
+    "earthResurrection": [
+      5,
+      10,
+      15
+    ],
+    "mysticismDaily": [
+      10,
+      20,
+      30
+    ],
+    "mysticismBattle": [
+      2,
+      3,
+      5
+    ],
+    "intelligenceFreeCast": [
+      5,
+      10,
+      15
+    ],
+    "wisdomDiscount": [
+      5,
+      10,
+      15
+    ],
+    "offenseIgnoreDefense": [
+      5,
+      10,
+      15
+    ],
+    "armorerLuckBonusReduction": [
+      10,
+      20,
+      30
+    ],
+    "archeryRangePenaltyReduction": [
+      25,
+      50,
+      75
+    ],
+    "resistanceCleanse": [
+      15,
+      25,
+      35
+    ],
+    "engineering": {
+      "shots": [
+        2,
+        3,
+        4
+      ],
+      "damageBonus": [
+        25,
+        50,
+        100
+      ],
+      "ballistaHP": [
+        250,
+        500,
+        1000
+      ],
+      "ignoreDefense": [
+        25,
+        50,
+        75
+      ]
+    },
+    "learningXP": [
+      20,
+      40,
+      60
+    ],
+    "learningStatInterval": [
+      10,
+      7,
+      5
+    ],
+    "scholarWeeklyXP": [
+      5000,
+      15000,
+      30000
+    ],
+    "scoutingMovement": [
+      5,
+      10,
+      15
+    ],
+    "pathfindingReduction": [
+      5,
+      10,
+      15
+    ],
+    "logisticsReserve": [
+      50,
+      100,
+      150
+    ],
+    "navigationRetain": [
+      25,
+      50,
+      75
+    ],
+    "diplomacyDiscount": [
+      5,
+      10,
+      15
+    ]
+  },
+  "caps": {
+    "actionsPerStackRound": 2,
+    "heroSpellsPerRound": 2,
+    "manaDiscountPct": 50,
+    "cleansePerStackRound": 1,
+    "battleManaRegenRounds": 10,
+    "tentPercentActions": 5,
+    "fullEconomists": 3
+  }
+}

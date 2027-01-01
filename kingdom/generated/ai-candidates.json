@@ -1,0 +1,47 @@
+{
+  "supremeArchangel": {
+    "original": 26300,
+    "statEstimate": 26300,
+    "needsAbilityCalibration": true
+  },
+  "diamondDragon": {
+    "original": 25500,
+    "statEstimate": 25500,
+    "needsAbilityCalibration": true
+  },
+  "lordOfThunder": {
+    "original": 22500,
+    "statEstimate": 22500,
+    "needsAbilityCalibration": true
+  },
+  "hellBaron": {
+    "original": 25700,
+    "statEstimate": 27259,
+    "needsAbilityCalibration": true
+  },
+  "bloodDragon": {
+    "original": 15000,
+    "statEstimate": 18646,
+    "needsAbilityCalibration": true
+  },
+  "darknessDragon": {
+    "original": 26000,
+    "statEstimate": 27020,
+    "needsAbilityCalibration": true
+  },
+  "ghostBehemoth": {
+    "original": 26000,
+    "statEstimate": 26000,
+    "needsAbilityCalibration": true
+  },
+  "hellHydra": {
+    "original": 17750,
+    "statEstimate": 19076,
+    "needsAbilityCalibration": true
+  },
+  "sacredPhoenix": {
+    "original": 23000,
+    "statEstimate": 23000,
+    "needsAbilityCalibration": true
+  }
+}

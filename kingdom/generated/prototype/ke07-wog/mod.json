@@ -1,0 +1,13 @@
+{
+  "name": "Kingdom Evolution – WoG development overlay",
+  "description": "Incomplete stat simulation. Do not install in live games.",
+  "version": "0.7.0",
+  "author": "Kingdom Evolution",
+  "modType": "Creatures",
+  "depends": [
+    "wake-of-gods.level8units"
+  ],
+  "creatures": [
+    "config/ke07/units"
+  ]
+}

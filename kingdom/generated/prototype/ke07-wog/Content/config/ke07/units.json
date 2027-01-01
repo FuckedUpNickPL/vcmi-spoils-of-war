@@ -1,0 +1,171 @@
+{
+  "wake-of-gods.level8units:supremeArchangel": {
+    "attack": 40,
+    "defense": 40,
+    "hitPoints": 500,
+    "speed": 18,
+    "damage": {
+      "min": 75,
+      "max": 75
+    },
+    "cost": {
+      "gold": 10000,
+      "gems": 4
+    },
+    "aiValue": 26300,
+    "abilities": {
+      "resurrection100hp": {
+        "val": 125
+      }
+    }
+  },
+  "wake-of-gods.level8units:diamondDragon": {
+    "attack": 36,
+    "defense": 36,
+    "hitPoints": 500,
+    "speed": 16,
+    "damage": {
+      "min": 60,
+      "max": 75
+    },
+    "cost": {
+      "gold": 9000,
+      "crystal": 3
+    },
+    "aiValue": 25500,
+    "abilities": {
+      "generateGems": {
+        "val": 0
+      }
+    }
+  },
+  "wake-of-gods.level8units:lordOfThunder": {
+    "attack": 32,
+    "defense": 32,
+    "hitPoints": 600,
+    "speed": 12,
+    "damage": {
+      "min": 60,
+      "max": 75
+    },
+    "cost": {
+      "gold": 10000,
+      "gems": 3
+    },
+    "aiValue": 22500,
+    "abilities": {
+      "ke07Range": {
+        "type": "NO_DISTANCE_PENALTY"
+      }
+    }
+  },
+  "wake-of-gods.level8units:hellBaron": {
+    "attack": 35,
+    "defense": 37,
+    "hitPoints": 450,
+    "speed": 17,
+    "damage": {
+      "min": 45,
+      "max": 60
+    },
+    "cost": {
+      "gold": 9000,
+      "mercury": 3
+    },
+    "aiValue": 27259
+  },
+  "wake-of-gods.level8units:bloodDragon": {
+    "attack": 28,
+    "defense": 26,
+    "hitPoints": 500,
+    "speed": 16,
+    "damage": {
+      "min": 38,
+      "max": 75
+    },
+    "cost": {
+      "gold": 7000,
+      "mercury": 2
+    },
+    "aiValue": 18646,
+    "abilities": {
+      "drainsLife": {
+        "val": 50
+      },
+      "ke07NoReply": {
+        "type": "BLOCKS_RETALIATION"
+      }
+    }
+  },
+  "wake-of-gods.level8units:darknessDragon": {
+    "attack": 33,
+    "defense": 33,
+    "hitPoints": 600,
+    "speed": 17,
+    "damage": {
+      "min": 60,
+      "max": 75
+    },
+    "cost": {
+      "gold": 9500,
+      "sulfur": 3
+    },
+    "aiValue": 27020
+  },
+  "wake-of-gods.level8units:ghostBehemoth": {
+    "attack": 25,
+    "defense": 25,
+    "hitPoints": 600,
+    "speed": 15,
+    "damage": {
+      "min": 45,
+      "max": 75
+    },
+    "cost": {
+      "gold": 9000,
+      "crystal": 2
+    },
+    "aiValue": 26000
+  },
+  "wake-of-gods.level8units:hellHydra": {
+    "attack": 25,
+    "defense": 27,
+    "hitPoints": 550,
+    "speed": 11,
+    "damage": {
+      "min": 38,
+      "max": 68
+    },
+    "cost": {
+      "gold": 7500,
+      "sulfur": 2
+    },
+    "aiValue": 19076,
+    "abilities": {
+      "regenerates": {
+        "val": 0
+      }
+    }
+  },
+  "wake-of-gods.level8units:sacredPhoenix": {
+    "attack": 28,
+    "defense": 28,
+    "hitPoints": 400,
+    "speed": 21,
+    "damage": {
+      "min": 45,
+      "max": 60
+    },
+    "cost": {
+      "gold": 6500,
+      "mercury": 3
+    },
+    "aiValue": 23000,
+    "abilities": {
+      "rebirth": {
+        "val": 60,
+        "subtype": "rebirthSpecial"
+      }
+    }
+  }
+}
