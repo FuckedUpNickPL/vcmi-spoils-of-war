@@ -1,0 +1,74 @@
+name: Build Spoils of War Intel Mac
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/build-mac-intel.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "12.0"
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Extract mod
+        run: unzip -q VCMI_1.7.3_Spoils_of_War_Intel_source.zip -d kit
+
+      - uses: actions/checkout@v6
+        with:
+          repository: vcmi/vcmi
+          ref: "1.7.3"
+          path: vcmi
+          submodules: recursive
+
+      - name: Select Xcode
+        run: |
+          echo "DEVELOPER_DIR=/Applications/Xcode_16.2.app/Contents/Developer" >> "$GITHUB_ENV"
+
+      - name: Apply patch and test
+        working-directory: vcmi
+        run: |
+          git apply --check ../kit/spoils-of-war-1.7.3.patch
+          git apply ../kit/spoils-of-war-1.7.3.patch
+          xcrun clang++ -std=c++17 -Iserver/battles ../kit/tests/test_spoils.cpp -o /tmp/test_spoils
+          /tmp/test_spoils
+
+      - name: Install dependencies
+        working-directory: vcmi
+        run: |
+          pipx install conan
+          source CI/install_conan_dependencies.sh dependencies-mac-intel
+          conan profile detect
+          conan install . --output-folder=conan-generated --build=never \
+            --profile=dependencies/conan_profiles/macos-intel \
+            --profile=dependencies/conan_profiles/base/apple-system
+
+      - name: Configure
+        working-directory: vcmi
+        run: |
+          cmake --preset macos-conan-ninja-release \
+            -DCMAKE_OSX_ARCHITECTURES=x86_64 \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0
+
+      - name: Build
+        working-directory: vcmi
+        run: cmake --build --preset macos-conan-ninja-release --parallel 3
+
+      - name: Package DMG
+        working-directory: vcmi/out/build/macos-conan-ninja-release
+        run: cpack -C Release -G DragNDrop -D CPACK_PACKAGE_FILE_NAME=VCMI-1.7.3-Spoils-of-War-Intel
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VCMI-Spoils-of-War-Intel
+          path: vcmi/out/build/macos-conan-ninja-release/*.dmg
+          if-no-files-found: error
