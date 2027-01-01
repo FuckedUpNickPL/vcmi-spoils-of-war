@@ -16,19 +16,19 @@ int main(){
 }
 
 struct Archive {
- enum class Version { ENHANCED_04 };
+ enum class Version { ENHANCED_04, ENHANCED_06 };
  bool saving, current;
- int data[2], pos;
+ int data[4], pos;
  bool hasFeature(Version) const { return current; }
  void operator&(int &value) {
-  assert(pos<2);
+  assert(pos<4);
   if(saving) data[pos++]=value;
   else value=data[pos++];
  }
 };
 void checkCapture(){
  using namespace enhanced;
- const int gold[]={40000,90000,200000,450000}, rare[]={10,25,60,150}, arts[]={4,4,5,6};
+ const int gold[]={40000,65000,110000,180000}, rare[]={10,20,35,60}, arts[]={4,4,5,6};
  for(int i=0;i<4;i++){
   const auto &t=tiers[i];
   assert((t.dragons==std::array<int,4>{8<<i,6<<i,4<<i,2<<i}));

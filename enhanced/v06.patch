@@ -1,0 +1,635 @@
+diff --git a/Mods/vcmi/Content/config/english.json b/Mods/vcmi/Content/config/english.json
+index a569197..470bbe3 100644
+--- a/Mods/vcmi/Content/config/english.json
++++ b/Mods/vcmi/Content/config/english.json
+@@ -1,12 +1,37 @@
+ {
++	"vcmi.enhanced.gain" : "Spoils of War — victory",
++	"vcmi.enhanced.loss" : "Spoils of War — defeat",
++	"vcmi.enhanced.forfeit" : "Spoils of War — treasury lost",
++	"vcmi.enhanced.defeated" : "\nDefeated hero  ",
++	"vcmi.enhanced.winner" : "\nVictorious hero  ",
++	"vcmi.enhanced.quarter" : "\n25% of the treasury, up to 250,000 gold and 100 of each other resource.",
++	"vcmi.enhanced.limited" : "\nLoot or storage limits reduced the transfer.",
++	"vcmi.enhanced.got" : "\nGold gained  ",
++	"vcmi.enhanced.lost" : "\nGold lost  ",
++	"vcmi.enhanced.rate" : "\nCalculated  ",
++	"vcmi.enhanced.actual" : "   Transferred  ",
++	"vcmi.enhanced.intro" : "{Spoils of War}\nDefeat a hero for up to 10% of enemy gold (max 50,000). Elimination grants 25% of the treasury, up to 250,000 gold and 100 of each other resource.\n\nClassic, Ancient, Chaotic and optional Evolved Utopias have four levels (×1–×8). The first battle locks your choices. Enter !utopia in chat for statistics.",
++	"vcmi.enhanced.basic" : "Choose guards from left to right\nClassic / Ancient / Chaotic",
++	"vcmi.enhanced.all" : "Choose guards from left to right\nClassic / Ancient / Evolved / Chaotic",
++	"vcmi.enhanced.tier" : "\nChoose difficulty multiplier\n×1 Classic / ×2 Hard / ×4 Legendary / ×8 Royal",
++	"vcmi.enhanced.gold" : "\nGold  ",
++	"vcmi.enhanced.material" : "   Rare resource  ",
++	"vcmi.enhanced.arts" : "\nArtifacts  ",
++	"vcmi.enhanced.relics" : "   Min. relics  ",
++	"vcmi.enhanced.attack" : "\nStart battle?",
++	"vcmi.enhanced.unavailable" : "No valid guards fit this budget. Select another type.",
++	"vcmi.enhanced.kind0" : "\nClassic  ",
++	"vcmi.enhanced.level0" : "×1",
++	"vcmi.enhanced.kind1" : "\nAncient  ",
++	"vcmi.enhanced.level1" : "×2",
++	"vcmi.enhanced.kind2" : "\nEvolved  ",
++	"vcmi.enhanced.level2" : "×4",
++	"vcmi.enhanced.kind3" : "\nChaotic  ",
++	"vcmi.enhanced.level3" : "×8",
+ 	"vcmi.enhanced.capture" : "Spoils of War — treasury captured",
+-	"vcmi.enhanced.gain" : "Spoils of War — gained",
+-	"vcmi.enhanced.loss" : "Spoils of War — lost",
+-	"vcmi.enhanced.intro" : "{Spoils of War}\nDefeat a hero to take up to 15% of enemy gold. Eliminate a player to claim their remaining resources up to your storage limit. The first attack locks Utopia difficulty. Enter !utopia in chat for statistics.",
+ 	"vcmi.enhanced.total" : "Dragon Utopias  ",
+ 	"vcmi.enhanced.remaining" : "\nRemaining  ",
+ 	"vcmi.enhanced.legacy" : "\nLegacy save  ",
+-	"vcmi.enhanced.tier" : "Choose by green dragon count.\n8 Classic ×1 / 16 Hard ×2\n32 Legendary ×4 / 64 Royal ×8",
+ 	"vcmi.enhanced.rare" : "Choose a resource",
+ 	"vcmi.enhanced.reward" : "Dragon Utopia captured",
+ 	"vcmi.enhanced.red" : "\nRed  ",
+diff --git a/Mods/vcmi/Content/config/polish.json b/Mods/vcmi/Content/config/polish.json
+index b6dcfa0..82368cd 100644
+--- a/Mods/vcmi/Content/config/polish.json
++++ b/Mods/vcmi/Content/config/polish.json
+@@ -1,12 +1,37 @@
+ {
++	"vcmi.enhanced.gain" : "Łupy wojenne — zwycięstwo",
++	"vcmi.enhanced.loss" : "Łupy wojenne — porażka",
++	"vcmi.enhanced.forfeit" : "Łupy wojenne — utrata skarbca",
++	"vcmi.enhanced.defeated" : "\nPokonany bohater  ",
++	"vcmi.enhanced.winner" : "\nZwycięski bohater  ",
++	"vcmi.enhanced.quarter" : "\nPrzejęcie 25% skarbca, do 250 000 złota i po 100 pozostałych zasobów.",
++	"vcmi.enhanced.limited" : "\nLimit łupów lub pojemność skarbca zmniejszyły transfer.",
++	"vcmi.enhanced.got" : "\nZdobyte złoto  ",
++	"vcmi.enhanced.lost" : "\nUtracone złoto  ",
++	"vcmi.enhanced.rate" : "\nNaliczono  ",
++	"vcmi.enhanced.actual" : "   Przekazano  ",
++	"vcmi.enhanced.intro" : "{Łupy wojenne}\nZwycięstwo nad bohaterem daje do 10% złota (maks. 50 000). Eliminacja daje 25% skarbca, do 250 000 złota i po 100 innych zasobów.\n\nUtopie klasyczne, pradawne, chaotyczne i opcjonalnie ewolucyjne mają cztery poziomy (×1–×8). Pierwsza walka utrwala wybór. Wpisz !utopia na czacie, aby zobaczyć statystyki.",
++	"vcmi.enhanced.basic" : "Wybierz strażników od lewej\nKlasyczna / Pradawna / Chaotyczna",
++	"vcmi.enhanced.all" : "Wybierz strażników od lewej\nKlasyczna / Pradawna / Ewolucyjna / Chaotyczna",
++	"vcmi.enhanced.tier" : "\nWybierz mnożnik trudności\n×1 Klasyczna / ×2 Trudna / ×4 Legendarna / ×8 Królewska",
++	"vcmi.enhanced.gold" : "\nZłoto  ",
++	"vcmi.enhanced.material" : "   Rzadki surowiec  ",
++	"vcmi.enhanced.arts" : "\nArtefakty  ",
++	"vcmi.enhanced.relics" : "   Min. relikty  ",
++	"vcmi.enhanced.attack" : "\nRozpocząć walkę?",
++	"vcmi.enhanced.unavailable" : "Nie można dobrać straży w tym zakresie siły. Wybierz inny wariant.",
++	"vcmi.enhanced.kind0" : "\nKlasyczna  ",
++	"vcmi.enhanced.level0" : "×1",
++	"vcmi.enhanced.kind1" : "\nPradawna  ",
++	"vcmi.enhanced.level1" : "×2",
++	"vcmi.enhanced.kind2" : "\nEwolucyjna  ",
++	"vcmi.enhanced.level2" : "×4",
++	"vcmi.enhanced.kind3" : "\nChaotyczna  ",
++	"vcmi.enhanced.level3" : "×8",
+ 	"vcmi.enhanced.capture" : "Łupy wojenne — przejęto skarbiec",
+-	"vcmi.enhanced.gain" : "Łupy wojenne — zdobyto",
+-	"vcmi.enhanced.loss" : "Łupy wojenne — utracono",
+-	"vcmi.enhanced.intro" : "{Łupy wojenne}\nPo zwycięstwie nad bohaterem przejmujesz do 15% złota, a po eliminacji gracza jego pozostałe zasoby do limitu skarbca. Pierwszy atak ustala trudność Utopii. Wpisz !utopia na czacie, aby zobaczyć statystyki.",
+ 	"vcmi.enhanced.total" : "Smocze Utopie  ",
+ 	"vcmi.enhanced.remaining" : "\nPozostało  ",
+ 	"vcmi.enhanced.legacy" : "\nStarszy zapis  ",
+-	"vcmi.enhanced.tier" : "Wybierz poziom według liczby zielonych smoków.\n8 Klasyczna ×1 / 16 Trudna ×2\n32 Legendarna ×4 / 64 Królewska ×8",
+ 	"vcmi.enhanced.rare" : "Wybierz surowiec",
+ 	"vcmi.enhanced.reward" : "Smocza Utopia zdobyta",
+ 	"vcmi.enhanced.red" : "\nCzerwony  ",
+diff --git a/lib/mapObjects/CRewardableObject.cpp b/lib/mapObjects/CRewardableObject.cpp
+index b97c85f..c2ada51 100644
+--- a/lib/mapObjects/CRewardableObject.cpp
++++ b/lib/mapObjects/CRewardableObject.cpp
+@@ -28,6 +28,7 @@
+ #include "../serializer/JsonSerializeFormat.h"
+ 
+ #include <vstd/RNG.h>
++#include "../CRandomGenerator.h"
+ 
+ VCMI_LIB_NAMESPACE_BEGIN
+ 
+@@ -40,20 +41,115 @@ std::array<CreatureID,4> dragons()
+ 	return {CreatureID(CreatureID::decode("greenDragon")), CreatureID(CreatureID::decode("redDragon")),
+ 		CreatureID(CreatureID::decode("goldDragon")), CreatureID(CreatureID::decode("blackDragon"))};
+ }
++using Army = std::vector<std::pair<CreatureID,int>>;
++using Pool = std::vector<CreatureID>;
++
++Pool evolved()
++{
++	Pool result;
++	for(auto creature : LIBRARY->creh->getDefaultAllowed())
++	{
++		const auto * unit = creature.toCreature();
++		if(enhanced::admitted(unit->getJsonKey()) && unit->getAIValue() > 0)
++			result.push_back(creature);
++	}
++	return result;
++}
++
++Pool ancient()
++{
++	return {CreatureID(CreatureID::decode("fairieDragon")),CreatureID(CreatureID::decode("rustDragon")),
++		CreatureID(CreatureID::decode("crystalDragon")),CreatureID(CreatureID::decode("azureDragon"))};
++}
++
++enhanced::Power power(const Army & army)
++{
++	enhanced::Power value = 0;
++	for(const auto & stack : army)
++		value += enhanced::Power(stack.second) * stack.first.toCreature()->getAIValue();
++	return value;
++}
++
++Army guardsFor(int kind, int tier, int seed, const Pool & extras)
++{
++	auto ids = dragons();
++	Army classic;
++	for(size_t i=0; i<ids.size(); ++i)
++		classic.emplace_back(ids[i], enhanced::tiers.at(tier).dragons[i]);
++	if(kind == 0)
++		return classic;
++	auto candidates = kind == 2 ? extras : ancient();
++	if(kind == 3)
++	{
++		candidates.insert(candidates.end(), ids.begin(), ids.end());
++		candidates.insert(candidates.end(), extras.begin(), extras.end());
++		CRandomGenerator rng(seed);
++		for(int i = static_cast<int>(candidates.size())-1; i>0; --i)
++			std::swap(candidates[i], candidates[rng.nextInt(0,i)]);
++		candidates.resize(4);
++	}
++	std::vector<int> costs;
++	for(auto c : candidates)
++		costs.push_back(c.toCreature()->getAIValue());
++	auto amounts = enhanced::allocate(power(classic), costs);
++	Army army;
++	for(size_t i=0; i<amounts.size(); ++i)
++		if(amounts[i]>0)
++			army.emplace_back(candidates[i], amounts[i]);
++	return army;
++}
++
++std::vector<int> types(const Pool & extras)
++{
++	return extras.empty() ? std::vector<int>{0,1,3} : std::vector<int>{0,1,2,3};
++}
++}
++
++void CRewardableObject::previewUtopia(IGameEventCallback & events, const CGHeroInstance * hero, int tier) const
++{
++	pendingGuards = guardsFor(pendingKind,tier,capture.seed,evolved());
++	if(pendingGuards.empty())
++	{
++		InfoWindow unavailable;
++		unavailable.player = hero->getOwner();
++		unavailable.text.appendTextID("vcmi.enhanced.unavailable");
++		events.showInfoDialog(&unavailable);
++		return;
++	}
++	pendingTier = tier;
++	const auto & reward = enhanced::tiers.at(tier);
++	BlockingDialog dialog(true,false);
++	dialog.player = hero->getOwner();
++	dialog.text.appendTextID("vcmi.enhanced.kind"+std::to_string(pendingKind));
++	dialog.text.appendTextID("vcmi.enhanced.level"+std::to_string(tier));
++	dialog.text.appendRawString("\nAI "+std::to_string(power(pendingGuards)));
++	dialog.text.appendTextID("vcmi.enhanced.gold");
++	dialog.text.appendRawString(std::to_string(reward.gold));
++	dialog.text.appendTextID("vcmi.enhanced.material");
++	dialog.text.appendRawString(std::to_string(reward.rare));
++	dialog.text.appendTextID("vcmi.enhanced.arts");
++	dialog.text.appendRawString(std::to_string(reward.artifacts));
++	dialog.text.appendTextID("vcmi.enhanced.relics");
++	dialog.text.appendRawString(std::to_string(reward.relics));
++	dialog.text.appendTextID("vcmi.enhanced.attack");
++	for(auto stack : pendingGuards)
++		dialog.components.emplace_back(ComponentType::CREATURE, stack.first, stack.second);
++	events.showBlockingDialog(this,&dialog);
+ }
+ 
+ void CRewardableObject::launchUtopia(IGameEventCallback & events, const CGHeroInstance * hero, int choice) const
+ {
+-	if(onceVisitableObjectCleared || capture.tier >= 0 || choice < 0 || choice >= 4)
++	if(onceVisitableObjectCleared || capture.tier >= 0 || choice < 0 || choice >= 4 || pendingKind < 0 || pendingGuards.empty())
+ 		return;
+-	const auto ids = dragons();
+-	events.setObjPropertyValue(id, ObjProperty::UTOPIA_LOCK, choice);
+ 	while(!stacks.empty())
+ 		if(!events.eraseStack(StackLocation(id, stacks.begin()->first), true))
+ 			throw std::runtime_error("Cannot replace Utopia guards");
+-	for(size_t i = 0; i < ids.size(); ++i)
+-		if(!events.insertNewStack(StackLocation(id, getFreeSlot()), ids[i].toCreature(), enhanced::tiers[choice].dragons[i]))
++	for(const auto & stack : pendingGuards)
++		if(!events.insertNewStack(StackLocation(id, getFreeSlot()), stack.first.toCreature(), stack.second))
+ 			throw std::runtime_error("Cannot place Utopia guards");
++	events.setObjPropertyValue(id, ObjProperty::UTOPIA_LOCK, 4*pendingKind+choice);
++	pendingGuards.clear();
++	pendingKind = pendingTier = -1;
+ 	doStartBattle(events, hero);
+ }
+ 
+@@ -134,21 +230,40 @@ void CRewardableObject::onHeroVisit(IGameEventCallback & gameEvents, const CGHer
+ 		const bool human = cb->getPlayerState(player)->isHuman();
+ 		if(capture.tier < 0)
+ 		{
+-			auto ids = dragons();
++			pendingKind = pendingTier = -1;
++			pendingGuards.clear();
++			if(!capture.seed)
++				gameEvents.setObjPropertyValue(id, ObjProperty::UTOPIA_SEED, gameEvents.getRandomGenerator().nextInt(1, 1000000000));
++			const auto extras = evolved();
++			const auto available = types(extras);
+ 			if(!human)
+ 			{
+-				uint64_t base = 0;
+-				for(size_t i = 0; i < ids.size(); ++i)
+-					base += uint64_t(ids[i].toCreature()->getAIValue()) * enhanced::tiers[0].dragons[i];
+-				launchUtopia(gameEvents, hero, enhanced::chooseTier(hero->getArmyStrength(), base));
++				const auto strength = hero->getArmyStrength();
++				CRandomGenerator rng(capture.seed);
++				pendingKind = available.at(rng.nextInt(0,static_cast<int>(available.size())-1));
++				for(int tier = 3; tier >= 0; --tier)
++				{
++					pendingGuards = guardsFor(pendingKind,tier,capture.seed,extras);
++					if(pendingGuards.empty() || strength < uint64_t(power(pendingGuards))*2)
++						continue;
++					launchUtopia(gameEvents,hero,tier);
++					return;
++				}
++				// The adventure AI already chose this visit. Avoid a futile repeat visit.
++				pendingKind = 0;
++				pendingGuards = guardsFor(0,0,capture.seed,extras);
++				launchUtopia(gameEvents,hero,0);
+ 				return;
+ 			}
+-			BlockingDialog dialog(true, true);
++			BlockingDialog dialog(true,true);
+ 			dialog.player = player;
+-			dialog.text.appendTextID("vcmi.enhanced.tier");
+-			for(const auto & tier : enhanced::tiers)
+-				dialog.components.emplace_back(ComponentType::CREATURE, ids[0], tier.dragons[0]);
+-			gameEvents.showBlockingDialog(this, &dialog);
++			dialog.text.appendTextID(extras.empty() ? "vcmi.enhanced.basic" : "vcmi.enhanced.all");
++			dialog.components.emplace_back(ComponentType::CREATURE,dragons().front());
++			dialog.components.emplace_back(ComponentType::CREATURE,ancient().back());
++			if(!extras.empty())
++				dialog.components.emplace_back(ComponentType::CREATURE,extras.front());
++			dialog.components.emplace_back(ComponentType::CREATURE,ancient().front());
++			gameEvents.showBlockingDialog(this,&dialog);
+ 			return;
+ 		}
+ 		if(!isGuarded())
+@@ -233,15 +348,38 @@ void CRewardableObject::doStartBattle(IGameEventCallback & gameEvents, const CGH
+ 
+ void CRewardableObject::blockingDialogAnswered(IGameEventCallback & gameEvents, const CGHeroInstance * hero, int32_t answer) const
+ {
+-	if(ID == Obj::DRAGON_UTOPIA && !onceVisitableObjectCleared && (capture.tier < 0 || !isGuarded()))
++	if(ID == Obj::DRAGON_UTOPIA && !onceVisitableObjectCleared && capture.tier < 0)
+ 	{
+-		if(answer >= 1 && answer <= 4)
++		if(answer <= 0 || answer > 4)
+ 		{
+-			if(capture.tier < 0)
+-				launchUtopia(gameEvents, hero, answer - 1);
+-			else
+-				finishUtopia(gameEvents, hero, answer - 1);
++			pendingKind = pendingTier = -1;
++			pendingGuards.clear();
++			return;
++		}
++		if(pendingKind < 0)
++		{
++			auto available = types(evolved());
++			if(size_t(answer)>available.size())
++				return;
++			pendingKind = available[answer-1];
++			BlockingDialog dialog(true,true);
++			dialog.player = hero->getOwner();
++			dialog.text.appendTextID("vcmi.enhanced.kind"+std::to_string(pendingKind));
++			dialog.text.appendTextID("vcmi.enhanced.tier");
++			for(int i=0;i<4;++i)
++				dialog.components.emplace_back(ComponentType::CREATURE,dragons().front(),1<<i);
++			gameEvents.showBlockingDialog(this,&dialog);
+ 		}
++		else if(pendingTier < 0)
++			previewUtopia(gameEvents,hero,answer-1);
++		else if(answer == 1)
++			launchUtopia(gameEvents,hero,pendingTier);
++		return;
++	}
++	if(ID == Obj::DRAGON_UTOPIA && !onceVisitableObjectCleared && !isGuarded())
++	{
++		if(answer >= 1 && answer <= 4)
++			finishUtopia(gameEvents,hero,answer-1);
+ 		return;
+ 	}
+ 	if(isGuarded())
+@@ -461,8 +599,18 @@ void CRewardableObject::setPropertyDer(ObjProperty what, ObjPropertyID identifie
+ {
+ 	switch (what)
+ 	{
++		case ObjProperty::UTOPIA_SEED:
++			if(!capture.seed)
++				capture.seed = identifier.getNum();
++			break;
+ 		case ObjProperty::UTOPIA_LOCK:
+-			capture.lock(identifier.getNum());
++			if(capture.lock(identifier.getNum()%4))
++			{
++				capture.kind = identifier.getNum()/4;
++				for(const auto & slot : Slots())
++					if(slot.second)
++						initialGuards.emplace_back(slot.second->getCreatureID().toCreature()->getJsonKey(),slot.second->getCount());
++			}
+ 			break;
+ 		case ObjProperty::UTOPIA_CAPTURE:
+ 			capture.claim(identifier.getNum());
+diff --git a/lib/mapObjects/CRewardableObject.h b/lib/mapObjects/CRewardableObject.h
+index 6e8f2b4..a36855e 100644
+--- a/lib/mapObjects/CRewardableObject.h
++++ b/lib/mapObjects/CRewardableObject.h
+@@ -23,6 +23,12 @@ class DLL_LINKAGE CRewardableObject : public CArmedInstance, public Rewardable::
+ protected:
+ 
+ 	enhanced::Capture capture;
++	std::vector<std::pair<std::string,int>> initialGuards;
++	// Server-only state of the current visit. A new visit always starts at type selection.
++	mutable std::vector<std::pair<CreatureID,int>> pendingGuards;
++	mutable int pendingKind = -1;
++	mutable int pendingTier = -1;
++	void previewUtopia(IGameEventCallback &, const CGHeroInstance *, int) const;
+ 	void launchUtopia(IGameEventCallback &, const CGHeroInstance *, int) const;
+ 	void finishUtopia(IGameEventCallback &, const CGHeroInstance *, int) const;
+ 	bool onceVisitableObjectCleared = false;
+@@ -51,6 +57,8 @@ protected:
+ 	/// Returns true if this object is currently guarded
+ 	bool isGuarded() const;
+ public:
++	int guardKind() const { return capture.kind; }
++	int guardTier() const { return capture.tier; }
+ 	int capturedBy() const { return capture.owner; }
+ 	bool cleared() const { return onceVisitableObjectCleared; }
+ 
+@@ -101,6 +109,8 @@ public:
+ 		h & static_cast<Rewardable::Interface&>(*this);
+ 		h & onceVisitableObjectCleared;
+ 		capture.saveFields(h);
++		if(h.hasFeature(Handler::Version::ENHANCED_06))
++			h & initialGuards;
+ 	}
+ };
+ 
+diff --git a/lib/networkPacks/ObjProperty.h b/lib/networkPacks/ObjProperty.h
+index 80081ca..b242f1b 100644
+--- a/lib/networkPacks/ObjProperty.h
++++ b/lib/networkPacks/ObjProperty.h
+@@ -49,7 +49,8 @@ enum class ObjProperty : int8_t
+ 	REWARD_SELECT,
+ 	REWARD_CLEARED,
+ 	UTOPIA_LOCK,
+-	UTOPIA_CAPTURE
++	UTOPIA_CAPTURE,
++	UTOPIA_SEED
+ };
+ 
+ class NumericID : public StaticIdentifier<NumericID>
+diff --git a/lib/serializer/ESerializationVersion.h b/lib/serializer/ESerializationVersion.h
+index 03e4c4c..f0336fc 100644
+--- a/lib/serializer/ESerializationVersion.h
++++ b/lib/serializer/ESerializationVersion.h
+@@ -67,7 +67,8 @@ enum class ESerializationVersion : int32_t
+ 	// Private 1.7.3 fork save format: avoid colliding with near-term upstream versions.
+ 	SPOILS_OF_WAR_173 = 173001,
+ 	ENHANCED_04 = 173002,
+-	CURRENT = ENHANCED_04,
++	ENHANCED_06 = 173003,
++	CURRENT = ENHANCED_06,
+ };
+ 
+ static_assert(ESerializationVersion::MINIMAL <= ESerializationVersion::CURRENT, "Invalid serialization version definition!");
+diff --git a/server/CGameHandler.cpp b/server/CGameHandler.cpp
+index 5014231..229fdd7 100644
+--- a/server/CGameHandler.cpp
++++ b/server/CGameHandler.cpp
+@@ -3637,7 +3637,8 @@ bool CGameHandler::buildBoat(ObjectInstanceID objid, PlayerColor playerID)
+ 	return true;
+ }
+ 
+-void CGameHandler::transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination)
++void CGameHandler::transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination,
++	const std::pair<std::string,int> & defeated, const std::pair<std::string,int> & winner)
+ {
+ 	if (!loser.isValidPlayer() || !victor.isValidPlayer() || loser == victor || gameState().getMap().battleOnly)
+ 		return;
+@@ -3659,12 +3660,16 @@ void CGameHandler::transferWarSpoils(PlayerColor loser, PlayerColor victor, int
+ 	InfoWindow loss;
+ 	loss.player = loser;
+ 	bool transferred = false;
++	bool limited = false;
++	const auto goldBefore = losingPlayer->resources[EGameResID::GOLD];
+ 	for (size_t i = 0; i <= GameResID(EGameResID::GOLD).getNum(); ++i)
+ 	{
+ 		if (!elimination && i != GameResID(EGameResID::GOLD).getNum())
+ 			continue;
+-		const auto amount = spoilsOfWar::goldTransfer(losingPlayer->resources[i], winningPlayer->resources[i], cap,
+-			elimination ? spoilsOfWar::FULL_TREASURY_BPS : std::min(basisPoints, spoilsOfWar::MAX_BATTLE_BPS));
++		const auto loot = spoilsOfWar::quote(losingPlayer->resources[i], winningPlayer->resources[i], cap,
++			basisPoints, elimination, i == GameResID(EGameResID::GOLD).getNum());
++		limited |= loot.limited;
++		const auto amount = loot.amount;
+ 		if (amount <= 0)
+ 			continue;
+ 		transferred = true;
+@@ -3678,16 +3683,39 @@ void CGameHandler::transferWarSpoils(PlayerColor loser, PlayerColor victor, int
+ 	sendAndApply(static_cast<CPackForClient &>(debit));
+ 	sendAndApply(static_cast<CPackForClient &>(credit));
+ 	logGlobal->info("Spoils of War: %s -> %s (%s)", loser.toString(), victor.toString(), elimination ? "elimination" : "battle");
+-	if (winningPlayer->isHuman())
++	auto notify = [&](InfoWindow & window, PlayerColor other, const std::pair<std::string,int> & hero, bool won)
+ 	{
+-		gain.text.appendTextID(elimination ? "vcmi.enhanced.capture" : "vcmi.enhanced.gain");
+-		sendAndApply(gain);
+-	}
+-	if (losingPlayer->isHuman())
+-	{
+-		loss.text.appendTextID("vcmi.enhanced.loss");
+-		sendAndApply(loss);
+-	}
++		window.text.appendTextID(elimination ? (won ? "vcmi.enhanced.capture" : "vcmi.enhanced.forfeit")
++			: (won ? "vcmi.enhanced.gain" : "vcmi.enhanced.loss"));
++		window.components.emplace_back(ComponentType::FLAG, other);
++		if(!elimination && !hero.first.empty())
++		{
++			window.text.appendTextID(won ? "vcmi.enhanced.defeated" : "vcmi.enhanced.winner");
++			window.text.appendTextID(hero.first);
++			if(hero.second >= 0)
++				window.components.emplace_back(ComponentType::HERO_PORTRAIT, HeroTypeID(hero.second));
++		}
++		window.text.appendTextID("vcmi.enhanced." + other.toString());
++		if(elimination)
++			window.text.appendTextID("vcmi.enhanced.quarter");
++		else
++		{
++			const auto paid = credit.res[EGameResID::GOLD];
++			window.text.appendTextID(won ? "vcmi.enhanced.got" : "vcmi.enhanced.lost");
++			window.text.appendRawString(std::to_string(paid));
++			window.text.appendTextID("vcmi.enhanced.rate");
++			window.text.appendRawString(spoilsOfWar::percent(std::min(basisPoints, spoilsOfWar::MAX_BATTLE_BPS)));
++			window.text.appendTextID("vcmi.enhanced.actual");
++			window.text.appendRawString(spoilsOfWar::percent(int64_t(paid)*10000/goldBefore));
++		}
++		if(limited)
++			window.text.appendTextID("vcmi.enhanced.limited");
++		sendAndApply(window);
++	};
++	if(winningPlayer->isHuman())
++		notify(gain, loser, defeated, true);
++	if(losingPlayer->isHuman())
++		notify(loss, victor, winner, false);
+ }
+ 
+ void CGameHandler::rememberSpoilsHeroLoss(PlayerColor loser, PlayerColor victor)
+@@ -3754,7 +3782,7 @@ void CGameHandler::checkVictoryLossConditionsForPlayer(PlayerColor player)
+ 			{
+ 				const auto recipient = it->second;
+ 				spoilsLastConqueror.erase(it); // consume once
+-				transferWarSpoils(player, recipient, spoilsOfWar::FULL_TREASURY_BPS, true);
++				transferWarSpoils(player, recipient, 2500, true);
+ 			}
+ 		}
+ 		InfoWindow iw;
+diff --git a/server/CGameHandler.h b/server/CGameHandler.h
+index b4e11c3..a39a0e0 100644
+--- a/server/CGameHandler.h
++++ b/server/CGameHandler.h
+@@ -320,7 +320,8 @@ public:
+ 	void checkVictoryLossConditionsForAll();
+ 
+ 	// Spoils of War: server-authoritative transfers, without nested victory checks.
+-	void transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination);
++	void transferWarSpoils(PlayerColor loser, PlayerColor victor, int basisPoints, bool elimination,
++	const std::pair<std::string,int> & defeated = {}, const std::pair<std::string,int> & winner = {});
+ 	void rememberSpoilsHeroLoss(PlayerColor loser, PlayerColor victor);
+ 
+ 	vstd::RNG & getRandomGenerator() override;
+diff --git a/server/battles/BattleResultProcessor.cpp b/server/battles/BattleResultProcessor.cpp
+index 62b658d..00e60b4 100644
+--- a/server/battles/BattleResultProcessor.cpp
++++ b/server/battles/BattleResultProcessor.cpp
+@@ -74,6 +74,8 @@ void BattleResultProcessor::snapshotSpoilsRates(const CBattleInfoCallback & batt
+ 	{
+ 		const auto * hero = battle.battleGetFightingHero(side);
+ 		const auto * army = battle.battleGetArmyObject(side);
++		if(hero)
++			spoilsHeroes[battleID][side] = {hero->getNameTextID(), hero->getPortraitSource().getNum()};
+ 		if (hero && army)
+ 			rates[side] = spoilsOfWar::battleBasisPoints(hero->level, army->getArmyStrength(), bestLevel, bestArmy);
+ 	}
+@@ -83,6 +85,7 @@ void BattleResultProcessor::snapshotSpoilsRates(const CBattleInfoCallback & batt
+ void BattleResultProcessor::forgetSpoilsRates(const BattleID & battleID)
+ {
+ 	spoilsRates.erase(battleID);
++	spoilsHeroes.erase(battleID);
+ }
+ 
+ CasualtiesAfterBattle::CasualtiesAfterBattle(const CBattleInfoCallback & battle, BattleSide sideInBattle):
+@@ -707,7 +710,9 @@ void BattleResultProcessor::battleFinalize(const BattleID & battleID, const Batt
+ 		{
+ 			const int bps = it->second[CBattleInfoEssentials::otherSide(finishingBattle->winnerSide)];
+ 			spoilsRates.erase(it);
+-			gameHandler->transferWarSpoils(finishingBattle->loser, finishingBattle->victor, bps, false);
++			gameHandler->transferWarSpoils(finishingBattle->loser, finishingBattle->victor, bps, false,
++				spoilsHeroes[battleID][CBattleInfoEssentials::otherSide(finishingBattle->winnerSide)],
++				spoilsHeroes[battleID][finishingBattle->winnerSide]);
+ 		}
+ 	}
+ 
+diff --git a/server/battles/BattleResultProcessor.h b/server/battles/BattleResultProcessor.h
+index 18818b2..332332b 100644
+--- a/server/battles/BattleResultProcessor.h
++++ b/server/battles/BattleResultProcessor.h
+@@ -72,6 +72,7 @@ class BattleResultProcessor : boost::noncopyable
+ 	std::map<BattleID, std::unique_ptr<BattleResult>> battleResults;
+ 	std::map<BattleID, std::unique_ptr<FinishingBattleHelper>> finishingBattles;
+ 	std::map<BattleID, BattleSideArray<int>> spoilsRates;
++	std::map<BattleID, BattleSideArray<std::pair<std::string,int>>> spoilsHeroes;
+ 
+ public:
+ 	explicit BattleResultProcessor(CGameHandler * gameHandler);
+diff --git a/server/battles/SpoilsOfWar.h b/server/battles/SpoilsOfWar.h
+index 6a0d1c0..dbe611e 100644
+--- a/server/battles/SpoilsOfWar.h
++++ b/server/battles/SpoilsOfWar.h
+@@ -7,12 +7,13 @@
+ #include <algorithm>
+ #include <cstdint>
+ 
++#include <string>
+ namespace spoilsOfWar
+ {
+-	inline constexpr int MAX_BATTLE_BPS = 1500;  // 15.00%
++	inline constexpr int MAX_BATTLE_BPS = 1000;  // 10.00%
+ 	inline constexpr int FULL_TREASURY_BPS = 10000;
+-	inline constexpr int HERO_WEIGHT_BPS = 600;  // up to 6.00%
+-	inline constexpr int ARMY_WEIGHT_BPS = 900;  // up to 9.00%
++	inline constexpr int HERO_WEIGHT_BPS = 400;  // up to 4.00%
++	inline constexpr int ARMY_WEIGHT_BPS = 600;  // up to 6.00%
+ 	static_assert(HERO_WEIGHT_BPS + ARMY_WEIGHT_BPS == MAX_BATTLE_BPS);
+ 	inline constexpr std::uint64_t MIN_LEVEL_BENCHMARK = 5;
+ 	inline constexpr std::uint64_t MIN_ARMY_BENCHMARK = 5000; // creature AI value
+@@ -40,4 +41,19 @@ namespace spoilsOfWar
+ 			+ (loserGold % FULL_TREASURY_BPS) * bps / FULL_TREASURY_BPS;
+ 		return std::min(proposed, cap - winnerGold);
+ 	}
++	struct Loot { std::int64_t amount; bool limited; };
++	inline Loot quote(std::int64_t available, std::int64_t held, std::int64_t capacity, int rate, bool elimination, bool gold)
++	{
++		if(!gold && !elimination)
++			return {0,false};
++		const auto gross = goldTransfer(available, 0, INT64_MAX, elimination ? 2500 : std::min(rate, MAX_BATTLE_BPS));
++		const std::int64_t limit = elimination ? (gold ? 250000 : 100) : 50000;
++		const auto room = held < 0 || held >= capacity ? 0 : capacity - held;
++		const auto paid = std::min({gross, limit, room});
++		return {paid, paid < gross};
++	}
++	inline std::string percent(int points)
++	{
++		return std::to_string(points/100) + "." + std::to_string(points/10%10) + std::to_string(points%10) + "%";
++	}
+ }
+diff --git a/server/processors/PlayerMessageProcessor.cpp b/server/processors/PlayerMessageProcessor.cpp
+index 7565e29..5e173a6 100644
+--- a/server/processors/PlayerMessageProcessor.cpp
++++ b/server/processors/PlayerMessageProcessor.cpp
+@@ -51,6 +51,7 @@ void PlayerMessageProcessor::playerMessage(PlayerColor player, const std::string
+ 	{
+ 		std::map<int,int> counts;
+ 		int total = 0, remaining = 0;
++		std::array<int,4> kinds{}, tiers{};
+ 		for(const auto * bank : gameHandler->gameState().getMap().getObjects<CRewardableObject>())
+ 			if(bank->ID == Obj::DRAGON_UTOPIA)
+ 			{
+@@ -58,7 +59,13 @@ void PlayerMessageProcessor::playerMessage(PlayerColor player, const std::string
+ 				if(!bank->cleared())
+ 					++remaining;
+ 				else
++				{
+ 					++counts[bank->capturedBy()];
++					if(bank->guardKind() >= 0)
++						++kinds.at(bank->guardKind());
++					if(bank->guardTier() >= 0)
++						++tiers.at(bank->guardTier());
++				}
+ 			}
+ 		InfoWindow info;
+ 		info.player = player;
+@@ -76,6 +83,14 @@ void PlayerMessageProcessor::playerMessage(PlayerColor player, const std::string
+ 			info.text.appendTextID("vcmi.enhanced.legacy");
+ 			info.text.appendRawString(std::to_string(counts[-1]));
+ 		}
++		for(int i=0;i<4;++i)
++		{
++			info.text.appendTextID("vcmi.enhanced.kind"+std::to_string(i));
++			info.text.appendRawString(std::to_string(kinds[i]));
++		}
++		info.text.appendRawString("\n");
++		for(int i=0;i<4;++i)
++			info.text.appendRawString("  ×"+std::to_string(1<<i)+"  "+std::to_string(tiers[i]));
+ 		gameHandler->sendAndApply(info);
+ 		return;
+ 	}

@@ -1,8 +1,8 @@
-name: Enhanced v0.4 Intel
+name: Enhanced v0.6 Intel
 on:
   workflow_dispatch:
   push:
-    branches: [enhanced-v0.4]
+    branches: [enhanced-v0.6]
     paths: ['enhanced/**', '.github/workflows/enhanced-mac.yml']
 permissions:
   contents: read
@@ -60,13 +60,13 @@ jobs:
 
       - name: Package DMG
         working-directory: vcmi/out/build/macos-conan-ninja-release
-        run: cpack -C Release -G DragNDrop -D CPACK_PACKAGE_FILE_NAME=VCMI-1.7.3-Enhanced-v0.4-Intel
+        run: cpack -C Release -G DragNDrop -D CPACK_PACKAGE_FILE_NAME=VCMI-1.7.3-Enhanced-v0.6-Intel
 
       - name: Check packaged Intel executables
         working-directory: vcmi/out/build/macos-conan-ninja-release
         run: |
           mount=$(mktemp -d)
-          hdiutil attach VCMI-1.7.3-Enhanced-v0.4-Intel.dmg -readonly -nobrowse -mountpoint "$mount"
+          hdiutil attach VCMI-1.7.3-Enhanced-v0.6-Intel.dmg -readonly -nobrowse -mountpoint "$mount"
           trap 'hdiutil detach "$mount"' EXIT
           count=0
           while IFS= read -r -d '' exe; do
@@ -77,10 +77,14 @@ jobs:
               count=$((count+1))
             fi
           done < <(find "$mount" -type f -path '*/Contents/MacOS/*' -print0)
-          test "$count" -gt 0
+          test "$count" -ge 4
+          for name in vcmiclient vcmiserver vcmieditor vcmilauncher; do
+            test -x "$mount/VCMI.app/Contents/MacOS/$name"
+          done
+          shasum -a 256 VCMI-1.7.3-Enhanced-v0.6-Intel.dmg
 
       - uses: actions/upload-artifact@v4
         with:
-          name: VCMI-1.7.3-Enhanced-v0.4-Intel
-          path: vcmi/out/build/macos-conan-ninja-release/VCMI-1.7.3-Enhanced-v0.4-Intel.dmg
+          name: VCMI-1.7.3-Enhanced-v0.6-Intel
+          path: vcmi/out/build/macos-conan-ninja-release/VCMI-1.7.3-Enhanced-v0.6-Intel.dmg
           if-no-files-found: error
