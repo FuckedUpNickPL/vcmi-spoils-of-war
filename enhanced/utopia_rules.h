@@ -15,3 +15,32 @@ constexpr int transferable(int available,int balance,int cap) {
  return available<=0 || balance>=cap ? 0 : (available<cap-balance?available:cap-balance);
 }
 }
+
+namespace enhanced {
+constexpr int chooseTier(unsigned long long strength, unsigned long long base) {
+ int tier = 0;
+ while(base && tier < 3 && strength / base >= (4ULL << tier))
+  ++tier;
+ return tier;
+}
+struct Capture {
+ int tier = -1;
+ int owner = -1;
+ bool lock(int choice) {
+  if(tier != -1 || choice < 0 || choice >= 4 || owner >= 0) return false;
+  tier = choice;
+  return true;
+ }
+ bool claim(int color) {
+  if(owner >= 0 || tier < 0 || color < 0 || color >= 8) return false;
+  owner = color;
+  return true;
+ }
+ template<class Handler> void saveFields(Handler &h) {
+  if(h.hasFeature(Handler::Version::ENHANCED_04)) {
+   h & tier;
+   h & owner;
+  } else if(!h.saving) *this = {};
+ }
+};
+}
