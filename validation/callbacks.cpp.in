@@ -1,3 +1,4 @@
+#include <random>
 #include "SpoilsOfWar.h"
 #include "utopia_rules.h"
 #include <cassert>
@@ -15,8 +16,10 @@ namespace GameConstants { constexpr int PLAYER_RESOURCES_CAP=1000000; }
 enum class EPlayerStatus { INGAME };
 enum class PlayerRelations { ENEMIES };
 enum class ChangeValueMode { RELATIVE };
-enum class ComponentType { RESOURCE, ARTIFACT, CREATURE };
+enum class ComponentType { RESOURCE, ARTIFACT, CREATURE, FLAG, HERO_PORTRAIT };
+using HeroTypeID=int;
 struct PlayerColor {
+ operator int()const{return n;}
  int n=0;
  bool isValidPlayer()const{return n>=0 && n<8;}
  bool operator==(PlayerColor o)const{return n==o.n;}
@@ -38,7 +41,7 @@ struct Player {
  ResourceSet resources{};
  EPlayerStatus status=EPlayerStatus::INGAME;
 };
-struct Text {string key; void appendTextID(string s){key=s;}};
+struct Text {string key; void appendTextID(string s){key+=s;} void appendRawString(string s){key+=s;}};
 struct Component {
  int id,qty;
  Component(ComponentType,int i,int q=1):id(i),qty(q){}
@@ -59,17 +62,17 @@ struct CGameHandler {
  PlayerRelations getPlayerRelations(PlayerColor,PlayerColor){return PlayerRelations::ENEMIES;}
  void sendAndApply(InfoWindow w){notices.push_back(w);}
  void sendAndApply(CPackForClient &p){for(int i=0;i<8;i++)players[p.player.n].resources[i]+=p.res[i];}
- void transferWarSpoils(PlayerColor,PlayerColor,int,bool);
+ void transferWarSpoils(PlayerColor,PlayerColor,int,bool,const pair<string,int>& = {},const pair<string,int>& = {});
  bool isAllowed(int art){return art!=0;}
 };
 enum class Obj {DRAGON_UTOPIA};
-enum class ObjProperty {UTOPIA_LOCK,UTOPIA_CAPTURE};
+enum class ObjProperty {UTOPIA_SEED,UTOPIA_LOCK,UTOPIA_CAPTURE};
 enum class EArtifactClass {ART_RELIC, OTHER};
 enum class ArtifactPosition {FIRST_AVAILABLE};
 struct CGHeroInstance {
  int id=2;
  PlayerColor getOwner()const{return {1};}
- int getArmyStrength()const{return 50000;}
+ int getArmyStrength()const{return 5000000;}
 };
 struct ArtifactID {
  int id;
@@ -78,7 +81,42 @@ struct ArtifactID {
  const ArtifactID* toArtifact()const{return this;}
  bool canBePutAt(const CGHeroInstance*)const{return true;}
 };
+struct CreatureID {
+ int id;
+ operator int() const {return id;}
+ const CreatureID* toCreature()const{return this;}
+ int getAIValue()const{
+  const int values[]={4872,4702,8613,8721,19580,26433,39338,78845,15000,26000,25500};
+  return values[id];
+ }
+ string getJsonKey()const{
+  string names[]={"bloodDragon","darknessDragon","diamondDragon"};
+  return "wake-of-gods.level8units:"+names[id-8];
+ }
+ static int decode(string name){
+  vector<string> keys={"fairieDragon","rustDragon","crystalDragon","azureDragon"};
+  auto it=find(keys.begin(),keys.end(),name);
+  assert(it!=keys.end());
+  return int(it-keys.begin())+4;
+ }
+ explicit CreatureID(int i=-1):id(i){}
+};
+array<CreatureID,4> dragons(){return {CreatureID(0),CreatureID(1),CreatureID(2),CreatureID(3)};}
+using Dragon=CreatureID;
+struct Creatures {
+ bool installed=false;
+ vector<CreatureID> getDefaultAllowed(){
+  if(!installed)return {};
+  return {CreatureID(8),CreatureID(9),CreatureID(10)};
+ }
+} registry;
+struct CRandomGenerator {
+ std::minstd_rand state;
+ CRandomGenerator(int seed):state(seed){}
+ int nextInt(int lo,int hi){return std::uniform_int_distribution<int>(lo,hi)(state);}
+};
 struct Handler {
+ Creatures *creh=&registry;
  set<ArtifactID> getDefaultAllowed(){
   set<ArtifactID> s;
   for(int i=0;i<12;i++)s.insert({i,i<5?EArtifactClass::ART_RELIC:EArtifactClass::OTHER});
@@ -88,12 +126,6 @@ struct Handler {
  Handler* arth=this;
 } library;
 auto LIBRARY=&library;
-struct Dragon {
- int getAIValue()const{return 100;}
- const Dragon* toCreature()const{return this;}
- operator int()const{return 1;}
-};
-array<Dragon,4> dragons(){return {};}
 struct BlockingDialog: InfoWindow {BlockingDialog(bool,bool){}};
 struct ChangeObjectVisitors {enum {VISITOR_SCOUTED};ChangeObjectVisitors(int,int,int){}};
 namespace Rewardable {enum class EEventType {EVENT_GUARDED};}
@@ -104,6 +136,9 @@ struct CRewardableObject {
  Obj ID=Obj::DRAGON_UTOPIA;
  int id=1;
  enhanced::Capture capture;
+ mutable int pendingKind=-1,pendingTier=-1;
+ mutable vector<pair<CreatureID,int>> pendingGuards;
+ void previewUtopia(IGameEventCallback&,const CGHeroInstance*,int) const;
  bool onceVisitableObjectCleared=false;
  map<int,int> stacks{{0,3}};
  bool isGuarded()const{return !stacks.empty();}
@@ -130,7 +165,8 @@ struct IGameEventCallback {
  void showInfoDialog(InfoWindow*){}
  void sendAndApply(ChangeObjectVisitors&){}
  void setObjPropertyValue(int,ObjProperty prop,int x){
-  if(prop==ObjProperty::UTOPIA_LOCK)assert(bank.capture.lock(x));
+  if(prop==ObjProperty::UTOPIA_SEED)bank.capture.seed=x;
+  else if(prop==ObjProperty::UTOPIA_LOCK){assert(bank.capture.lock(x%4));bank.capture.kind=x/4;}
   else assert(bank.capture.claim(x));
  }
  bool eraseStack(StackLocation sl,bool){return bank.stacks.erase(sl.slot);}
@@ -142,23 +178,63 @@ struct IGameEventCallback {
  }
  bool giveHeroNewArtifact(const CGHeroInstance*,ArtifactID a,ArtifactPosition){arts.push_back(a.id);return true;}
 };
+namespace {
+using Army=vector<pair<CreatureID,int>>;
+Army guardsFor(int,int,int,const vector<CreatureID>&);
+}
 int main(){
- CGameHandler g;
- auto &a=g.players[0].resources, &b=g.players[1].resources;
- a.fill(100); b[2]=999998;
- g.transferWarSpoils({0},{1},9999,false);
- assert(a[6]==85 && b[6]==15 && a[0]==100 && g.notices.size()==2);
- assert(g.notices[0].player.n==1 && g.notices[1].player.n==0);
- assert(g.notices[0].components.at(0).qty==15 && g.notices[1].components.at(0).qty==15);
- g.players[1].human=false;
- g.transferWarSpoils({0},{1},0,true);
- assert(g.notices.size()==3 && g.notices.back().text.key=="vcmi.enhanced.loss");
- assert(g.notices.back().components.size()==7);
- for(int i=0;i<7;i++)assert(b[i]==(i==2?1000000:100) && a[i]==(i==2?98:0));
- assert(a[7]==100 && !b[7]);
- g.transferWarSpoils({0},{1},0,true);
- assert(g.notices.size()==3);
- for(bool human:{true,false})for(int level=0;level<4;level++)for(int pick=0;pick<4;pick++){
+ registry.installed=true;
+ for(int kind=0;kind<4;++kind)for(int tier=0;tier<4;++tier){
+  auto list=guardsFor(kind,tier,42,registry.getDefaultAllowed());
+  long long power=0;
+  cout<<kind<<" x"<<(1<<tier)<<" ";
+  for(auto stack:list){
+   cout<<int(stack.first)<<"="<<stack.second<<" ";
+   power+=stack.second*stack.first.getAIValue();
+  }
+  cout<<power<<"\n";
+ }
+ for(int seed=1;seed<=2000;++seed)for(int tier=0;tier<4;++tier){
+  registry.installed=seed%2;
+  auto list=guardsFor(3,tier,seed,registry.getDefaultAllowed());
+  assert(list==guardsFor(3,tier,seed,registry.getDefaultAllowed()));
+  set<int> ids;
+  long long power=0;
+  for(auto stack:list){
+   assert(stack.second>0 && ids.insert(stack.first).second);
+   assert(registry.installed || int(stack.first)<8);
+   power+=stack.second*stack.first.getAIValue();
+  }
+  long long budget=119082LL<<tier;
+  assert(power>=budget*8/10 && power<=budget*11/10);
+ }
+ cout<<"PASS: 8000 chaotic rosters\n";
+ for(bool loser:{false,true})for(bool winner:{false,true}){
+  CGameHandler g;
+  auto &a=g.players[0].resources, &b=g.players[1].resources;
+  g.players[0].human=loser;g.players[1].human=winner;
+  a.fill(801);a[6]=1000000;b[2]=999998;
+  g.transferWarSpoils({0},{1},840,false,{"hero.defeated",23},{"hero.winner",42});
+  assert(a[6]==950000 && b[6]==50000 && a[0]==801);
+  assert(int(g.notices.size())==int(loser)+int(winner));
+  for(auto &w:g.notices){
+   assert(w.components.at(0).qty==50000);
+   assert(w.components.at(1).id==1-w.player.n);
+   assert(w.components.at(2).id==(w.player.n?23:42));
+   assert(w.text.key.find(w.player.n?"hero.defeated":"hero.winner")!=string::npos);
+   for(auto value:{"8.40%","5.00%","vcmi.enhanced.limited"})assert(w.text.key.find(value)!=string::npos);
+  }
+  g.notices.clear();
+  g.transferWarSpoils({0},{1},0,true);
+  assert(a[6]==712500 && b[6]==287500);
+  for(int i=0;i<6;i++)assert(b[i]==(i==2?1000000:100) && a[i]==(i==2?799:701));
+  for(auto &w:g.notices)assert(w.components.size()==8 && w.text.key.find("quarter")!=string::npos);
+  assert(a[7]==801 && !b[7]);
+ }
+ int checks=0;
+ for(bool installed:{false,true})for(bool human:{true,false})for(int level=0;level<4;level++)
+ for(int pick=0;pick<4;pick++)for(int variant=0;variant<(installed?4:3);variant++){
+  registry.installed=installed;
   CGameHandler game;
   game.players[1].human=human;
   CGHeroInstance h;
@@ -166,19 +242,36 @@ int main(){
   IGameEventCallback e{bank};
   bank.onHeroVisit(e,&h);
   if(human){
-   bank.blockingDialogAnswered(e,&h,0);
-   assert(bank.capture.tier==-1);
-   bank.onHeroVisit(e,&h);
+   for(int step=0;step<3;step++){
+    if(step>0)bank.blockingDialogAnswered(e,&h,variant+1);
+    if(step>1)bank.blockingDialogAnswered(e,&h,level+1);
+    bank.blockingDialogAnswered(e,&h,0);
+    assert(bank.capture.tier==-1 && bank.capture.kind==-1);
+    bank.onHeroVisit(e,&h);
+   }
+   bank.blockingDialogAnswered(e,&h,variant+1);
    bank.blockingDialogAnswered(e,&h,level+1);
+   assert(bank.pendingKind==(!installed && variant==2?3:variant));
+   auto plan=bank.pendingGuards;
+   assert(!plan.empty() && plan.size()<=7);
+   auto value=[](auto army){long long n=0;for(auto stack:army)n+=stack.first.getAIValue()*stack.second;return n;};
+   auto budget=119082LL<<level;
+   assert(value(plan)>=budget*8/10 && value(plan)<=budget*11/10);
+   bank.blockingDialogAnswered(e,&h,1);
+   for(size_t i=0;i<plan.size();++i)assert(bank.stacks.at(i)==plan[i].second);
   }
   int tier=human?level:3;
   auto t=enhanced::tiers[tier];
   assert(bank.capture.tier==tier);
-  for(int i=0;i<4;i++)assert(bank.stacks.at(i)==t.dragons[i]);
-  bank.stacks.erase(0); bank.stacks[1]=1;
+  int kind=bank.capture.kind;
+  assert(installed || kind!=2);
+  if(kind==0)for(int i=0;i<4;i++)assert(bank.stacks.at(i)==t.dragons[i]);
+  if(bank.stacks.size()>1)bank.stacks.erase(0);
+  bank.stacks.begin()->second=1;
+  auto survivors=bank.stacks;
   bank.onHeroVisit(e,&h);
   if(human)bank.blockingDialogAnswered(e,&h,1);
-  assert(bank.stacks.size()==3 && bank.stacks.at(1)==1 && bank.capture.tier==tier);
+  assert(bank.stacks==survivors && bank.capture.tier==tier && bank.capture.kind==kind);
   bank.stacks.clear();
   bank.onHeroVisit(e,&h);
   if(human)bank.blockingDialogAnswered(e,&h,pick+1);
@@ -188,6 +281,7 @@ int main(){
   int relics=0;
   for(int art:e.arts){assert(art>=2);relics+=art<5;}
   assert(relics>=t.relics);
+  ++checks;
  }
- cout<<"PASS: transfers, notices, caps, tiers, retry, AI dialogs, rewards, artifact filters\n";
+ cout<<"PASS: 4 human/AI transfer pairs and "<<checks<<" Utopia scenarios\n";
 }
