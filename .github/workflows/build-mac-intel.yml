@@ -28,7 +28,12 @@ jobs:
           repository: vcmi/vcmi
           ref: "1.7.3"
           path: vcmi
-          submodules: recursive
+          submodules: false
+
+      - name: Fetch required submodules
+        working-directory: vcmi
+        run: |
+          git submodule update --init --recursive --depth 1 AI/FuzzyLite dependencies launcher/lib/innoextract test/googletest
 
       - name: Select Xcode
         run: |
@@ -57,7 +62,8 @@ jobs:
         run: |
           cmake --preset macos-conan-ninja-release \
             -DCMAKE_OSX_ARCHITECTURES=x86_64 \
-            -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0 \
+            -DENABLE_DISCORD=OFF
 
       - name: Build
         working-directory: vcmi
