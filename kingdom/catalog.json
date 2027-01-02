@@ -12,34 +12,34 @@
           "id": "seraphCrown",
           "pl": "Korona Serafinów",
           "en": "Seraph Crown",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "angel",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "heavenlySword",
           "pl": "Miecz Niebios",
           "en": "Sword of Heaven",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "all",
             "effect": "damagePct",
             "amount": 5
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "eternalAmulet",
           "pl": "Amulet Wiecznego Życia",
           "en": "Amulet of Eternal Life",
-          "proposedSlot": "NECK",
           "bonus": {
             "line": "angel",
             "effect": "resurrectionPct",
             "amount": 20
-          }
+          },
+          "slot": "NECK"
         }
       ]
     },
@@ -55,34 +55,34 @@
           "id": "emeraldCrown",
           "pl": "Korona Szmaragdów",
           "en": "Emerald Crown",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "dragon",
             "effect": "damagePct",
             "amount": 5
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "goldenHeart",
           "pl": "Serce Złotego Smoka",
           "en": "Heart of the Golden Dragon",
-          "proposedSlot": "NECK",
           "bonus": {
             "line": "dragon",
             "effect": "hpPct",
             "amount": 10
-          }
+          },
+          "slot": "NECK"
         },
         {
           "id": "forestRing",
           "pl": "Pierścień Pradawnego Lasu",
           "en": "Ring of the Ancient Forest",
-          "proposedSlot": "RING",
           "bonus": {
             "line": "all",
             "effect": "rangedDamagePct",
             "amount": 5
-          }
+          },
+          "slot": "RING"
         }
       ]
     },
@@ -98,34 +98,34 @@
           "id": "stormCrown",
           "pl": "Korona Burz",
           "en": "Crown of Storms",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "shooter",
             "effect": "attack",
             "amount": 1
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "lightningSceptre",
           "pl": "Berło Piorunów",
           "en": "Sceptre of Lightning",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "all",
             "effect": "lightningDamagePct",
             "amount": 10
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "titanCore",
           "pl": "Rdzeń Tytana",
           "en": "Titan Core",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "all",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "MISC"
         }
       ]
     },
@@ -141,34 +141,34 @@
           "id": "hellCrown",
           "pl": "Korona Piekieł",
           "en": "Crown of Hell",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "hellBaron",
             "effect": "petrifyPP",
             "amount": 5
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "doomBlade",
           "pl": "Ostrze Zagłady",
           "en": "Blade of Doom",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "devil",
             "effect": "damagePct",
             "amount": 10
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "demonHeart",
           "pl": "Serce Demona",
           "en": "Demon Heart",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "all",
             "effect": "incomingFirePct",
             "amount": -5
-          }
+          },
+          "slot": "MISC"
         }
       ]
     },
@@ -184,34 +184,34 @@
           "id": "deadCrown",
           "pl": "Korona Umarłych",
           "en": "Crown of the Dead",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "undead",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "eternalBook",
           "pl": "Księga Wieczności",
           "en": "Book of Eternity",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "bloodDragon",
             "effect": "drainPP",
             "amount": 5
-          }
+          },
+          "slot": "MISC"
         },
         {
           "id": "soulAmulet",
           "pl": "Amulet Dusz",
           "en": "Amulet of Souls",
-          "proposedSlot": "NECK",
           "bonus": {
             "line": "dragon",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "NECK"
         }
       ]
     },
@@ -227,34 +227,34 @@
           "id": "blackCrown",
           "pl": "Korona Czarnego Smoka",
           "en": "Crown of the Black Dragon",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "dragon",
             "effect": "speed",
             "amount": 1
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "bloodyClaw",
           "pl": "Krwawy Szpon",
           "en": "Bloody Claw",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "dragon",
             "effect": "damagePct",
             "amount": 10
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "abyssHeart",
           "pl": "Serce Otchłani",
           "en": "Heart of the Abyss",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "dragon",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "MISC"
         }
       ]
     },
@@ -270,34 +270,34 @@
           "id": "colossusHelm",
           "pl": "Hełm Kolosa",
           "en": "Helm of the Colossus",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "behemoth",
             "effect": "attack",
             "amount": 2
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "ancestralClaws",
           "pl": "Szpony Przodków",
           "en": "Claws of the Ancestors",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "all",
             "effect": "physicalDamagePct",
             "amount": 5
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "titanBelt",
           "pl": "Pas Tytanicznej Siły",
           "en": "Belt of Titanic Strength",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "behemoth",
             "effect": "hpPct",
             "amount": 10
-          }
+          },
+          "slot": "MISC"
         }
       ]
     },
@@ -313,34 +313,34 @@
           "id": "hydraCrown",
           "pl": "Korona Hydry",
           "en": "Hydra Crown",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "hydra",
             "effect": "defense",
             "amount": 2
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "ancientFang",
           "pl": "Kieł Pradawnej Bestii",
           "en": "Fang of the Ancient Beast",
-          "proposedSlot": "RIGHT_HAND",
           "bonus": {
             "line": "hydra",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "marshAmulet",
           "pl": "Amulet Bagien",
           "en": "Swamp Amulet",
-          "proposedSlot": "NECK",
           "bonus": {
             "line": "all",
             "effect": "incomingPhysicalPct",
             "amount": -5
-          }
+          },
+          "slot": "NECK"
         }
       ]
     },
@@ -356,34 +356,34 @@
           "id": "fireCrown",
           "pl": "Korona Ognia",
           "en": "Crown of Fire",
-          "proposedSlot": "HEAD",
           "bonus": {
             "line": "phoenix",
             "effect": "damagePct",
             "amount": 5
-          }
+          },
+          "slot": "HEAD"
         },
         {
           "id": "phoenixFeather",
           "pl": "Pióro Feniksa",
           "en": "Phoenix Feather",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "phoenixVIII",
             "effect": "rebirthPP",
             "amount": 5
-          }
+          },
+          "slot": "MISC"
         },
         {
           "id": "rebirthCrystal",
           "pl": "Kryształ Odrodzenia",
           "en": "Crystal of Rebirth",
-          "proposedSlot": "MISC",
           "bonus": {
             "line": "elemental",
             "effect": "hpPct",
             "amount": 5
-          }
+          },
+          "slot": "MISC"
         }
       ]
     },
@@ -399,29 +399,29 @@
           "id": "faerieEye",
           "pl": "Oko Czarodziejskiego",
           "en": "Eye of the Faerie Dragon",
-          "proposedSlot": "MISC",
-          "effectPL": "+10% obrażeń zaklęć smoków"
+          "effectPL": "+10% obrażeń zaklęć smoków",
+          "slot": "MISC"
         },
         {
           "id": "rustFang",
           "pl": "Kieł Rdzawego",
           "en": "Fang of the Rust Dragon",
-          "proposedSlot": "NECK",
-          "effectPL": "+3 ataku"
+          "effectPL": "+3 ataku",
+          "slot": "NECK"
         },
         {
           "id": "crystalScale",
           "pl": "Łuska Kryształowego",
           "en": "Scale of the Crystal Dragon",
-          "proposedSlot": "TORSO",
-          "effectPL": "+10% HP"
+          "effectPL": "+10% HP",
+          "slot": "TORSO"
         },
         {
           "id": "azureHorn",
           "pl": "Róg Błękitnego",
           "en": "Horn of the Azure Dragon",
-          "proposedSlot": "HEAD",
-          "effectPL": "+1 szybkości"
+          "effectPL": "+1 szybkości",
+          "slot": "HEAD"
         }
       ]
     },
@@ -437,19 +437,22 @@
           "id": "hunterNeedle",
           "pl": "Igła Łowcy",
           "en": "Hunter’s Needle",
-          "effectPL": "Oddziały Przystani otrzymują +1 do ataku."
+          "effectPL": "Oddziały Przystani otrzymują +1 do ataku.",
+          "slot": "MISC"
         },
         {
           "id": "depthsLens",
           "pl": "Soczewka Głębin",
           "en": "Lens of the Depths",
-          "effectPL": "Zdrowie jednostek z linii węży morskich wzrasta o 5%."
+          "effectPL": "Zdrowie jednostek z linii węży morskich wzrasta o 5%.",
+          "slot": "MISC"
         },
         {
           "id": "krakenTentacle",
           "pl": "Macka Krakena",
           "en": "Kraken Tentacle",
-          "effectPL": "W pierwszej rundzie walki oddziały Przystani otrzymują +1 do szybkości."
+          "effectPL": "W pierwszej rundzie walki oddziały Przystani otrzymują +1 do szybkości.",
+          "slot": "MISC"
         }
       ]
     },
@@ -465,19 +468,22 @@
           "id": "dawnRotor",
           "pl": "Wirnik Świtu",
           "en": "Dawn Rotor",
-          "effectPL": "W pierwszej rundzie walki jednostki z linii kuatla otrzymują +1 do szybkości."
+          "effectPL": "W pierwszej rundzie walki jednostki z linii kuatla otrzymują +1 do szybkości.",
+          "slot": "MISC"
         },
         {
           "id": "titanPiston",
           "pl": "Tłok Tytana",
           "en": "Titan Piston",
-          "effectPL": "Zdrowie jednostek z linii dreadnoughta wzrasta o 5%."
+          "effectPL": "Zdrowie jednostek z linii dreadnoughta wzrasta o 5%.",
+          "slot": "MISC"
         },
         {
           "id": "masterCoil",
           "pl": "Cewa Mistrza",
           "en": "Master’s Coil",
-          "effectPL": "Oddziały Fabryki otrzymują +1 do obrony."
+          "effectPL": "Oddziały Fabryki otrzymują +1 do obrony.",
+          "slot": "MISC"
         }
       ]
     },
@@ -493,19 +499,22 @@
           "id": "ancestorTusk",
           "pl": "Cios Praojca",
           "en": "Forefather’s Tusk",
-          "effectPL": "Mamuty i jotunnowie wraz z ulepszeniami zyskują 5% zdrowia."
+          "effectPL": "Mamuty i jotunnowie wraz z ulepszeniami zyskują 5% zdrowia.",
+          "slot": "NECK"
         },
         {
           "id": "skaldMouthpiece",
           "pl": "Ustnik Skalda",
           "en": "Skald’s Mouthpiece",
-          "effectPL": "Oddziały Bulwarku otrzymują +1 do obrony."
+          "effectPL": "Oddziały Bulwarku otrzymują +1 do obrony.",
+          "slot": "MISC"
         },
         {
           "id": "frostNail",
           "pl": "Gwóźdź Zmarzliny",
           "en": "Frost Nail",
-          "effectPL": "W pierwszej rundzie walki oddziały Bulwarku otrzymują o 5% mniej obrażeń od ataków wręcz."
+          "effectPL": "W pierwszej rundzie walki oddziały Bulwarku otrzymują o 5% mniej obrażeń od ataków wręcz.",
+          "slot": "MISC"
         }
       ]
     },
@@ -521,19 +530,22 @@
           "id": "spiderQueenFang",
           "pl": "Kieł Pajęczej Królowej",
           "en": "Spider Queen’s Fang",
-          "effectPL": "Jednostki z linii Pajęczej Księżniczki zadają o 5% więcej obrażeń fizycznych."
+          "effectPL": "Jednostki z linii Pajęczej Księżniczki zadają o 5% więcej obrażeń fizycznych.",
+          "slot": "MISC"
         },
         {
           "id": "huntressChain",
           "pl": "Łańcuch Łowczyni",
           "en": "Huntress’s Chain",
-          "effectPL": "Oddziały Gaju otrzymują +1 do ataku."
+          "effectPL": "Oddziały Gaju otrzymują +1 do ataku.",
+          "slot": "NECK"
         },
         {
           "id": "eclipseStone",
           "pl": "Kamień Zaćmienia",
           "en": "Eclipse Stone",
-          "effectPL": "W drugiej rundzie walki łowczynie Gaju otrzymują +1 do szybkości."
+          "effectPL": "W drugiej rundzie walki łowczynie Gaju otrzymują +1 do szybkości.",
+          "slot": "MISC"
         }
       ]
     },
@@ -549,19 +561,22 @@
           "id": "survivorsFlame",
           "pl": "Płomień Ocalonych",
           "en": "Flame of the Survivors",
-          "effectPL": "Zdrowie oddziałów Enklawy wzrasta o 5%."
+          "effectPL": "Zdrowie oddziałów Enklawy wzrasta o 5%.",
+          "slot": "MISC"
         },
         {
           "id": "liberatedShackles",
           "pl": "Kajdany Wyzwolonych",
           "en": "Shackles of the Liberated",
-          "effectPL": "Oddziały Enklawy otrzymują +2 do obrony."
+          "effectPL": "Oddziały Enklawy otrzymują +2 do obrony.",
+          "slot": "MISC"
         },
         {
           "id": "lastHopeCrystal",
           "pl": "Kryształ Ostatniej Nadziei",
           "en": "Crystal of Last Hope",
-          "effectPL": "Jednostki Enklawy, na które działa morale, otrzymują +1 do morale."
+          "effectPL": "Jednostki Enklawy, na które działa morale, otrzymują +1 do morale.",
+          "slot": "MISC"
         }
       ]
     },
@@ -579,21 +594,24 @@
           "pl": "Korona Górskich Władców",
           "en": "Crown of the Mountain Lords",
           "effectEN": "Highlands troops gain +1 Defense.",
-          "effectPL": "Oddziały Wyżyn otrzymują +1 do obrony."
+          "effectPL": "Oddziały Wyżyn otrzymują +1 do obrony.",
+          "slot": "HEAD"
         },
         {
           "id": "primordialForgeHammer",
           "pl": "Młot Pradawnej Kuźni",
           "en": "Hammer of the Primordial Forge",
           "effectEN": "Highlands troops deal 5% more melee damage.",
-          "effectPL": "Oddziały Wyżyn zadają o 5% więcej obrażeń wręcz."
+          "effectPL": "Oddziały Wyżyn zadają o 5% więcej obrażeń wręcz.",
+          "slot": "RIGHT_HAND"
         },
         {
           "id": "nidhoggHeart",
           "pl": "Serce Nidhogga",
           "en": "Heart of Nidhogg",
           "effectEN": "Fafnirs, Nidhoggs and Runic Nidhoggs gain 5% more health.",
-          "effectPL": "Zdrowie jednostek z linii Fafnira wzrasta o 5%."
+          "effectPL": "Zdrowie jednostek z linii Fafnira wzrasta o 5%.",
+          "slot": "NECK"
         }
       ]
     }

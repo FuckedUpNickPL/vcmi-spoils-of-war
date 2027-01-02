@@ -7,6 +7,23 @@
 #include <iostream>
 using namespace ke07;
 int main(){
+ for(int tier=0;tier<=4;++tier){
+  const int rates[]={0,5,15,30,20};
+  int hits=0;
+  for(int roll=0;roll<100;++roll){
+   int calls=0;
+   auto r=selectReward(tier,tier==4,3,[&](int limit){
+    if(calls++==0){assert(limit==100);return roll;}
+    return limit-1;
+   });
+   if(r.slot<0)continue;
+   ++hits;
+   assert(r.slot==2 && !r.key.empty());
+   assert(r.key==(tier==4?groups[14][2]:groups[15][3]));
+  }
+  assert(hits==rates[tier]);
+ }
+ assert(selectReward(3,false,0,[](int){assert(false);return 0;}).slot==-1);
  for(auto r: componentRules){
   auto worn=[&](auto id){return id==r.id;};
   auto match=[&](auto line){return line==r.line;};

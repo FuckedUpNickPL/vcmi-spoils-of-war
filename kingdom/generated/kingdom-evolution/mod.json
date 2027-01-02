@@ -1,0 +1,19 @@
+{
+  "name": "Kingdom Evolution",
+  "version": "0.7.0",
+  "modType": "Artifacts",
+  "author": "VCMI Enhanced",
+  "description": "Kingdom Evolution artifact module",
+  "compatibility": {
+    "min": "1.7.3"
+  },
+  "artifacts": [
+    "config/artifacts.json"
+  ],
+  "polish": {
+    "name": "Kingdom Evolution",
+    "translations": [
+      "config/polish.json"
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 #pragma once
+#include "rewards.h"
 #include "../generated/balance.h"
 #include <algorithm>
 #include <optional>
@@ -51,10 +52,6 @@ constexpr bool dragonOption(int level,bool dragonMaster,bool heart,int step) {
  if(step<0 || step>=int(cfg::dragon_levels.size())) return false;
  return (dragonMaster && level>=cfg::dragon_levels[step]) ||
         (step>0 && heart && level>=20);
-}
-constexpr int setDropChance(int tier,bool legendaryBank=false) {
- constexpr int table[]={0,5,15,30};
- return legendaryBank?20:(tier>=0 && tier<4?table[tier]:0);
 }
 struct RewardRoll {
  int replacement=-1;

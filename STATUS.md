@@ -81,3 +81,6 @@ Eksport osobnego presetu z wyłączonym HotA Skills i 13 podmodami. Dane Maca po
 GitHub Actions odtwarza łatki v0.6 oraz v07-fusion na czystym d9c2c7e. Kontrola typów w ArtifactUtils, GameStatePackVisitor, CGameHandler i adapterze. Test serializatora dotyczy izolowanych danych Kingdom, nie rzeczywistych zapisów kampanii. Bez linkowania całej gry.
 
 Sprawdzono lokalnie klienta i serwer na 1.7.3. Interfejs ukrywa niedostępne fuzje KE z wyposażenia. Test 32 układów slotów zachowuje równoległą propozycję spoza KE. Zapis i odczyt CMemorySerializer przeszły.
+
+## Zatwierdzone A–C
+49 składników, 16 fuzji MISC. Klasy MAJOR/RELIC, wartości 5000/10000 i sumy 15000/40000. W Utopii jedno zastąpienie z szansą 0/5/15/30%, najpierw zestaw potem część. Bank 20% bez smoków w modelu, do powiązania z listą obiektów. Testy rozkładu, walidacja 65 definicji, manifestu i 195 referencji, prywatny staging 228 grafik. Nadal wymagane efekty w grze, integracja pozostałych mechanik i testy zapisów przed DMG.

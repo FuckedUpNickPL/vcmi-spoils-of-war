@@ -1,0 +1,46 @@
+--- a/lib/mapObjects/CRewardableObject.cpp
++++ b/lib/mapObjects/CRewardableObject.cpp
+@@ -9,6 +9,7 @@
+  */
+ 
+ #include "StdInc.h"
++#include "kingdom/rules/rewards.h"
+ #include "CRewardableObject.h"
+ 
+ #include "../CPlayerState.h"
+@@ -175,6 +176,21 @@
+ 	}
+ 	events.giveResources(player, resources);
+ 	auto pool = LIBRARY->arth->getDefaultAllowed();
++	std::map<std::string, ArtifactID, std::less<>> components;
++	for(auto it = pool.begin(); it != pool.end();)
++	{
++		const auto * item = it->toArtifact();
++		if(item->getModScope() != "kingdom-evolution")
++		{
++			++it;
++			continue;
++		}
++		components.emplace(item->getJsonKey(), *it);
++		it = pool.erase(it);
++	}
++	const auto selection = components.empty() ? ke07::Selection{} :
++		ke07::selectReward(capture.tier, false, reward.artifacts,
++			[&](int count){ return events.getRandomGenerator().nextInt(0, count - 1); });
+ 	for(int i = 0; i < reward.artifacts; ++i)
+ 	{
+ 		std::vector<ArtifactID> all, relics;
+@@ -191,6 +207,13 @@
+ 		const auto & options = i < reward.relics && !relics.empty() ? relics : all;
+ 		auto art = options[events.getRandomGenerator().nextInt(0, static_cast<int>(options.size()) - 1)];
+ 		pool.erase(art);
++		if(i == selection.slot)
++		{
++			const auto part = components.find(selection.key);
++			if(part != components.end() && cb->isAllowed(part->second)
++				&& LIBRARY->arth->legalArtifact(part->second) && part->second.toArtifact()->canBePutAt(hero))
++				art = part->second;
++		}
+ 		if(events.giveHeroNewArtifact(hero, art, ArtifactPosition::FIRST_AVAILABLE))
+ 			notice.components.emplace_back(ComponentType::ARTIFACT, art);
+ 	}

@@ -1,0 +1,1269 @@
+{
+  "seraphCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/seraphCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/seraphCrown_scenario.png",
+      "map": "ke07/artifact/seraphCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Seraph Crown",
+      "description": "{Seraph Crown}\n\nComponent of Covenant of Heaven.",
+      "event": "Seraph Crown"
+    }
+  },
+  "heavenlySword": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/heavenlySword_icon.png",
+      "scenarioBonus": "ke07/artifact/heavenlySword_scenario.png",
+      "map": "ke07/artifact/heavenlySword_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Sword of Heaven",
+      "description": "{Sword of Heaven}\n\nComponent of Covenant of Heaven.",
+      "event": "Sword of Heaven"
+    }
+  },
+  "eternalAmulet": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/eternalAmulet_icon.png",
+      "scenarioBonus": "ke07/artifact/eternalAmulet_scenario.png",
+      "map": "ke07/artifact/eternalAmulet_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Amulet of Eternal Life",
+      "description": "{Amulet of Eternal Life}\n\nComponent of Covenant of Heaven.",
+      "event": "Amulet of Eternal Life"
+    }
+  },
+  "castleRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/castleRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/castleRegalia_scenario.png",
+      "map": "ke07/artifact/castleRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "seraphCrown",
+      "heavenlySword",
+      "eternalAmulet"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Covenant of Heaven",
+      "description": "{Covenant of Heaven}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Covenant of Heaven"
+    }
+  },
+  "emeraldCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/emeraldCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/emeraldCrown_scenario.png",
+      "map": "ke07/artifact/emeraldCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Emerald Crown",
+      "description": "{Emerald Crown}\n\nComponent of Legacy of Dragons.",
+      "event": "Emerald Crown"
+    }
+  },
+  "goldenHeart": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/goldenHeart_icon.png",
+      "scenarioBonus": "ke07/artifact/goldenHeart_scenario.png",
+      "map": "ke07/artifact/goldenHeart_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Heart of the Golden Dragon",
+      "description": "{Heart of the Golden Dragon}\n\nComponent of Legacy of Dragons.",
+      "event": "Heart of the Golden Dragon"
+    }
+  },
+  "forestRing": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RING",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/forestRing_icon.png",
+      "scenarioBonus": "ke07/artifact/forestRing_scenario.png",
+      "map": "ke07/artifact/forestRing_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Ring of the Ancient Forest",
+      "description": "{Ring of the Ancient Forest}\n\nComponent of Legacy of Dragons.",
+      "event": "Ring of the Ancient Forest"
+    }
+  },
+  "rampartRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/rampartRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/rampartRegalia_scenario.png",
+      "map": "ke07/artifact/rampartRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "emeraldCrown",
+      "goldenHeart",
+      "forestRing"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Legacy of Dragons",
+      "description": "{Legacy of Dragons}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Legacy of Dragons"
+    }
+  },
+  "stormCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/stormCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/stormCrown_scenario.png",
+      "map": "ke07/artifact/stormCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of Storms",
+      "description": "{Crown of Storms}\n\nComponent of Might of Titans.",
+      "event": "Crown of Storms"
+    }
+  },
+  "lightningSceptre": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/lightningSceptre_icon.png",
+      "scenarioBonus": "ke07/artifact/lightningSceptre_scenario.png",
+      "map": "ke07/artifact/lightningSceptre_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Sceptre of Lightning",
+      "description": "{Sceptre of Lightning}\n\nComponent of Might of Titans.",
+      "event": "Sceptre of Lightning"
+    }
+  },
+  "titanCore": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/titanCore_icon.png",
+      "scenarioBonus": "ke07/artifact/titanCore_scenario.png",
+      "map": "ke07/artifact/titanCore_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Titan Core",
+      "description": "{Titan Core}\n\nComponent of Might of Titans.",
+      "event": "Titan Core"
+    }
+  },
+  "towerRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/towerRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/towerRegalia_scenario.png",
+      "map": "ke07/artifact/towerRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "stormCrown",
+      "lightningSceptre",
+      "titanCore"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Might of Titans",
+      "description": "{Might of Titans}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Might of Titans"
+    }
+  },
+  "hellCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/hellCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/hellCrown_scenario.png",
+      "map": "ke07/artifact/hellCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of Hell",
+      "description": "{Crown of Hell}\n\nComponent of Dominion of the Abyss.",
+      "event": "Crown of Hell"
+    }
+  },
+  "doomBlade": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/doomBlade_icon.png",
+      "scenarioBonus": "ke07/artifact/doomBlade_scenario.png",
+      "map": "ke07/artifact/doomBlade_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Blade of Doom",
+      "description": "{Blade of Doom}\n\nComponent of Dominion of the Abyss.",
+      "event": "Blade of Doom"
+    }
+  },
+  "demonHeart": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/demonHeart_icon.png",
+      "scenarioBonus": "ke07/artifact/demonHeart_scenario.png",
+      "map": "ke07/artifact/demonHeart_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Demon Heart",
+      "description": "{Demon Heart}\n\nComponent of Dominion of the Abyss.",
+      "event": "Demon Heart"
+    }
+  },
+  "infernoRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/infernoRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/infernoRegalia_scenario.png",
+      "map": "ke07/artifact/infernoRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "hellCrown",
+      "doomBlade",
+      "demonHeart"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Dominion of the Abyss",
+      "description": "{Dominion of the Abyss}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Dominion of the Abyss"
+    }
+  },
+  "deadCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/deadCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/deadCrown_scenario.png",
+      "map": "ke07/artifact/deadCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of the Dead",
+      "description": "{Crown of the Dead}\n\nComponent of Pact of Immortality.",
+      "event": "Crown of the Dead"
+    }
+  },
+  "eternalBook": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/eternalBook_icon.png",
+      "scenarioBonus": "ke07/artifact/eternalBook_scenario.png",
+      "map": "ke07/artifact/eternalBook_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Book of Eternity",
+      "description": "{Book of Eternity}\n\nComponent of Pact of Immortality.",
+      "event": "Book of Eternity"
+    }
+  },
+  "soulAmulet": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/soulAmulet_icon.png",
+      "scenarioBonus": "ke07/artifact/soulAmulet_scenario.png",
+      "map": "ke07/artifact/soulAmulet_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Amulet of Souls",
+      "description": "{Amulet of Souls}\n\nComponent of Pact of Immortality.",
+      "event": "Amulet of Souls"
+    }
+  },
+  "necropolisRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/necropolisRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/necropolisRegalia_scenario.png",
+      "map": "ke07/artifact/necropolisRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "deadCrown",
+      "eternalBook",
+      "soulAmulet"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Pact of Immortality",
+      "description": "{Pact of Immortality}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Pact of Immortality"
+    }
+  },
+  "blackCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/blackCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/blackCrown_scenario.png",
+      "map": "ke07/artifact/blackCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of the Black Dragon",
+      "description": "{Crown of the Black Dragon}\n\nComponent of Blood of the Dragon Lords.",
+      "event": "Crown of the Black Dragon"
+    }
+  },
+  "bloodyClaw": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/bloodyClaw_icon.png",
+      "scenarioBonus": "ke07/artifact/bloodyClaw_scenario.png",
+      "map": "ke07/artifact/bloodyClaw_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Bloody Claw",
+      "description": "{Bloody Claw}\n\nComponent of Blood of the Dragon Lords.",
+      "event": "Bloody Claw"
+    }
+  },
+  "abyssHeart": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/abyssHeart_icon.png",
+      "scenarioBonus": "ke07/artifact/abyssHeart_scenario.png",
+      "map": "ke07/artifact/abyssHeart_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Heart of the Abyss",
+      "description": "{Heart of the Abyss}\n\nComponent of Blood of the Dragon Lords.",
+      "event": "Heart of the Abyss"
+    }
+  },
+  "dungeonRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/dungeonRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/dungeonRegalia_scenario.png",
+      "map": "ke07/artifact/dungeonRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "blackCrown",
+      "bloodyClaw",
+      "abyssHeart"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Blood of the Dragon Lords",
+      "description": "{Blood of the Dragon Lords}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Blood of the Dragon Lords"
+    }
+  },
+  "colossusHelm": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/colossusHelm_icon.png",
+      "scenarioBonus": "ke07/artifact/colossusHelm_scenario.png",
+      "map": "ke07/artifact/colossusHelm_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Helm of the Colossus",
+      "description": "{Helm of the Colossus}\n\nComponent of Legacy of Colossi.",
+      "event": "Helm of the Colossus"
+    }
+  },
+  "ancestralClaws": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/ancestralClaws_icon.png",
+      "scenarioBonus": "ke07/artifact/ancestralClaws_scenario.png",
+      "map": "ke07/artifact/ancestralClaws_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Claws of the Ancestors",
+      "description": "{Claws of the Ancestors}\n\nComponent of Legacy of Colossi.",
+      "event": "Claws of the Ancestors"
+    }
+  },
+  "titanBelt": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/titanBelt_icon.png",
+      "scenarioBonus": "ke07/artifact/titanBelt_scenario.png",
+      "map": "ke07/artifact/titanBelt_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Belt of Titanic Strength",
+      "description": "{Belt of Titanic Strength}\n\nComponent of Legacy of Colossi.",
+      "event": "Belt of Titanic Strength"
+    }
+  },
+  "strongholdRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/strongholdRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/strongholdRegalia_scenario.png",
+      "map": "ke07/artifact/strongholdRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "colossusHelm",
+      "ancestralClaws",
+      "titanBelt"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Legacy of Colossi",
+      "description": "{Legacy of Colossi}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Legacy of Colossi"
+    }
+  },
+  "hydraCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/hydraCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/hydraCrown_scenario.png",
+      "map": "ke07/artifact/hydraCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Hydra Crown",
+      "description": "{Hydra Crown}\n\nComponent of Secret of the Marsh.",
+      "event": "Hydra Crown"
+    }
+  },
+  "ancientFang": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/ancientFang_icon.png",
+      "scenarioBonus": "ke07/artifact/ancientFang_scenario.png",
+      "map": "ke07/artifact/ancientFang_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Fang of the Ancient Beast",
+      "description": "{Fang of the Ancient Beast}\n\nComponent of Secret of the Marsh.",
+      "event": "Fang of the Ancient Beast"
+    }
+  },
+  "marshAmulet": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/marshAmulet_icon.png",
+      "scenarioBonus": "ke07/artifact/marshAmulet_scenario.png",
+      "map": "ke07/artifact/marshAmulet_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Swamp Amulet",
+      "description": "{Swamp Amulet}\n\nComponent of Secret of the Marsh.",
+      "event": "Swamp Amulet"
+    }
+  },
+  "fortressRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/fortressRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/fortressRegalia_scenario.png",
+      "map": "ke07/artifact/fortressRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "hydraCrown",
+      "ancientFang",
+      "marshAmulet"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Secret of the Marsh",
+      "description": "{Secret of the Marsh}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Secret of the Marsh"
+    }
+  },
+  "fireCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/fireCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/fireCrown_scenario.png",
+      "map": "ke07/artifact/fireCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of Fire",
+      "description": "{Crown of Fire}\n\nComponent of Eternal Flame.",
+      "event": "Crown of Fire"
+    }
+  },
+  "phoenixFeather": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/phoenixFeather_icon.png",
+      "scenarioBonus": "ke07/artifact/phoenixFeather_scenario.png",
+      "map": "ke07/artifact/phoenixFeather_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Phoenix Feather",
+      "description": "{Phoenix Feather}\n\nComponent of Eternal Flame.",
+      "event": "Phoenix Feather"
+    }
+  },
+  "rebirthCrystal": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/rebirthCrystal_icon.png",
+      "scenarioBonus": "ke07/artifact/rebirthCrystal_scenario.png",
+      "map": "ke07/artifact/rebirthCrystal_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crystal of Rebirth",
+      "description": "{Crystal of Rebirth}\n\nComponent of Eternal Flame.",
+      "event": "Crystal of Rebirth"
+    }
+  },
+  "confluxRegalia": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/confluxRegalia_icon.png",
+      "scenarioBonus": "ke07/artifact/confluxRegalia_scenario.png",
+      "map": "ke07/artifact/confluxRegalia_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "fireCrown",
+      "phoenixFeather",
+      "rebirthCrystal"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Eternal Flame",
+      "description": "{Eternal Flame}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Eternal Flame"
+    }
+  },
+  "hunterNeedle": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/hunterNeedle_icon.png",
+      "scenarioBonus": "ke07/artifact/hunterNeedle_scenario.png",
+      "map": "ke07/artifact/hunterNeedle_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Hunter’s Needle",
+      "description": "{Hunter’s Needle}\n\nComponent of Compass of the Lord of the Depths.",
+      "event": "Hunter’s Needle"
+    }
+  },
+  "depthsLens": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/depthsLens_icon.png",
+      "scenarioBonus": "ke07/artifact/depthsLens_scenario.png",
+      "map": "ke07/artifact/depthsLens_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Lens of the Depths",
+      "description": "{Lens of the Depths}\n\nComponent of Compass of the Lord of the Depths.",
+      "event": "Lens of the Depths"
+    }
+  },
+  "krakenTentacle": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/krakenTentacle_icon.png",
+      "scenarioBonus": "ke07/artifact/krakenTentacle_scenario.png",
+      "map": "ke07/artifact/krakenTentacle_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Kraken Tentacle",
+      "description": "{Kraken Tentacle}\n\nComponent of Compass of the Lord of the Depths.",
+      "event": "Kraken Tentacle"
+    }
+  },
+  "abyssCompass": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/abyssCompass_icon.png",
+      "scenarioBonus": "ke07/artifact/abyssCompass_scenario.png",
+      "map": "ke07/artifact/abyssCompass_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "hunterNeedle",
+      "depthsLens",
+      "krakenTentacle"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Compass of the Lord of the Depths",
+      "description": "{Compass of the Lord of the Depths}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Compass of the Lord of the Depths"
+    }
+  },
+  "dawnRotor": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/dawnRotor_icon.png",
+      "scenarioBonus": "ke07/artifact/dawnRotor_scenario.png",
+      "map": "ke07/artifact/dawnRotor_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Dawn Rotor",
+      "description": "{Dawn Rotor}\n\nComponent of Core of the Eternal Machine.",
+      "event": "Dawn Rotor"
+    }
+  },
+  "titanPiston": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/titanPiston_icon.png",
+      "scenarioBonus": "ke07/artifact/titanPiston_scenario.png",
+      "map": "ke07/artifact/titanPiston_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Titan Piston",
+      "description": "{Titan Piston}\n\nComponent of Core of the Eternal Machine.",
+      "event": "Titan Piston"
+    }
+  },
+  "masterCoil": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/masterCoil_icon.png",
+      "scenarioBonus": "ke07/artifact/masterCoil_scenario.png",
+      "map": "ke07/artifact/masterCoil_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Master’s Coil",
+      "description": "{Master’s Coil}\n\nComponent of Core of the Eternal Machine.",
+      "event": "Master’s Coil"
+    }
+  },
+  "eternalEngineCore": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/eternalEngineCore_icon.png",
+      "scenarioBonus": "ke07/artifact/eternalEngineCore_scenario.png",
+      "map": "ke07/artifact/eternalEngineCore_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "dawnRotor",
+      "titanPiston",
+      "masterCoil"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Core of the Eternal Machine",
+      "description": "{Core of the Eternal Machine}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Core of the Eternal Machine"
+    }
+  },
+  "ancestorTusk": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/ancestorTusk_icon.png",
+      "scenarioBonus": "ke07/artifact/ancestorTusk_scenario.png",
+      "map": "ke07/artifact/ancestorTusk_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Forefather’s Tusk",
+      "description": "{Forefather’s Tusk}\n\nComponent of Horn of Eternal Winter.",
+      "event": "Forefather’s Tusk"
+    }
+  },
+  "skaldMouthpiece": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/skaldMouthpiece_icon.png",
+      "scenarioBonus": "ke07/artifact/skaldMouthpiece_scenario.png",
+      "map": "ke07/artifact/skaldMouthpiece_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Skald’s Mouthpiece",
+      "description": "{Skald’s Mouthpiece}\n\nComponent of Horn of Eternal Winter.",
+      "event": "Skald’s Mouthpiece"
+    }
+  },
+  "frostNail": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/frostNail_icon.png",
+      "scenarioBonus": "ke07/artifact/frostNail_scenario.png",
+      "map": "ke07/artifact/frostNail_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Frost Nail",
+      "description": "{Frost Nail}\n\nComponent of Horn of Eternal Winter.",
+      "event": "Frost Nail"
+    }
+  },
+  "eternalWinterHorn": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/eternalWinterHorn_icon.png",
+      "scenarioBonus": "ke07/artifact/eternalWinterHorn_scenario.png",
+      "map": "ke07/artifact/eternalWinterHorn_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "ancestorTusk",
+      "skaldMouthpiece",
+      "frostNail"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Horn of Eternal Winter",
+      "description": "{Horn of Eternal Winter}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Horn of Eternal Winter"
+    }
+  },
+  "spiderQueenFang": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/spiderQueenFang_icon.png",
+      "scenarioBonus": "ke07/artifact/spiderQueenFang_scenario.png",
+      "map": "ke07/artifact/spiderQueenFang_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Spider Queen’s Fang",
+      "description": "{Spider Queen’s Fang}\n\nComponent of Blood Moon Necklace.",
+      "event": "Spider Queen’s Fang"
+    }
+  },
+  "huntressChain": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/huntressChain_icon.png",
+      "scenarioBonus": "ke07/artifact/huntressChain_scenario.png",
+      "map": "ke07/artifact/huntressChain_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Huntress’s Chain",
+      "description": "{Huntress’s Chain}\n\nComponent of Blood Moon Necklace.",
+      "event": "Huntress’s Chain"
+    }
+  },
+  "eclipseStone": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/eclipseStone_icon.png",
+      "scenarioBonus": "ke07/artifact/eclipseStone_scenario.png",
+      "map": "ke07/artifact/eclipseStone_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Eclipse Stone",
+      "description": "{Eclipse Stone}\n\nComponent of Blood Moon Necklace.",
+      "event": "Eclipse Stone"
+    }
+  },
+  "bloodMoonNecklace": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/bloodMoonNecklace_icon.png",
+      "scenarioBonus": "ke07/artifact/bloodMoonNecklace_scenario.png",
+      "map": "ke07/artifact/bloodMoonNecklace_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "spiderQueenFang",
+      "huntressChain",
+      "eclipseStone"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Blood Moon Necklace",
+      "description": "{Blood Moon Necklace}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Blood Moon Necklace"
+    }
+  },
+  "survivorsFlame": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/survivorsFlame_icon.png",
+      "scenarioBonus": "ke07/artifact/survivorsFlame_scenario.png",
+      "map": "ke07/artifact/survivorsFlame_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Flame of the Survivors",
+      "description": "{Flame of the Survivors}\n\nComponent of Lantern of the Exiles.",
+      "event": "Flame of the Survivors"
+    }
+  },
+  "liberatedShackles": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/liberatedShackles_icon.png",
+      "scenarioBonus": "ke07/artifact/liberatedShackles_scenario.png",
+      "map": "ke07/artifact/liberatedShackles_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Shackles of the Liberated",
+      "description": "{Shackles of the Liberated}\n\nComponent of Lantern of the Exiles.",
+      "event": "Shackles of the Liberated"
+    }
+  },
+  "lastHopeCrystal": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/lastHopeCrystal_icon.png",
+      "scenarioBonus": "ke07/artifact/lastHopeCrystal_scenario.png",
+      "map": "ke07/artifact/lastHopeCrystal_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crystal of Last Hope",
+      "description": "{Crystal of Last Hope}\n\nComponent of Lantern of the Exiles.",
+      "event": "Crystal of Last Hope"
+    }
+  },
+  "exilesLantern": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/exilesLantern_icon.png",
+      "scenarioBonus": "ke07/artifact/exilesLantern_scenario.png",
+      "map": "ke07/artifact/exilesLantern_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "survivorsFlame",
+      "liberatedShackles",
+      "lastHopeCrystal"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Lantern of the Exiles",
+      "description": "{Lantern of the Exiles}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Lantern of the Exiles"
+    }
+  },
+  "mountainLordsCrown": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/mountainLordsCrown_icon.png",
+      "scenarioBonus": "ke07/artifact/mountainLordsCrown_scenario.png",
+      "map": "ke07/artifact/mountainLordsCrown_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Crown of the Mountain Lords",
+      "description": "{Crown of the Mountain Lords}\n\nComponent of Legacy of the Runic Kings.",
+      "event": "Crown of the Mountain Lords"
+    }
+  },
+  "primordialForgeHammer": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "RIGHT_HAND",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/primordialForgeHammer_icon.png",
+      "scenarioBonus": "ke07/artifact/primordialForgeHammer_scenario.png",
+      "map": "ke07/artifact/primordialForgeHammer_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Hammer of the Primordial Forge",
+      "description": "{Hammer of the Primordial Forge}\n\nComponent of Legacy of the Runic Kings.",
+      "event": "Hammer of the Primordial Forge"
+    }
+  },
+  "nidhoggHeart": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 5000,
+    "graphics": {
+      "image": "ke07/artifact/nidhoggHeart_icon.png",
+      "scenarioBonus": "ke07/artifact/nidhoggHeart_scenario.png",
+      "map": "ke07/artifact/nidhoggHeart_map.def"
+    },
+    "class": "MAJOR",
+    "text": {
+      "name": "Heart of Nidhogg",
+      "description": "{Heart of Nidhogg}\n\nComponent of Legacy of the Runic Kings.",
+      "event": "Heart of Nidhogg"
+    }
+  },
+  "runicKingsLegacy": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 15000,
+    "graphics": {
+      "image": "ke07/artifact/runicKingsLegacy_icon.png",
+      "scenarioBonus": "ke07/artifact/runicKingsLegacy_scenario.png",
+      "map": "ke07/artifact/runicKingsLegacy_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "mountainLordsCrown",
+      "primordialForgeHammer",
+      "nidhoggHeart"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Legacy of the Runic Kings",
+      "description": "{Legacy of the Runic Kings}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Legacy of the Runic Kings"
+    }
+  },
+  "faerieEye": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 10000,
+    "graphics": {
+      "image": "ke07/artifact/faerieEye_icon.png",
+      "scenarioBonus": "ke07/artifact/faerieEye_scenario.png",
+      "map": "ke07/artifact/faerieEye_map.def"
+    },
+    "class": "RELIC",
+    "text": {
+      "name": "Eye of the Faerie Dragon",
+      "description": "{Eye of the Faerie Dragon}\n\nComponent of Heart of the Ancient Dragon.",
+      "event": "Eye of the Faerie Dragon"
+    }
+  },
+  "rustFang": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "NECK",
+    "value": 10000,
+    "graphics": {
+      "image": "ke07/artifact/rustFang_icon.png",
+      "scenarioBonus": "ke07/artifact/rustFang_scenario.png",
+      "map": "ke07/artifact/rustFang_map.def"
+    },
+    "class": "RELIC",
+    "text": {
+      "name": "Fang of the Rust Dragon",
+      "description": "{Fang of the Rust Dragon}\n\nComponent of Heart of the Ancient Dragon.",
+      "event": "Fang of the Rust Dragon"
+    }
+  },
+  "crystalScale": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "TORSO",
+    "value": 10000,
+    "graphics": {
+      "image": "ke07/artifact/crystalScale_icon.png",
+      "scenarioBonus": "ke07/artifact/crystalScale_scenario.png",
+      "map": "ke07/artifact/crystalScale_map.def"
+    },
+    "class": "RELIC",
+    "text": {
+      "name": "Scale of the Crystal Dragon",
+      "description": "{Scale of the Crystal Dragon}\n\nComponent of Heart of the Ancient Dragon.",
+      "event": "Scale of the Crystal Dragon"
+    }
+  },
+  "azureHorn": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "HEAD",
+    "value": 10000,
+    "graphics": {
+      "image": "ke07/artifact/azureHorn_icon.png",
+      "scenarioBonus": "ke07/artifact/azureHorn_scenario.png",
+      "map": "ke07/artifact/azureHorn_map.def"
+    },
+    "class": "RELIC",
+    "text": {
+      "name": "Horn of the Azure Dragon",
+      "description": "{Horn of the Azure Dragon}\n\nComponent of Heart of the Ancient Dragon.",
+      "event": "Horn of the Azure Dragon"
+    }
+  },
+  "ancientHeart": {
+    "type": [
+      "HERO"
+    ],
+    "slot": "MISC",
+    "value": 40000,
+    "graphics": {
+      "image": "ke07/artifact/ancientHeart_icon.png",
+      "scenarioBonus": "ke07/artifact/ancientHeart_scenario.png",
+      "map": "ke07/artifact/ancientHeart_map.def"
+    },
+    "class": "RELIC",
+    "components": [
+      "faerieEye",
+      "rustFang",
+      "crystalScale",
+      "azureHorn"
+    ],
+    "fusedComponents": true,
+    "text": {
+      "name": "Heart of the Ancient Dragon",
+      "description": "{Heart of the Ancient Dragon}\n\nPermanent fusion. Uses one accessory slot.",
+      "event": "Heart of the Ancient Dragon"
+    }
+  }
+}
