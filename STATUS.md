@@ -76,3 +76,6 @@ Profil docelowy 15 miast w profile.json. VCMI07_Mac.command i check_profile.py s
 
 ## Profil testowy v0.7
 Eksport osobnego presetu z wyłączonym HotA Skills i 13 podmodami. Dane Maca poza repozytorium. Lokalne testy reguł i regresji przeszły. Workflow GitHub Actions bez budowania gry.
+
+## Integracja kompilacyjna z silnikiem
+GitHub Actions odtwarza łatki v0.6 oraz v07-fusion na czystym d9c2c7e. Kontrola typów w ArtifactUtils, GameStatePackVisitor, CGameHandler i adapterze. Test serializatora dotyczy izolowanych danych Kingdom, nie rzeczywistych zapisów kampanii. Bez linkowania całej gry.
