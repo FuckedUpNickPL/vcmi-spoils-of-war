@@ -79,3 +79,5 @@ Eksport osobnego presetu z wyłączonym HotA Skills i 13 podmodami. Dane Maca po
 
 ## Integracja kompilacyjna z silnikiem
 GitHub Actions odtwarza łatki v0.6 oraz v07-fusion na czystym d9c2c7e. Kontrola typów w ArtifactUtils, GameStatePackVisitor, CGameHandler i adapterze. Test serializatora dotyczy izolowanych danych Kingdom, nie rzeczywistych zapisów kampanii. Bez linkowania całej gry.
+
+Sprawdzono lokalnie klienta i serwer na 1.7.3. Interfejs ukrywa niedostępne fuzje KE z wyposażenia. Test 32 układów slotów zachowuje równoległą propozycję spoza KE. Zapis i odczyt CMemorySerializer przeszły.

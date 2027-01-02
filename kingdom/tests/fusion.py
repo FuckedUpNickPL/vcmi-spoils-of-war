@@ -39,6 +39,7 @@ struct CArtifact {
  const auto& getPossibleSlots()const{return slots;}
 };
 '''
+ui=code[code.index('assemblyPossibilities.erase'):].replace('ArtifactUtils::','')
 tests=r'''
 int main(){
  CArtifact result;
@@ -54,6 +55,14 @@ int main(){
   }
   auto before=s.contents;
   assert(kingdomFusionSlot(s,P::HEAD,result)==expected);
+  CArtifact native;
+  native.scope="other";
+  const auto hero=&s;
+  const auto slot=P::HEAD;
+  std::vector<const CArtifact*> assemblyPossibilities{&result,&native};
+  '''+ui+r'''
+  assert(assemblyPossibilities.back()==&native);
+  assert(assemblyPossibilities.size()==(expected==P::PRE_FIRST ? 1u : 2u));
   assert(before==s.contents);
   assert(!kingdomFusionSlot(s,P::BAG,result));
   s.contents.erase(P(2));s.contents[P(18)]=2;
@@ -71,4 +80,4 @@ with tempfile.TemporaryDirectory() as tmp:
     exe=Path(tmp)/'fusion'
     subprocess.run([os.environ.get('CXX','c++'),'-std=c++17','-x','c++','-','-o',exe],input=stub+fn+tests,text=True,check=True)
     subprocess.run([exe],check=True)
-print('PASS: fusion helper, 32 occupancy patterns')
+print('PASS: fusion helper and client, 32 occupancy patterns')

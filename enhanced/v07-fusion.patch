@@ -91,3 +91,20 @@
  			&& !destArtifact->canBePutAt(hero, ArtifactPosition::BACKPACK_START, true))
  		{
  			COMPLAIN_RET("assembleArtifacts: It's impossible to give the artholder requested artifact!");
+diff --git a/client/ArtifactsUIController.cpp b/client/ArtifactsUIController.cpp
+index da41f52..69ca2ff 100644
+--- a/client/ArtifactsUIController.cpp
++++ b/client/ArtifactsUIController.cpp
+@@ -58,6 +58,12 @@ bool ArtifactsUIController::askToAssemble(const CGHeroInstance * hero, const Art
+ 	if(numOfArtsAskAssembleSession != 0)
+ 		numOfArtsAskAssembleSession--;
+ 	auto assemblyPossibilities = ArtifactUtils::assemblyPossibilities(hero, art->getTypeId(), onlyEquipped);
++	// Do not offer an irreversible fusion which the server cannot place.
++	assemblyPossibilities.erase(std::remove_if(assemblyPossibilities.begin(), assemblyPossibilities.end(),
++		[hero, slot](const CArtifact * result)
++		{
++			return ArtifactUtils::kingdomFusionSlot(*hero, slot, *result) == ArtifactPosition::PRE_FIRST;
++		}), assemblyPossibilities.end());
+ 	if(!assemblyPossibilities.empty())
+ 	{
+ 		auto askThread = new std::thread([this, hero, slot, assemblyPossibilities, checkIgnored]() -> void

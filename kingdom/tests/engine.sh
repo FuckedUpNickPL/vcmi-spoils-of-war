@@ -8,7 +8,7 @@ bash enhanced/check.sh "$src"
 git -C "$src" apply ../enhanced/v07-fusion.patch
 bash kingdom/tests/run.sh "$PWD/$src"
 cd "$src"
-for unit in lib/entities/artifact/ArtifactUtils.cpp lib/gameState/GameStatePackVisitor.cpp server/CGameHandler.cpp; do
+for unit in lib/entities/artifact/ArtifactUtils.cpp lib/gameState/GameStatePackVisitor.cpp server/CGameHandler.cpp client/ArtifactsUIController.cpp; do
   echo "Checking $unit"
   "${CXX:-c++}" -std=c++20 -I. -Ilib -Iinclude -I"${unit%%/*}" -fsyntax-only "$unit"
 done
