@@ -1,6 +1,6 @@
-# Artefakty • 41 projektów
+# Artefakty • 65 projektów
 
-files.csv zawiera 123 pliki. 27 części i 9 kompletów frakcyjnych, 4 części i jeden komplet smoczy. Poniżej kolejność motywów. Każdy komplet ma mieć osobną czytelną sylwetkę i zachować wspólny materiał z jego częściami.
+files.csv zawiera 195 plików. 45 części i 15 kompletów frakcyjnych, 4 części i jeden komplet smoczy. Poniżej kolejność motywów. Każdy komplet ma mieć osobną czytelną sylwetkę i zachować wspólny materiał z jego częściami.
 
 | Zestaw | Części |
 |---|---|
@@ -14,6 +14,12 @@ files.csv zawiera 123 pliki. 27 części i 9 kompletów frakcyjnych, 4 części 
 | Tajemnica Bagien | Korona Hydry • Kieł Pradawnej Bestii • Amulet Bagien |
 | Wieczny Płomień | Korona Ognia • Pióro Feniksa • Kryształ Odrodzenia |
 | Serce Pradawnego Smoka | Oko Czarodziejskiego • Kieł Rdzawego • Łuska Kryształowego • Róg Błękitnego |
+| Kompas Władcy Głębin | Igła Łowcy • Soczewka Głębin • Macka Krakena |
+| Rdzeń Wiecznej Maszyny | Wirnik Świtu • Tłok Tytana • Cewa Mistrza |
+| Róg Wiecznej Zimy | Cios Praojca • Ustnik Skalda • Gwóźdź Zmarzliny |
+| Naszyjnik Krwawego Księżyca | Kieł Pajęczej Królowej • Łańcuch Łowczyni • Kamień Zaćmienia |
+| Latarnia Wygnańców | Płomień Ocalonych • Kajdany Wyzwolonych • Kryształ Ostatniej Nadziei |
+| Dziedzictwo Runicznych Królów | Korona Górskich Władców • Młot Pradawnej Kuźni • Serce Nidhogga |
 
 ## Eksport jednego projektu
 

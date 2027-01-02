@@ -17,6 +17,16 @@ def flatten(data,prefix=''):
         elif type(v)==int:yield f'inline constexpr int {name}={v};'
 lines=['#pragma once','#include <array>','#include <string_view>','namespace ke07::cfg {']
 lines.extend(flatten({k:v for k,v in b.items() if k not in ('units','buildings')}))
+nidhogg=json.loads((root/'Nidhogg_VIII.json').read_text())
+assert nidhogg['source']=='demonicfafnir' and nidhogg['target']=='runicNidhogg'
+assert nidhogg['gold']-3500==nidhogg['upgradeGold'] and nidhogg['rareAmount']-2==nidhogg['upgradeOre']
+assert nidhogg['maxTriggersPerStackRound']==1 and nidhogg['rareResource']=='ore'
+lines.extend(flatten({k:v for k,v in nidhogg.items() if type(v)==int},'runic_'))
+lines+=['struct Stage { std::string_view id,pl,en; int gold,wood,ore,rare; };','inline constexpr std::array<Stage,10> stages{{']
+for key,cost in b['buildings'].items():
+    fields=[key,*cat['buildings'][key],cost['gold'],cost['wood'],cost['ore'],cost['rareTotal']]
+    lines.append(' {'+','.join(json.dumps(x,ensure_ascii=False) for x in fields)+'},')
+lines.append('}};')
 lines+=['struct Path { std::string_view id; std::array<std::string_view,4> skills; };','inline constexpr std::array<Path,10> paths{{']
 for k,v in cat['specializations'].items():
     assert len(set(v['skills']))==4
@@ -24,8 +34,33 @@ for k,v in cat['specializations'].items():
 lines+=['}};','}']
 (out/'balance.h').write_text('\n'.join(lines)+'\n')
 assert [sum(d[k] for d in b['buildings'].values()) for k in ('gold','wood','ore','rareTotal')]==[342500,165,165,100]
-assert len(cat['sets'])==10 and sum(len(s['parts']) for s in cat['sets'].values())==31
+assert len(cat['sets'])==16 and sum(len(s['parts']) for s in cat['sets'].values())==49
+# Merge these fields into the final artifact definitions before registration.
+recipes={}
+used=set()
+for key,item in cat['sets'].items():
+    parts=[part['id'] for part in item['parts']]
+    assert len(parts)==len(set(parts))==(4 if key=='dragon' else 3)
+    assert not used.intersection(parts) and item['id'] not in recipes
+    assert item['slot']=='MISC' and item['fusedComponents'] is True
+    used.update(parts)
+    recipes[item['id']]=dict(slot=item['slot'],fusedComponents=item['fusedComponents'],components=parts)
+assert used.isdisjoint(recipes)
+write(out/'fusion-recipes.json',recipes)
 assert set(cat['upgrades'].values())==set(b['units'])
+components=[]
+rates={}
+for faction in 'castle rampart tower inferno necropolis dungeon stronghold fortress conflux'.split():
+    for part in cat['sets'][faction]['parts']:
+        bonus=part['bonus']
+        effect=bonus['effect']
+        amount=bonus['amount']
+        # Non-stacking overlapping selectors must agree on their value.
+        assert rates.setdefault((faction,effect),amount)==amount
+        components.append('  {'+', '.join(map(json.dumps,[part['id'],faction,bonus['line'],effect,amount]))+'},')
+assert len(components)==27
+(out/'components.inc').write_text('inline constexpr ComponentRule componentRules[] = {\n'+'\n'.join(components)+'\n};\n')
+
 if len(sys.argv)<3:sys.exit(0)
 vcmi,wog=map(Path,sys.argv[1:3])
 def read(k):

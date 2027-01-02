@@ -21,15 +21,9 @@ for key,obj in catalog['specializations'].items():
 for i,name in enumerate(['Basic','Advanced','Expert']):
     for v,w,h in [('small',32,32),('medium',44,44),('large',82,93),('scenarioBonus',58,64)]:
         add('skill','engineering'+name,'Inżynieria Wojenna '+str(i+1),name+' War Engineering',v,w,h,'images.'+v,'ikona umiejętności')
-for i in range(1,6):
-    for v,w,h in [('list',30,6),('profile',50,10)]:
-        add('rank',str(i),'Ranga '+str(i),'Rank '+str(i),v,w,h,'osobna warstwa ImagePath','pasek pod portretem, '+str(i)+' gwiazdek',stage='proponowany rozmiar, test UI')
-assert len(set(r[0] for r in rows))==59
-for faction in catalog['sets']:
-    if faction=='dragon':continue
-    for key,(pl,en) in catalog['buildings'].items():
-        add('hall',key,pl+' ('+faction+')',en+' ('+faction+')',faction,150,70,'clientInfo.buildingsIcons, klatka wg ID','panel budowy','png','propozycja, potwierdzić układ miasta')
-assert len({r[4].lower() for r in rows})==len(rows)==255
+add('rank','star','Gwiazdka rangi','Rank star','texture',10,10,'powtórzenie 1–5 razy','pasek pod portretem',stage='zatwierdzona')
+assert len(set(r[0] for r in rows))==79
+assert len({r[4].lower() for r in rows})==len(rows)==228
 with (root/'ASSETS_V07.csv').open('w',encoding='utf-8-sig',newline='') as f:
     out=csv.writer(f,delimiter=';',lineterminator='\n')
     out.writerow('ID wariant PL EN ścieżka format szerokość wysokość alfa zastosowanie ładowanie licencja status'.split())
@@ -47,4 +41,4 @@ if len(sys.argv)>1:
             valid=data[4:16]==struct.pack('<III',*row[6:8],1)
         if not valid: errors.append(str(path))
     if errors:sys.exit(f'{len(errors)} missing/invalid headers: {errors[:3]}')
-print('PASS: 59 base designs, 165 base exports, 90 proposed hall frames')
+print('PASS: 79 base designs, 228 base exports')

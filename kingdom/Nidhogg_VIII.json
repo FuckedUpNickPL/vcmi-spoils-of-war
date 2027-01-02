@@ -1,0 +1,30 @@
+{
+  "artifactNo": 62,
+  "source": "demonicfafnir",
+  "sourceName": "Nidhogg",
+  "namePL": "Nidhogg Runiczny",
+  "status": "Zatwierdzony projekt VIII, 02.01.2027. Balans do testów w grze.",
+  "defensePenalty": 2,
+  "baseMod": "highlands-town",
+  "referenceVersion": "3.04",
+  "faction": "highlands",
+  "requires": [
+    "hota.bulwark",
+    "highlands-town"
+  ],
+  "attack": 28,
+  "defense": 34,
+  "damageMin": 45,
+  "damageMax": 60,
+  "hp": 440,
+  "speed": 9,
+  "gold": 8500,
+  "rareResource": "ore",
+  "rareAmount": 6,
+  "level": 8,
+  "target": "runicNidhogg",
+  "upgradeGold": 5000,
+  "upgradeOre": 4,
+  "abilityPL": "Runa Kuźni",
+  "maxTriggersPerStackRound": 1
+}

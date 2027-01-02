@@ -25,6 +25,10 @@ struct HeroPath {
   }
   return false;
  }
+ int visibleStars(int level) const {
+  for(const auto &path:cfg::paths)if(path.id==acquired)return rank(level);
+  return 0;
+ }
  template<class H> void serialize(H & h){h & acquired;}
 };
 struct Perks { int discount,hp,speed,damage; };

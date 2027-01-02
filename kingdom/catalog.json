@@ -5,25 +5,41 @@
       "pl": "Przymierze Niebios",
       "en": "Covenant of Heaven",
       "effectsPL": "+50% wskrzeszenia aniołów, +15% HP aniołów, +1 morale armii, +10% obrażeń Zamku.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "seraphCrown",
           "pl": "Korona Serafinów",
           "en": "Seraph Crown",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "angel",
+            "effect": "hpPct",
+            "amount": 5
+          }
         },
         {
           "id": "heavenlySword",
           "pl": "Miecz Niebios",
           "en": "Sword of Heaven",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "all",
+            "effect": "damagePct",
+            "amount": 5
+          }
         },
         {
           "id": "eternalAmulet",
           "pl": "Amulet Wiecznego Życia",
           "en": "Amulet of Eternal Life",
-          "proposedSlot": "NECK"
+          "proposedSlot": "NECK",
+          "bonus": {
+            "line": "angel",
+            "effect": "resurrectionPct",
+            "amount": 20
+          }
         }
       ]
     },
@@ -32,25 +48,41 @@
       "pl": "Dziedzictwo Smoków",
       "en": "Legacy of Dragons",
       "effectsPL": "+20% HP smoków, +15% ich obrażeń, +1 szybkości Bastionu, +10% obrażeń dystansowych Bastionu.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "emeraldCrown",
           "pl": "Korona Szmaragdów",
           "en": "Emerald Crown",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "dragon",
+            "effect": "damagePct",
+            "amount": 5
+          }
         },
         {
           "id": "goldenHeart",
           "pl": "Serce Złotego Smoka",
           "en": "Heart of the Golden Dragon",
-          "proposedSlot": "NECK"
+          "proposedSlot": "NECK",
+          "bonus": {
+            "line": "dragon",
+            "effect": "hpPct",
+            "amount": 10
+          }
         },
         {
           "id": "forestRing",
           "pl": "Pierścień Pradawnego Lasu",
           "en": "Ring of the Ancient Forest",
-          "proposedSlot": "RING"
+          "proposedSlot": "RING",
+          "bonus": {
+            "line": "all",
+            "effect": "rangedDamagePct",
+            "amount": 5
+          }
         }
       ]
     },
@@ -59,25 +91,41 @@
       "pl": "Potęga Tytanów",
       "en": "Might of Titans",
       "effectsPL": "+25% obrażeń dystansowych tytanów i władców gromów, +25% pioruna, +10% HP Fortecy, +2 ataku strzelców Fortecy.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "stormCrown",
           "pl": "Korona Burz",
           "en": "Crown of Storms",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "shooter",
+            "effect": "attack",
+            "amount": 1
+          }
         },
         {
           "id": "lightningSceptre",
           "pl": "Berło Piorunów",
           "en": "Sceptre of Lightning",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "all",
+            "effect": "lightningDamagePct",
+            "amount": 10
+          }
         },
         {
           "id": "titanCore",
           "pl": "Rdzeń Tytana",
           "en": "Titan Core",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "all",
+            "effect": "hpPct",
+            "amount": 5
+          }
         }
       ]
     },
@@ -86,25 +134,41 @@
       "pl": "Władza Otchłani",
       "en": "Dominion of the Abyss",
       "effectsPL": "+25% obrażeń diabłów/baronów, +10 pp petryfikacji, +1 szybkości Inferno, +15% odporności na obrażenia ognia.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "hellCrown",
           "pl": "Korona Piekieł",
           "en": "Crown of Hell",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "hellBaron",
+            "effect": "petrifyPP",
+            "amount": 5
+          }
         },
         {
           "id": "doomBlade",
           "pl": "Ostrze Zagłady",
           "en": "Blade of Doom",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "devil",
+            "effect": "damagePct",
+            "amount": 10
+          }
         },
         {
           "id": "demonHeart",
           "pl": "Serce Demona",
           "en": "Demon Heart",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "all",
+            "effect": "incomingFirePct",
+            "amount": -5
+          }
         }
       ]
     },
@@ -113,25 +177,41 @@
       "pl": "Pakt Nieśmiertelności",
       "en": "Pact of Immortality",
       "effectsPL": "+15 pp drenażu krwawych smoków, +20% HP smoków Nekropolii, +10% HP pozostałych nieumarłych, +1 szybkości Nekropolii.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "deadCrown",
           "pl": "Korona Umarłych",
           "en": "Crown of the Dead",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "undead",
+            "effect": "hpPct",
+            "amount": 5
+          }
         },
         {
           "id": "eternalBook",
           "pl": "Księga Wieczności",
           "en": "Book of Eternity",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "bloodDragon",
+            "effect": "drainPP",
+            "amount": 5
+          }
         },
         {
           "id": "soulAmulet",
           "pl": "Amulet Dusz",
           "en": "Amulet of Souls",
-          "proposedSlot": "NECK"
+          "proposedSlot": "NECK",
+          "bonus": {
+            "line": "dragon",
+            "effect": "hpPct",
+            "amount": 5
+          }
         }
       ]
     },
@@ -140,25 +220,41 @@
       "pl": "Krew Smoczych Władców",
       "en": "Blood of the Dragon Lords",
       "effectsPL": "+2 szybkości smoków, +20% obrażeń smoków, +15% HP smoków, +10% obrażeń Lochu.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "blackCrown",
           "pl": "Korona Czarnego Smoka",
           "en": "Crown of the Black Dragon",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "dragon",
+            "effect": "speed",
+            "amount": 1
+          }
         },
         {
           "id": "bloodyClaw",
           "pl": "Krwawy Szpon",
           "en": "Bloody Claw",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "dragon",
+            "effect": "damagePct",
+            "amount": 10
+          }
         },
         {
           "id": "abyssHeart",
           "pl": "Serce Otchłani",
           "en": "Heart of the Abyss",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "dragon",
+            "effect": "hpPct",
+            "amount": 5
+          }
         }
       ]
     },
@@ -167,25 +263,41 @@
       "pl": "Dziedzictwo Kolosów",
       "en": "Legacy of Colossi",
       "effectsPL": "+5 ataku behemotów, +20% HP behemotów, +1 kontratak widmowych, +15% obrażeń fizycznych Twierdzy.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "colossusHelm",
           "pl": "Hełm Kolosa",
           "en": "Helm of the Colossus",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "behemoth",
+            "effect": "attack",
+            "amount": 2
+          }
         },
         {
           "id": "ancestralClaws",
           "pl": "Szpony Przodków",
           "en": "Claws of the Ancestors",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "all",
+            "effect": "physicalDamagePct",
+            "amount": 5
+          }
         },
         {
           "id": "titanBelt",
           "pl": "Pas Tytanicznej Siły",
           "en": "Belt of Titanic Strength",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "behemoth",
+            "effect": "hpPct",
+            "amount": 10
+          }
         }
       ]
     },
@@ -194,25 +306,41 @@
       "pl": "Tajemnica Bagien",
       "en": "Secret of the Marsh",
       "effectsPL": "+5 obrony hydry, regeneracja 15% zamiast 10%, +20% HP hydry, +10% redukcji fizycznej Cytadeli.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "hydraCrown",
           "pl": "Korona Hydry",
           "en": "Hydra Crown",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "hydra",
+            "effect": "defense",
+            "amount": 2
+          }
         },
         {
           "id": "ancientFang",
           "pl": "Kieł Pradawnej Bestii",
           "en": "Fang of the Ancient Beast",
-          "proposedSlot": "RIGHT_HAND"
+          "proposedSlot": "RIGHT_HAND",
+          "bonus": {
+            "line": "hydra",
+            "effect": "hpPct",
+            "amount": 5
+          }
         },
         {
           "id": "marshAmulet",
           "pl": "Amulet Bagien",
           "en": "Swamp Amulet",
-          "proposedSlot": "NECK"
+          "proposedSlot": "NECK",
+          "bonus": {
+            "line": "all",
+            "effect": "incomingPhysicalPct",
+            "amount": -5
+          }
         }
       ]
     },
@@ -221,25 +349,41 @@
       "pl": "Wieczny Płomień",
       "en": "Eternal Flame",
       "effectsPL": "Odrodzenie 75% zamiast 60%, +20% obrażeń feniksów, +1 szybkości Wrót, +15% HP żywiołaków.",
-      "proposedSlot": "HEAD",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "fireCrown",
           "pl": "Korona Ognia",
           "en": "Crown of Fire",
-          "proposedSlot": "HEAD"
+          "proposedSlot": "HEAD",
+          "bonus": {
+            "line": "phoenix",
+            "effect": "damagePct",
+            "amount": 5
+          }
         },
         {
           "id": "phoenixFeather",
           "pl": "Pióro Feniksa",
           "en": "Phoenix Feather",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "phoenixVIII",
+            "effect": "rebirthPP",
+            "amount": 5
+          }
         },
         {
           "id": "rebirthCrystal",
           "pl": "Kryształ Odrodzenia",
           "en": "Crystal of Rebirth",
-          "proposedSlot": "MISC"
+          "proposedSlot": "MISC",
+          "bonus": {
+            "line": "elemental",
+            "effect": "hpPct",
+            "amount": 5
+          }
         }
       ]
     },
@@ -248,7 +392,8 @@
       "pl": "Serce Pradawnego Smoka",
       "en": "Heart of the Ancient Dragon",
       "effectsPL": "+5 A/D, +20% HP, +15% obrażeń fizycznych i magicznych, +2 szybkości, zniżka 20% na pradawne transformacje; zastępuje odpowiednie premie składników.",
-      "proposedSlot": "MISC",
+      "slot": "MISC",
+      "fusedComponents": true,
       "parts": [
         {
           "id": "faerieEye",
@@ -277,6 +422,178 @@
           "en": "Horn of the Azure Dragon",
           "proposedSlot": "HEAD",
           "effectPL": "+1 szybkości"
+        }
+      ]
+    },
+    "cove": {
+      "id": "abyssCompass",
+      "pl": "Kompas Władcy Głębin",
+      "en": "Compass of the Lord of the Depths",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+2 do ataku i +1 do szybkości oddziałów Przystani.\n+15% HP węży morskich, haspidów i lewiatanów.\nUlepszenie: Haspid → Lewiatan Otchłani.\nKoszt ulepszenia w złocie spada o 30%.\nZ właściwą specjalizacją zniżka wynosi maksymalnie 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "hunterNeedle",
+          "pl": "Igła Łowcy",
+          "en": "Hunter’s Needle",
+          "effectPL": "Oddziały Przystani otrzymują +1 do ataku."
+        },
+        {
+          "id": "depthsLens",
+          "pl": "Soczewka Głębin",
+          "en": "Lens of the Depths",
+          "effectPL": "Zdrowie jednostek z linii węży morskich wzrasta o 5%."
+        },
+        {
+          "id": "krakenTentacle",
+          "pl": "Macka Krakena",
+          "en": "Kraken Tentacle",
+          "effectPL": "W pierwszej rundzie walki oddziały Przystani otrzymują +1 do szybkości."
+        }
+      ]
+    },
+    "factory": {
+      "id": "eternalEngineCore",
+      "pl": "Rdzeń Wiecznej Maszyny",
+      "en": "Core of the Eternal Machine",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+2 do obrony wszystkich oddziałów Fabryki.\n+1 do szybkości jednostek z linii kuatla.\n+15% HP jednostek z linii dreadnoughta.\nUlepszenia VIII: Kuatl Słoneczny i Kolos Kuźni.\nKoszt w złocie spada o 30%, ze specjalizacją maksymalnie o 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "dawnRotor",
+          "pl": "Wirnik Świtu",
+          "en": "Dawn Rotor",
+          "effectPL": "W pierwszej rundzie walki jednostki z linii kuatla otrzymują +1 do szybkości."
+        },
+        {
+          "id": "titanPiston",
+          "pl": "Tłok Tytana",
+          "en": "Titan Piston",
+          "effectPL": "Zdrowie jednostek z linii dreadnoughta wzrasta o 5%."
+        },
+        {
+          "id": "masterCoil",
+          "pl": "Cewa Mistrza",
+          "en": "Master’s Coil",
+          "effectPL": "Oddziały Fabryki otrzymują +1 do obrony."
+        }
+      ]
+    },
+    "bulwark": {
+      "id": "eternalWinterHorn",
+      "pl": "Róg Wiecznej Zimy",
+      "en": "Horn of Eternal Winter",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+3 do obrony wszystkich oddziałów Bulwarku.\n+15% HP mamutów, jotunnów i ich ulepszeń.\nW 1. rundzie: o 10% mniej obrażeń od ataków wręcz.\nUlepszenie VIII: Jarl Wiecznej Zimy.\nKoszt w złocie spada o 30%, ze specjalizacją maksymalnie o 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "ancestorTusk",
+          "pl": "Cios Praojca",
+          "en": "Forefather’s Tusk",
+          "effectPL": "Mamuty i jotunnowie wraz z ulepszeniami zyskują 5% zdrowia."
+        },
+        {
+          "id": "skaldMouthpiece",
+          "pl": "Ustnik Skalda",
+          "en": "Skald’s Mouthpiece",
+          "effectPL": "Oddziały Bulwarku otrzymują +1 do obrony."
+        },
+        {
+          "id": "frostNail",
+          "pl": "Gwóźdź Zmarzliny",
+          "en": "Frost Nail",
+          "effectPL": "W pierwszej rundzie walki oddziały Bulwarku otrzymują o 5% mniej obrażeń od ataków wręcz."
+        }
+      ]
+    },
+    "grove": {
+      "id": "bloodMoonNecklace",
+      "pl": "Naszyjnik Krwawego Księżyca",
+      "en": "Blood Moon Necklace",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+2 do ataku wszystkich oddziałów Gaju.\nW drugiej rundzie: +1 do szybkości oddziałów Gaju.\nŁowczynie i jednostki pajęcze: +15% obrażeń fizycznych.\nUlepszenie VIII: Smok Zaćmienia.\nKoszt w złocie spada o 30%, ze specjalizacją maksymalnie o 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "spiderQueenFang",
+          "pl": "Kieł Pajęczej Królowej",
+          "en": "Spider Queen’s Fang",
+          "effectPL": "Jednostki z linii Pajęczej Księżniczki zadają o 5% więcej obrażeń fizycznych."
+        },
+        {
+          "id": "huntressChain",
+          "pl": "Łańcuch Łowczyni",
+          "en": "Huntress’s Chain",
+          "effectPL": "Oddziały Gaju otrzymują +1 do ataku."
+        },
+        {
+          "id": "eclipseStone",
+          "pl": "Kamień Zaćmienia",
+          "en": "Eclipse Stone",
+          "effectPL": "W drugiej rundzie walki łowczynie Gaju otrzymują +1 do szybkości."
+        }
+      ]
+    },
+    "refugee": {
+      "id": "exilesLantern",
+      "pl": "Latarnia Wygnańców",
+      "en": "Lantern of the Exiles",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+3 do ataku i obrony oddziałów Enklawy.\n+15% zdrowia oddziałów Enklawy.\n+1 do morale tylko dla jednostek Enklawy, na które działa morale.\nUlepszenia VIII: Smoczy Kolos i Władca Zagłady.\nKoszt obu ulepszeń w złocie spada o 30%, ze specjalizacją do 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "survivorsFlame",
+          "pl": "Płomień Ocalonych",
+          "en": "Flame of the Survivors",
+          "effectPL": "Zdrowie oddziałów Enklawy wzrasta o 5%."
+        },
+        {
+          "id": "liberatedShackles",
+          "pl": "Kajdany Wyzwolonych",
+          "en": "Shackles of the Liberated",
+          "effectPL": "Oddziały Enklawy otrzymują +2 do obrony."
+        },
+        {
+          "id": "lastHopeCrystal",
+          "pl": "Kryształ Ostatniej Nadziei",
+          "en": "Crystal of Last Hope",
+          "effectPL": "Jednostki Enklawy, na które działa morale, otrzymują +1 do morale."
+        }
+      ]
+    },
+    "highlands": {
+      "id": "runicKingsLegacy",
+      "pl": "Dziedzictwo Runicznych Królów",
+      "en": "Legacy of the Runic Kings",
+      "effectEN": "Highlands troops gain +2 Attack and +2 Defense.\nHighlands troops deal 10% more melee damage.\nFafnirs, Nidhoggs and Runic Nidhoggs gain 15% more health.\nUnlocks the Tier VIII upgrade from Nidhogg to Runic Nidhogg.\nReduces the gold cost of this upgrade by 30%, up to 40% with the corresponding specialization. Ore costs are unchanged.\nThe assembled artifact replaces the bonuses of its components.",
+      "slot": "MISC",
+      "fusedComponents": true,
+      "effectsPL": "+2 do ataku i obrony oddziałów Wyżyn.\n+10% obrażeń wręcz oddziałów Wyżyn.\n+15% zdrowia linii Fafnira, w tym formy VIII.\nUlepszenie VIII: Nidhogg → Nidhogg Runiczny.\nZniżka na złoto: 30%, z właściwą specjalizacją do 40%.\nPremie kompletu zastępują premie składników.",
+      "parts": [
+        {
+          "id": "mountainLordsCrown",
+          "pl": "Korona Górskich Władców",
+          "en": "Crown of the Mountain Lords",
+          "effectEN": "Highlands troops gain +1 Defense.",
+          "effectPL": "Oddziały Wyżyn otrzymują +1 do obrony."
+        },
+        {
+          "id": "primordialForgeHammer",
+          "pl": "Młot Pradawnej Kuźni",
+          "en": "Hammer of the Primordial Forge",
+          "effectEN": "Highlands troops deal 5% more melee damage.",
+          "effectPL": "Oddziały Wyżyn zadają o 5% więcej obrażeń wręcz."
+        },
+        {
+          "id": "nidhoggHeart",
+          "pl": "Serce Nidhogga",
+          "en": "Heart of Nidhogg",
+          "effectEN": "Fafnirs, Nidhoggs and Runic Nidhoggs gain 5% more health.",
+          "effectPL": "Zdrowie jednostek z linii Fafnira wzrasta o 5%."
         }
       ]
     }
@@ -418,16 +735,16 @@
       "Royal Barracks"
     ],
     "academy1": [
-      "Akademia I",
-      "Academy I"
+      "Akademia Transformacji I",
+      "Transformation Academy I"
     ],
     "academy2": [
-      "Akademia II",
-      "Academy II"
+      "Akademia Transformacji II",
+      "Transformation Academy II"
     ],
     "academy3": [
-      "Akademia III",
-      "Academy III"
+      "Akademia Transformacji III",
+      "Transformation Academy III"
     ],
     "legendaryDwelling": [
       "Legendarne Siedlisko",

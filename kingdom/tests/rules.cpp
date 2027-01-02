@@ -1,9 +1,80 @@
+#include "../rules/components.h"
+#include "../rules/runic.h"
+#include "../rules/town.h"
 #include "../rules/academy.h"
 #include "../rules/realm.h"
 #include <cassert>
 #include <iostream>
 using namespace ke07;
 int main(){
+ for(auto r: componentRules){
+  auto worn=[&](auto id){return id==r.id;};
+  auto match=[&](auto line){return line==r.line;};
+  assert(componentBonus(r.faction,r.effect,worn,match)==r.amount);
+  assert(componentBonus("other",r.effect,worn,match)==0);
+  assert(componentBonus(r.faction,r.effect,[](auto){return false;},match)==0);
+  if(r.line!="all") assert(componentBonus(r.faction,r.effect,worn,[](auto){return false;})==0);
+ }
+ auto all=[](auto){return true;};
+ assert(componentBonus("necropolis","hpPct",all,all)==5);
+ assert(60+componentBonus("conflux","rebirthPP",all,all)==65);
+ assert(componentBonus("fortress","incomingPhysicalPct",all,all)==-5);
+ {
+  HighlandsProfile h{true,false,true,true,true,true};
+  assert(!h.available());
+  h.town=true; assert(h.available());
+  h.bulwark=false; assert(!h.available());
+  ForgeTarget a,b;
+  ForgeAttacker x,y;
+  auto hit=ForgeHit::ActivePrimaryMelee;
+  for(auto other:{ForgeHit::Retaliation,ForgeHit::BreathSecondary,ForgeHit::Fire,ForgeHit::Shield,ForgeHit::Ranged})
+   assert(!x.afterDamage(a,0,true,other,1));
+  assert(!x.afterDamage(a,0,true,hit,0) && !x.afterDamage(a,0,false,hit,1));
+  assert(a.penalty(0,0)==0 && x.afterDamage(a,0,true,hit,1));
+  assert(!x.afterDamage(b,0,true,hit,2) && b.penalty(0,0)==0);
+  assert(y.afterDamage(a,0,true,hit,1) && a.penalty(0,0)==2 && a.penalty(0,3)==3);
+  assert(a.penalty(1,3)==3 && a.penalty(1,0)==0 && x.afterDamage(b,1,true,hit,2));
+  static_assert(cfg::runic_upgradeGold*70/100==3500 && cfg::runic_upgradeGold*60/100==3000 && cfg::runic_upgradeOre==4);
+ }
+ assert(HeroPath{}.visibleStars(40)==0);
+ assert(HeroPath{"unrecognized"}.visibleStars(40)==0);
+ for(const auto &p:cfg::paths){
+  HeroPath active{std::string(p.id)};
+  for(int n=0;n<5;++n){
+   int threshold=cfg::specialization_levels[n];
+   assert(active.visibleStars(threshold-1)==n);
+   assert(active.visibleStars(threshold)==n+1);
+  }
+ }
+ TownStages town;
+ auto branch=Branch::Academy;
+ assert(guildEntry(town,0).action==Entry::Hidden);
+ assert(!town.built(branch,"academy2"));
+ for(int guild=1;guild<=5;++guild){
+  auto e=guildEntry(town,guild);
+  assert(e.action==Entry::Requirements && !e.current && e.next->gold==7500);
+ }
+ for(int i=1;i<=3;i++){
+  auto step=town.stage(branch,1);
+  assert(step && step->gold==(7500<<(i-1)) && step->wood==5*i && step->ore==5*i && step->rare==5*(i-1));
+  assert(town.built(branch,step->id) && !town.built(branch,step->id));
+  for(int guild=1;guild<=5;guild++){
+   auto e=guildEntry(town,guild);
+   assert(e.action==Entry::Transform && e.tierLimit==std::min(8,i*3) && e.current==step);
+   assert(bool(e.next)==(i<3));
+  }
+ }
+ Request demo{{1,0,8,100,10},{2,1,8,100,10},100,3,false,false,true};
+ assert(!preview(demo));
+ demo.authorizedVIII=true;
+ assert(preview(demo)->after==8500);
+ demo.specialist=true;
+ assert(preview(demo)->after==9500);
+ for(int i:{0,1,2,4,5}){
+  auto b=Branch(i);
+  while(auto step=town.stage(b,1))assert(town.built(b,step->id));
+  assert(town.level(b)==(i==4?3:1));
+ }
  for(auto &path:cfg::paths){
   for(int n:{2,3,4})for(int level:{14,15,16,40}){
    HeroPath h;

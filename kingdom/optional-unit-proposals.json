@@ -1,0 +1,79 @@
+[
+  {
+    "artifactNo": 42,
+    "source": "haspid",
+    "namePL": "Lewiatan Otchłani",
+    "attack": 36,
+    "defense": 30,
+    "damageMin": 55,
+    "damageMax": 80,
+    "hp": 490,
+    "speed": 14
+  },
+  {
+    "artifactNo": 46,
+    "source": "crimsonCouatl",
+    "namePL": "Kuatl Słoneczny",
+    "attack": 31,
+    "defense": 30,
+    "damageMin": 40,
+    "damageMax": 60,
+    "hp": 360,
+    "speed": 17
+  },
+  {
+    "artifactNo": 46,
+    "source": "hotaJuggernaut",
+    "namePL": "Kolos Kuźni",
+    "attack": 33,
+    "defense": 39,
+    "damageMin": 60,
+    "damageMax": 85,
+    "hp": 570,
+    "speed": 8
+  },
+  {
+    "artifactNo": 50,
+    "source": "jotunnWarlord",
+    "namePL": "Jarl Wiecznej Zimy",
+    "attack": 32,
+    "defense": 38,
+    "damageMin": 55,
+    "damageMax": 75,
+    "hp": 530,
+    "speed": 11
+  },
+  {
+    "artifactNo": 54,
+    "source": "saphiredragon",
+    "namePL": "Smok Zaćmienia",
+    "attack": 24,
+    "defense": 37,
+    "damageMin": 55,
+    "damageMax": 70,
+    "hp": 570,
+    "speed": 12
+  },
+  {
+    "artifactNo": 58,
+    "source": "rfgcDragolemUp",
+    "namePL": "Smoczy Kolos",
+    "attack": 30,
+    "defense": 38,
+    "damageMin": 50,
+    "damageMax": 65,
+    "hp": 500,
+    "speed": 13
+  },
+  {
+    "artifactNo": 58,
+    "source": "rfgcAhriman",
+    "namePL": "Władca Zagłady",
+    "attack": 34,
+    "defense": 32,
+    "damageMin": 50,
+    "damageMax": 60,
+    "hp": 400,
+    "speed": 19
+  }
+]

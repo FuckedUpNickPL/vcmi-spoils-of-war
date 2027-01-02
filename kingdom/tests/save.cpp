@@ -1,3 +1,5 @@
+#include "../rules/runic.h"
+#include "../rules/town.h"
 #include "StdInc.h"
 #include "serializer/CMemorySerializer.h"
 #include "../rules/realm.h"
@@ -5,6 +7,14 @@ decltype(logGlobal) logGlobal{};
 using namespace ke07;
 int main(){
  CMemorySerializer s;
+ ForgeAttacker attacker,loaded; ForgeTarget victim,after;
+ assert(attacker.afterDamage(victim,3,true,ForgeHit::ActivePrimaryMelee,20));
+ s.oser & attacker & victim; s.iser & loaded & after;
+ assert(after.penalty(3,0)==2 && after.penalty(4,0)==0 && !loaded.afterDamage(after,3,true,ForgeHit::ActivePrimaryMelee,20));
+ TownStages town,restored;
+ assert(town.built(Branch::Academy,"academy1"));
+ s.oser & town; s.iser & restored;
+ assert(restored.levels==town.levels);
  HeroPath path{"dragons"},out;
  Realm realm,copy;
  Travel travel,trip;

@@ -1,3 +1,4 @@
+# ARCHIWUM: wycofany wariant osobnej panoramy. Nie używać do produkcji.
 """Castle menu proposal, isolated from the installed mod."""
 from copy import deepcopy
 def extend(hall):

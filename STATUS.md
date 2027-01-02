@@ -27,13 +27,52 @@ bash kingdom/tests/run.sh "$PWD/vcmi" /tmp/wog-config07
 2. Zintegrować uprawnienia, transakcje, miasta, pełny zakres umiejętności i kolejkę. Dodać migrację i testy prawdziwych zapisów, AI, PL/EN oraz widoczności mapy.
 3. Przyjąć oryginalne grafiki z licencjami, sprawdzić UI i rozgrywkę z modami. Dopiero po bramkach jeden workflow Intel i DMG, SHA-256 oraz próba na Monterey.
 
-## Pilotaż graficzny Castle
+## Aktualizacja • ponowne użycie budynków
 
-Źródła kontraktu i lokalnego pomiaru są w kingdom/reference07. Odtworzenie z katalogu repozytorium wymaga Python 3, Inkscape oraz checkoutu vcmi 1.7.3. Użyć nowego, pustego katalogu docelowego.
+Wycofano osobne panoramy, miniatury i miejsce Akademii. Pozostaje 59 projektów i 165 eksportów. Generator reference07/build.py przyjmuje ścieżkę silnika oraz pusty katalog wynikowy. Nie umieszczać prywatnych grafik w repozytorium.
 
-```sh
-python3 -B kingdom/reference07/test_reference.py
-python3 -B kingdom/reference07/build.py vcmi /tmp/VCMI_V07_Asset_References
-```
+Sprawdzono klucze 9 miast bazowych i 6 dodatkowych w publicznych konfiguracjach. [Plan i wyjątki](kingdom/TEST_PLAN.md). Dodano model etapów, kosztów i wejścia przez Gildię, podgląd wartości AI oraz osobny prototyp HTML. Testy UBSan, składnia adaptera VCMI, izolowany zapis w pamięci i 12 prób interakcji HTML przeszły. Nie ma jeszcze połączenia modelu z oknami VCMI, siecią, AI i pełnymi zapisami. Rzadkie zasoby nadal do uzgodnienia. Nie wykonano kompilacji macOS.
 
-Potwierdzono 38 rekordów struktur, 165 bazowych eksportów oraz 10 ikon i 30 warstw pilotażowych. Generator układu zachowuje wszystkie stare identyfikatory, dodaje 10 stanów w 6 miejscach, przenosi Silos poza pole Targowiska, sprawdza liczbę i geometrię pól. To propozycja, bez włączenia do klienta. Pomiary LOD i analiza kolizji przeszły na danych syntetycznych. Brak oryginalnych LOD i listy 6 frakcji modowych. 21 pozycji panoramy wymaga odczytu wymiarów, 9 pozycji Akademii ma proponowane 80×68. Nie wykonano pełnego buildu ani finalnych grafik.
+## Podgląd zasobów i rangi
+
+Przygotowano poza repozytorium prywatne porównania 12 ikon Inżynierii, 20 ikon specjalizacji oraz jednej tekstury star.png 10×10. Nowy kontrakt podglądu zastępuje dziesięć pasków w CSV układami dynamicznymi. 41 propozycji bazowych artefaktów do weryfikacji z lokalnymi modami. HeroPath::visibleStars obsługuje wyłącznie rozpoznaną nabytą specjalizację. Testy UBSan objęły wszystkie ścieżki i granice progów oraz puste i nieznane ID. Brak integracji graficznej i buildu.
+
+## Podgląd 02
+
+Zatwierdzono gwiazdkę i układ rang. Sprawdzono zgodność bajtową z poprzednią wersją. W prywatnym pakiecie VCMI_V07_Preview_02 odwrócono przekątną 12 ikon Inżynierii oraz zmiękczono granice symboli w 20 ikonach specjalizacji. Złożono 41 prób ikon ekwipunku 44×44 do oceny. Warianty mapowe i scenariuszowe artefaktów pozostają otwarte. Bez zmian balansu, instalacji i kompilacji.
+
+## Decyzje po podglądzie 03
+
+Zatwierdzono Inżynierię B (engineering_alt, odbicie lewo–prawo) oraz ikony 13 i 21 z wersji 03. Przed kolejnymi wizualizacjami omówić symbolikę kompletów, w szczególności 05, 09 i 25.
+
+## Sloty kompletów
+
+Proponowane miejsce wszystkich kompletów to boczne MISC. Bez zmiany slotów części. Do decyzji pozostaje blokowanie miejsc składników i rozkładanie. Kierunek ikon 05, 09, 25 zaakceptowany koncepcyjnie.
+
+## Zatwierdzona fuzja
+
+Wariant B dla 9 kompletów po 3 części i Serca Pradawnego Smoka z 4 części. Jeden MISC, bez blokad po składnikach i bez rozkładania. Generator sprawdza 31 unikalnych części i tworzy generated/fusion-recipes.json. To pola do połączenia z definicjami artefaktów. Pozostaje rejestracja i próba w grze, w tym pełny ekwipunek.
+
+## Przegląd 04 i miejsce fuzji
+
+Prywatna paczka 04 zawiera próby 05, 09 i 25. Pozostałe 38 ikon, Inżynieria B, specjalizacje i gwiazdka bez zmian. Czekają na ocenę przed wariantami mapowymi i premiami.
+
+enhanced/v07-fusion.patch nakładać po v06 na drzewo silnika. Zakłada zakres kingdom-evolution. Dla fuzji z założonej części wybiera zwalniany MISC lub pierwszy wolny. Przy pełnym wyposażeniu bez zwalnianego MISC proponowane jest bezpieczne odrzucenie przed transakcją. Kliknięcie części w plecaku zachowuje mechanikę silnika. Sprawdzono git apply --check, składnię trzech jednostek C++20 i 32 układy miejsc na atrapie. Brak testu uruchomionej gry, integracji z workflow wydania i rejestracji kompletnych artefaktów. Otwarte decyzje zebrano w kingdom/DECISIONS.md.
+
+## Integracja danych 65 • Wyżyny
+
+16 trwałych receptur MISC, 49 części. Receptura Wyżyn zgodna z potwierdzeniem, opisy PL/EN 62–65 w katalogu. 7 wcześniejszych propozycji VIII w osobnym pliku, bez aktywacji. Referencja VCMI 1.7.3 to highlands-town 3.04 z gałęzi vcmi-1.7, wymaga hota.bulwark. Starsze rozpoznanie 3.06 dotyczy innej wersji. Według audytu Windows działa jedynie teren, nie miasto. Do sprawdzenia też Enklawa. Należy powiązać bramkę dostępności z profilem przed ładowaniem ofert, nagród i ścieżek.
+
+Nidhogg_VIII.json zachowuje zatwierdzone parametry. Test izolowany Runy Kuźni i CMemorySerializer przeszedł. Brak podłączenia zdarzeń walki, zapisu pełnej gry i rejestracji jednostki. Pozostają AI value i fight value dla VIII, testy doświadczenia oraz wcześniejsze otwarte kwestie premii i slotów.
+
+Prywatny eksport przez python3 kingdom/pack_assets.py Manifest_65.json katalog_61 katalog_z_Wyzyny VCMI_V07_Preview_04 nowy_katalog. Wejście mapowe przy progu alfa 128, indeks 0 przezroczysty, 1–7 zarezerwowane. 65 DEF i 163 PNG zweryfikowane poza silnikiem, bez budowania DMG.
+
+## Zatwierdzenie 1 i 2
+27 premii w catalog.json i reguły components.h. Tylko założone części, wspólne dla AI i gracza, bez kumulacji 18/20. Po trwałej fuzji obowiązuje efekt zestawu w jednym MISC. Bez rabatów i dostępu do VIII za pojedyncze części. Podłączenie do walki i identyfikacja rodzin jednostek w silniku pozostają otwarte.
+Profil docelowy 15 miast w profile.json. VCMI07_Mac.command i check_profile.py sprawdzone na danych testowych Linux. Do sprawdzenia na Macu pozostają faktyczny profil, aliasy, domyślne podmody, zgodność Fused, dowódcy, machiny, ekonomia i alternatywne VIII. Bez pełnej kompilacji.
+
+## Mac – audyt profilu default
+410 manifestów, dwie aplikacje raportują 1.7.3. Profil obejmuje 15 miast. Do aktualizacji w osobnym profilu testowym WoG 9.1.77 → 9.1.82, Highlands 3.01 → 3.04 i Reworked Commanders 1.25 → 1.28. Wyłączyć hota.gamebalance.skills w profilu KE. Korekta wcześniejszej propozycji – manifest Reworked Commanders 1.28 (ebdad64a) wyklucza wake-of-gods.commanders, pozostawić standardowych dowódców wyłączonych jak na Macu. Skorygowano identyfikator WoG i filtrowanie ścieżek. Brak KE w skanie oczekiwany. Bez zmian instalacji, testu uruchomienia i weryfikacji zapisów.
+
+## Profil testowy v0.7
+Eksport osobnego presetu z wyłączonym HotA Skills i 13 podmodami. Dane Maca poza repozytorium. Lokalne testy reguł i regresji przeszły. Workflow GitHub Actions bez budowania gry.

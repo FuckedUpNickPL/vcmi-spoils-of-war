@@ -1,0 +1,3148 @@
+{
+  "castle": {
+    "faction": "castle",
+    "barracksProposal": {
+      "id": "dwellingUpLvl4",
+      "units": [
+        "swordsman",
+        "crusader"
+      ]
+    },
+    "icons": "HALLCSTL.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBCSHAL4.def",
+        "x": 0,
+        "y": 154,
+        "z": 1,
+        "campaignBonus": "BoCsHal4.pcx",
+        "border": "TOCSH401.bmp",
+        "area": "TZCSH401.bmp"
+      },
+      "marketplace": {
+        "animation": "TBCSMARK.def",
+        "x": 413,
+        "y": 264,
+        "z": 0,
+        "campaignBonus": "BoCsMrk1.pcx",
+        "border": "TOCSMRK1.bmp",
+        "area": "TZCSMRK1.bmp"
+      },
+      "castle": {
+        "animation": "TBCSCAS3.def",
+        "x": 478,
+        "y": 37,
+        "z": -5,
+        "campaignBonus": "BoCsCas3.pcx",
+        "border": "TOCSCAS3.bmp",
+        "area": "TZCSCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBCSUP_3.def",
+        "x": 176,
+        "y": 85,
+        "z": 0,
+        "campaignBonus": "BoCsSwd2.pcx",
+        "border": "TOCSSWD2.bmp",
+        "area": "TZCSSWD2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBCSUP_6.def",
+        "x": 303,
+        "y": 0,
+        "z": -2,
+        "campaignBonus": "BoCsAng2.pcx",
+        "border": "TOCSANG2.bmp",
+        "area": "TZCSANG2.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBCSMAGE.def",
+        "x": 707,
+        "y": 166,
+        "z": 1,
+        "campaignBonus": "BoCsMag1.pcx",
+        "border": "TOCSMAG1.bmp",
+        "area": "TZCSMAG1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBCSMAG2.def",
+        "x": 706,
+        "y": 135,
+        "z": 1,
+        "campaignBonus": "BoCsMag2.pcx",
+        "border": "TOCSMAG2.bmp",
+        "area": "TZCSMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBCSMAG3.def",
+        "x": 704,
+        "y": 107,
+        "z": 1,
+        "campaignBonus": "BoCsMag3.pcx",
+        "border": "TOCSM301.bmp",
+        "area": "TZCSM301.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBCSMAG4.def",
+        "x": 704,
+        "y": 76,
+        "z": 1,
+        "campaignBonus": "BoCsMag4.pcx",
+        "border": "TOCSM401.bmp",
+        "area": "TZCSM401.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": "dwellingUpLvl4",
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "conflux": {
+    "faction": "conflux",
+    "barracksProposal": {
+      "id": "dwellingUpLvl4",
+      "units": [
+        "fireElemental",
+        "energyElemental"
+      ]
+    },
+    "icons": "HALLELEM.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBELHAL4.def",
+        "x": 0,
+        "y": 164,
+        "z": 8,
+        "campaignBonus": "BoEhall4.pcx",
+        "border": "TOELHAL4.bmp",
+        "area": "TZELHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBELMARK.def",
+        "x": 347,
+        "y": 216,
+        "z": 8,
+        "campaignBonus": "BoEMark.pcx",
+        "border": "TOELMARK.bmp",
+        "area": "TZELMARK.bmp"
+      },
+      "castle": {
+        "animation": "TBELCAS3.def",
+        "x": 349,
+        "y": 101,
+        "z": 1,
+        "campaignBonus": "BoEcast3.pcx",
+        "border": "TOELCAS3.bmp",
+        "area": "TZELCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBELUP_3.def",
+        "x": 108,
+        "y": 131,
+        "z": 1,
+        "campaignBonus": "BoEup_3.pcx",
+        "border": "TOELUP_3.bmp",
+        "area": "TZELUP_3.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBELUP_6.def",
+        "x": 34,
+        "y": 0,
+        "z": 0,
+        "campaignBonus": "BoEup_6.pcx",
+        "border": "TOELUP_6.bmp",
+        "area": "TZELUP_6.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBELMAGE.def",
+        "x": 206,
+        "y": 58,
+        "z": 7,
+        "campaignBonus": "BoEgld1.pcx",
+        "border": "TOELMAGE.bmp",
+        "area": "TZELMAGE.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBELMAG2.def",
+        "x": 206,
+        "y": 58,
+        "z": 7,
+        "campaignBonus": "BoEgld2.pcx",
+        "border": "TOELMAG2.bmp",
+        "area": "TZELMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBELMAG3.def",
+        "x": 206,
+        "y": 58,
+        "z": 7,
+        "campaignBonus": "BoEgld3.pcx",
+        "border": "TOELMAG3.bmp",
+        "area": "TZELMAG3.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBELMAG4.def",
+        "x": 206,
+        "y": 58,
+        "z": 7,
+        "campaignBonus": "BoEgld4.pcx",
+        "border": "TOELMAG4.bmp",
+        "area": "TZELMAG4.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBELMAG5.def",
+        "x": 206,
+        "y": 58,
+        "z": 7,
+        "campaignBonus": "BoEgld5.pcx",
+        "border": "TOELMAG5.bmp",
+        "area": "TZELMAG5.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "dungeon": {
+    "faction": "dungeon",
+    "barracksProposal": {
+      "id": "dwellingUpLvl5",
+      "units": [
+        "minotaur",
+        "minotaurKing"
+      ]
+    },
+    "icons": "HALLDUNG.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBDNHAL4.def",
+        "x": 0,
+        "y": 203,
+        "campaignBonus": "BoDhall4.pcx",
+        "border": "TODHALL4.bmp",
+        "area": "TZDHALL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBDNMARK.def",
+        "x": 590,
+        "y": 318,
+        "z": -2,
+        "campaignBonus": "BoDmark1.pcx",
+        "border": "TODMARK.bmp",
+        "area": "TZDMARK.bmp"
+      },
+      "castle": {
+        "animation": "TBDNCAS3.def",
+        "x": 363,
+        "y": 87,
+        "z": 2,
+        "campaignBonus": "BoDcas3.pcx",
+        "border": "TODCAS3.bmp",
+        "area": "TZDCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBDNUP_3.def",
+        "x": 300,
+        "y": 29,
+        "z": -1,
+        "campaignBonus": "BoDmedu2.pcx",
+        "border": "TODMED2.bmp",
+        "area": "TZDMED2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBDNUP_6.def",
+        "x": 550,
+        "y": 0,
+        "z": -1,
+        "campaignBonus": "BoDdrag2.pcx",
+        "border": "TODDRA2A.bmp",
+        "area": "TZDDRA2A.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBDNMAGE.def",
+        "x": 164,
+        "y": 119,
+        "z": -1,
+        "campaignBonus": "BoDmage1.pcx",
+        "border": "TODMAG1.bmp",
+        "area": "TZDMAG1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBDNMAG2.def",
+        "x": 164,
+        "y": 97,
+        "z": -1,
+        "campaignBonus": "BoDmage2.pcx",
+        "border": "TODMAG2.bmp",
+        "area": "TZDMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBDNMAG3.def",
+        "x": 164,
+        "y": 77,
+        "z": -1,
+        "campaignBonus": "BoDmage3.pcx",
+        "border": "TODMAG3.bmp",
+        "area": "TZDMAG3.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBDNMAG4.def",
+        "x": 164,
+        "y": 61,
+        "z": -1,
+        "campaignBonus": "BoDmage4.pcx",
+        "border": "TODMAG4.bmp",
+        "area": "TZDMAG4.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBDNMAG5.def",
+        "x": 164,
+        "y": 15,
+        "z": -1,
+        "campaignBonus": "BoDmage5.pcx",
+        "border": "TODMAG5.bmp",
+        "area": "TZDMAG5.bmp"
+      },
+      "dwellingUpLvl5": {
+        "animation": "TBDNUP_4.def",
+        "x": 519,
+        "y": 172,
+        "z": 1,
+        "campaignBonus": "BoDmino2.pcx",
+        "border": "TODMIN2.bmp",
+        "area": "TZDMIN2.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "fortress": {
+    "faction": "fortress",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "gnoll",
+        "gnollMarauder"
+      ]
+    },
+    "icons": "HALLFORT.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBFRHAL4.def",
+        "x": 166,
+        "y": 2,
+        "z": 3,
+        "campaignBonus": "BoFhall4.pcx",
+        "border": "TOFHAL4.bmp",
+        "area": "TZFHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBFRMARK.def",
+        "x": 382,
+        "y": 219,
+        "z": 4,
+        "campaignBonus": "BoFmark1.pcx",
+        "border": "TOFMRKAA.bmp",
+        "area": "TZFMRKAA.bmp"
+      },
+      "castle": {
+        "animation": "TBFRCAS3.def",
+        "x": 368,
+        "y": 55,
+        "z": -2,
+        "campaignBonus": "BoFcast3.pcx",
+        "border": "TOFCAS3.bmp",
+        "area": "TZFCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBFRUP_4.def",
+        "x": 0,
+        "y": 257,
+        "z": 1,
+        "campaignBonus": "BoFbas2.pcx",
+        "border": "TOFBAS2.bmp",
+        "area": "TZFBAS2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBFRUP_6.def",
+        "x": 587,
+        "y": 263,
+        "z": 5,
+        "campaignBonus": "BoFhydr2.pcx",
+        "border": "TOFHYD2A.bmp",
+        "area": "TZFHYD2A.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBFRMAGE.def",
+        "x": 0,
+        "y": 200,
+        "z": -1,
+        "campaignBonus": "BoFmage1.pcx",
+        "border": "TOFMAG1A.bmp",
+        "area": "TZFMAG1A.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBFRMAG2.def",
+        "x": 0,
+        "y": 177,
+        "z": -1,
+        "campaignBonus": "BoFmage2.pcx",
+        "border": "TOFMAG2A.bmp",
+        "area": "TZFMAG2A.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBFRMAG3.def",
+        "x": 0,
+        "y": 135,
+        "z": -1,
+        "campaignBonus": "BoFmage3.pcx",
+        "border": "TOFMAG3A.bmp",
+        "area": "TZFMAG3A.bmp"
+      },
+      "dwellingUpLvl1": {
+        "animation": "TBFRUP_0.def",
+        "x": 641,
+        "y": 107,
+        "z": 1,
+        "campaignBonus": "BoFgnol2.pcx",
+        "border": "TOFGNL2.bmp",
+        "area": "TZFGNL2.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "inferno": {
+    "faction": "inferno",
+    "barracksProposal": {
+      "id": "dwellingUpLvl4",
+      "units": [
+        "demon",
+        "hornedDemon"
+      ]
+    },
+    "icons": "HALLINFR.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBINHAL4.def",
+        "x": 0,
+        "y": 131,
+        "campaignBonus": "BoIHal4.pcx",
+        "border": "TOIHAL4.bmp",
+        "area": "TZIHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBINMARK.def",
+        "x": 511,
+        "y": 301,
+        "z": 4,
+        "campaignBonus": "BoIMrk1.pcx",
+        "border": "TOIMAR1.bmp",
+        "area": "TZIMAR1.bmp"
+      },
+      "castle": {
+        "animation": "TBINCAS3.def",
+        "x": 222,
+        "y": 18,
+        "z": -2,
+        "campaignBonus": "BoICas3.pcx",
+        "border": "TOICAS3A.bmp",
+        "area": "TZICAS3A.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBINUP_3.def",
+        "x": 412,
+        "y": 197,
+        "z": 2,
+        "campaignBonus": "BoIDmn2.pcx",
+        "border": "TOIDMN2.bmp",
+        "area": "TZIDMN2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBINUP_6.def",
+        "x": 420,
+        "y": 105,
+        "z": -3,
+        "campaignBonus": "BoIDvl2.pcx",
+        "border": "TOIDVL2.bmp",
+        "area": "TZIDVL2.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBINMAGE.def",
+        "x": 667,
+        "y": 127,
+        "campaignBonus": "BoIMag1.pcx",
+        "border": "TOIMAG1A.bmp",
+        "area": "TZIMAG1A.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBINMAG2.def",
+        "x": 667,
+        "y": 101,
+        "campaignBonus": "BoIMag2.pcx",
+        "border": "TOIMAG2A.bmp",
+        "area": "TZIMAG2A.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBINMAG3.def",
+        "x": 667,
+        "y": 83,
+        "campaignBonus": "BoIMag3.pcx",
+        "border": "TOIMAG3A.bmp",
+        "area": "TZIMAG3A.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBINMAG4.def",
+        "x": 667,
+        "y": 56,
+        "campaignBonus": "BoIMag4.pcx",
+        "border": "TOIMAG4A.bmp",
+        "area": "TZIMAG4A.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBINMAG5.def",
+        "x": 667,
+        "y": 35,
+        "campaignBonus": "BoIMag5.pcx",
+        "border": "TOIMAG5A.bmp",
+        "area": "TZIMAG5A.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "necropolis": {
+    "faction": "necropolis",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "skeleton",
+        "skeletonWarrior"
+      ]
+    },
+    "icons": "HALLNECR.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBNCHAL4.def",
+        "x": 481,
+        "y": 26,
+        "z": -2,
+        "campaignBonus": "BoNhall4.pcx",
+        "border": "TONHAL4.bmp",
+        "area": "TZNHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBNCMARK.def",
+        "x": 347,
+        "y": 215,
+        "z": 2,
+        "campaignBonus": "BoNmark1.pcx",
+        "border": "TONMRK1.bmp",
+        "area": "TZNMRK1.bmp"
+      },
+      "castle": {
+        "animation": "TBNCCAS3.def",
+        "x": 34,
+        "y": 18,
+        "campaignBonus": "BoNcast3.pcx",
+        "border": "TONCAS3.bmp",
+        "area": "TZNCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBNCUP_3.def",
+        "x": 615,
+        "y": 193,
+        "z": 2,
+        "campaignBonus": "BoNvamp2.pcx",
+        "border": "TONVAM2.bmp",
+        "area": "TZNVAM2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBNCUP_6.def",
+        "x": 662,
+        "y": 23,
+        "campaignBonus": "BoNbone2.pcx",
+        "border": "TONBON2.bmp",
+        "area": "TZNBON2.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBNCMAGE.def",
+        "x": 341,
+        "y": 116,
+        "z": -1,
+        "campaignBonus": "BoNmage1.pcx",
+        "border": "TONMAG1.bmp",
+        "area": "TZNMAG1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBNCMAG2.def",
+        "x": 341,
+        "y": 97,
+        "z": -1,
+        "campaignBonus": "BoNmage2.pcx",
+        "border": "TONMAG2.bmp",
+        "area": "TZNMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBNCMAG3.def",
+        "x": 341,
+        "y": 78,
+        "z": -1,
+        "campaignBonus": "BoNmage3.pcx",
+        "border": "TONMAG3.bmp",
+        "area": "TZNMAG3.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBNCMAG4.def",
+        "x": 340,
+        "y": 62,
+        "z": -1,
+        "campaignBonus": "BoNmage4.pcx",
+        "border": "TONMAG4.bmp",
+        "area": "TZNMAG4.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBNCMAG5.def",
+        "x": 343,
+        "y": 35,
+        "z": -1,
+        "campaignBonus": "BoNmage5.pcx",
+        "border": "TONMAG5.bmp",
+        "area": "TZNMAG5.bmp"
+      },
+      "dwellingUpLvl1": {
+        "animation": "TBNCUP_0.def",
+        "x": 64,
+        "y": 222,
+        "z": 5,
+        "campaignBonus": "BoNskel2.pcx",
+        "border": "TONSKEL2.bmp",
+        "area": "TZNSKEL2.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "rampart": {
+    "faction": "rampart",
+    "barracksProposal": {
+      "id": "dwellingUpLvl2",
+      "units": [
+        "dwarf",
+        "battleDwarf"
+      ]
+    },
+    "icons": "HALLRAMP.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBRMHAL4.def",
+        "x": 534,
+        "y": 187,
+        "campaignBonus": "BoRHal4.pcx",
+        "border": "TORHAL4.bmp",
+        "area": "TZRHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBRMMARK.def",
+        "x": 129,
+        "y": 301,
+        "z": 3,
+        "campaignBonus": "BoRMrk1.pcx",
+        "border": "TORMRK1.bmp",
+        "area": "TZRMRK1.bmp"
+      },
+      "castle": {
+        "animation": "TBRMCAS3.def",
+        "x": 79,
+        "y": 18,
+        "z": -4,
+        "campaignBonus": "BoRCas3.pcx",
+        "border": "TORCAS2.bmp",
+        "area": "TZRCAS2.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBRMUP_3.def",
+        "x": 287,
+        "y": 28,
+        "z": -1,
+        "campaignBonus": "BoRPeg2.pcx",
+        "border": "TORPEG2A.bmp",
+        "area": "TZRPEG2A.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBRMUP_6.def",
+        "x": 502,
+        "y": 5,
+        "z": -5,
+        "campaignBonus": "BoRDra2.pcx",
+        "border": "TORDR2AA.bmp",
+        "area": "TZRDR2AA.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBRMMAGE.def",
+        "x": 454,
+        "y": 200,
+        "z": -1,
+        "campaignBonus": "BoRMag1.pcx",
+        "border": "TORMAG1.bmp",
+        "area": "TZRMAG1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBRMMAG2.def",
+        "x": 438,
+        "y": 178,
+        "z": -1,
+        "campaignBonus": "BoRMag2.pcx",
+        "border": "TORMAG2.bmp",
+        "area": "TZRMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBRMMAG3.def",
+        "x": 418,
+        "y": 153,
+        "z": -1,
+        "campaignBonus": "BoRMag3.pcx",
+        "border": "TORMAG3.bmp",
+        "area": "TZRMAG3.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBRMMAG4.def",
+        "x": 406,
+        "y": 129,
+        "z": -1,
+        "campaignBonus": "BoRMag4.pcx",
+        "border": "TORMAG4.bmp",
+        "area": "TZRMAG4.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBRMMAG5.def",
+        "x": 384,
+        "y": 104,
+        "z": -1,
+        "campaignBonus": "BoRMag5.pcx",
+        "border": "TORMAG5.bmp",
+        "area": "TZRMAG5.bmp"
+      },
+      "dwellingUpLvl2": {
+        "animation": "TBRMUP_1.def",
+        "x": 0,
+        "y": 143,
+        "z": -2,
+        "campaignBonus": "BoRDwf2.pcx",
+        "border": "TORDWF2.bmp",
+        "area": "TZRDWF2.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "stronghold": {
+    "faction": "stronghold",
+    "barracksProposal": {
+      "id": "dwellingUpLvl4",
+      "units": [
+        "ogre",
+        "ogreMage"
+      ]
+    },
+    "icons": "HALLSTRN.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBSTHAL4.def",
+        "x": 0,
+        "y": 148,
+        "campaignBonus": "BoShall4.pcx",
+        "border": "TOSHAL4A.bmp",
+        "area": "TZSHAL4A.bmp"
+      },
+      "marketplace": {
+        "animation": "TBSTMARK.def",
+        "x": 397,
+        "y": 308,
+        "z": 1,
+        "campaignBonus": "BoSmrk1.pcx",
+        "border": "TOSMRK1.bmp",
+        "area": "TZSMRK1.bmp"
+      },
+      "castle": {
+        "animation": "TBSTCAS3.def",
+        "x": 402,
+        "y": 114,
+        "z": -1,
+        "campaignBonus": "BoScas3.pcx",
+        "border": "TOSCA3.bmp",
+        "area": "TZSCA3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBSTUP_3.def",
+        "x": 197,
+        "y": 137,
+        "campaignBonus": "BoSogre2.pcx",
+        "border": "TOSOGR2.bmp",
+        "area": "TZSOGR2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBSTUP_6.def",
+        "x": 604,
+        "y": 0,
+        "campaignBonus": "BoSbeh2.pcx",
+        "border": "TOSBEH2A.bmp",
+        "area": "TZSBEH2A.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBSTMAGE.def",
+        "x": 473,
+        "y": 67,
+        "z": -2,
+        "campaignBonus": "BoSmage1.pcx",
+        "border": "TOSMAG1.bmp",
+        "area": "TZSMAG1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBSTMAG2.def",
+        "x": 473,
+        "y": 37,
+        "z": -2,
+        "campaignBonus": "BoSmage2.pcx",
+        "border": "TOSMAG2.bmp",
+        "area": "TZSMAG2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBSTMAG3.def",
+        "x": 473,
+        "y": 1,
+        "z": -2,
+        "campaignBonus": "BoSmage3.pcx",
+        "border": "TOSMAG3.bmp",
+        "area": "TZSMAG3.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "tower": {
+    "faction": "tower",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "ironGolem",
+        "stoneGolem"
+      ]
+    },
+    "icons": "HALLTOWR.DEF",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "TBTWHAL4.def",
+        "x": 0,
+        "y": 82,
+        "z": 2,
+        "campaignBonus": "BoTHall4.pcx",
+        "border": "TOTHAL4.bmp",
+        "area": "TZTHAL4.bmp"
+      },
+      "marketplace": {
+        "animation": "TBTWMARK.def",
+        "x": 614,
+        "y": 292,
+        "campaignBonus": "BoTMark.pcx",
+        "border": "TOTMRK.bmp",
+        "area": "TZTMRK.bmp"
+      },
+      "castle": {
+        "animation": "TBTWCAS3.def",
+        "x": 301,
+        "y": 0,
+        "z": -1,
+        "campaignBonus": "BoTCast3.pcx",
+        "border": "TOTCAS3.bmp",
+        "area": "TZTCAS3.bmp"
+      },
+      "dwellingUpLvl4": {
+        "animation": "TBTWUP_3.def",
+        "x": 613,
+        "y": 74,
+        "campaignBonus": "BoTMag2.pcx",
+        "border": "TOTMAG2.bmp",
+        "area": "TZTMAG2.bmp"
+      },
+      "dwellingUpLvl7": {
+        "animation": "TBTWUP_6.def",
+        "x": 75,
+        "y": 91,
+        "z": -1,
+        "campaignBonus": "BoTTit2.pcx",
+        "border": "TOTTIT2.bmp",
+        "area": "TZTTIT2.bmp"
+      },
+      "mageGuild1": {
+        "animation": "TBTWMAGE.def",
+        "x": 597,
+        "y": 82,
+        "z": -1,
+        "campaignBonus": "BoTGld1.pcx",
+        "border": "TOTGLD1.bmp",
+        "area": "TZTGLD1.bmp"
+      },
+      "mageGuild2": {
+        "animation": "TBTWMAG2.def",
+        "x": 593,
+        "y": 65,
+        "z": -1,
+        "campaignBonus": "BoTGld2.pcx",
+        "border": "TOTGLD2.bmp",
+        "area": "TZTGLD2.bmp"
+      },
+      "mageGuild3": {
+        "animation": "TBTWMAG3.def",
+        "x": 593,
+        "y": 48,
+        "z": -1,
+        "campaignBonus": "BoTGld3.pcx",
+        "border": "TOTGLD3.bmp",
+        "area": "TZTGLD3.bmp"
+      },
+      "mageGuild4": {
+        "animation": "TBTWMAG4.def",
+        "x": 593,
+        "y": 31,
+        "z": -1,
+        "campaignBonus": "BoTGld4.pcx",
+        "border": "TOTGLD4.bmp",
+        "area": "TZTGLD4.bmp"
+      },
+      "mageGuild5": {
+        "animation": "TBTWMAG5.def",
+        "x": 593,
+        "y": 14,
+        "z": -1,
+        "campaignBonus": "BoTGld5.pcx",
+        "border": "TOTGLD5.bmp",
+        "area": "TZTGLD5.bmp"
+      },
+      "dwellingUpLvl3": {
+        "animation": "TBTWUP_2.def",
+        "x": 209,
+        "y": 177,
+        "z": 1,
+        "campaignBonus": "BoTGolm2.pcx",
+        "border": "TOTGOL2A.bmp",
+        "area": "TZTGOL2A.bmp"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "bulwark": {
+    "faction": "bulwark",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "snowElf",
+        "steelElf"
+      ]
+    },
+    "icons": "hota/bulwark/town/townhall",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "hota/bulwark/town/buildings/TBBHa401",
+        "area": "hota/bulwark/town/area/capitol",
+        "border": "hota/bulwark/town/border/capitol",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/capitol",
+        "x": 630,
+        "y": 55,
+        "z": 0
+      },
+      "marketplace": {
+        "animation": "hota/bulwark/town/buildings/TBBuMa01",
+        "area": "hota/bulwark/town/area/marketplace",
+        "border": "hota/bulwark/town/border/marketplace",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/marketplace",
+        "x": 397,
+        "y": 249,
+        "z": -1
+      },
+      "castle": {
+        "animation": "hota/bulwark/town/buildings/TBBuCas3",
+        "area": "hota/bulwark/town/area/castle",
+        "border": "hota/bulwark/town/border/castle",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/castle",
+        "x": 66,
+        "y": 8,
+        "z": 1
+      },
+      "dwellingUpLvl4": {
+        "animation": "hota/bulwark/town/buildings/TBBuU301",
+        "area": "hota/bulwark/town/area/dwellingUpLvl4",
+        "border": "hota/bulwark/town/border/dwellingUpLvl4",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/dwellingUpLvl4",
+        "x": 239,
+        "y": 153,
+        "z": 0
+      },
+      "dwellingUpLvl7": {
+        "animation": "hota/bulwark/town/buildings/TBBuUp_6",
+        "area": "hota/bulwark/town/area/dwellingUpLvl7",
+        "border": "hota/bulwark/town/border/dwellingUpLvl7",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/dwellingUpLvl7",
+        "x": 380,
+        "y": 13,
+        "z": 1
+      },
+      "mageGuild1": {
+        "animation": "hota/bulwark/town/buildings/TBBuM101",
+        "area": "hota/bulwark/town/area/mageGuild1",
+        "border": "hota/bulwark/town/border/mageGuild1",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/mageGuild1",
+        "x": 558,
+        "y": 112,
+        "z": 3
+      },
+      "mageGuild2": {
+        "animation": "hota/bulwark/town/buildings/TBBuM201",
+        "area": "hota/bulwark/town/area/mageGuild2",
+        "border": "hota/bulwark/town/border/mageGuild2",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/mageGuild2",
+        "x": 558,
+        "y": 81,
+        "z": 3
+      },
+      "mageGuild3": {
+        "animation": "hota/bulwark/town/buildings/TBBuM301",
+        "area": "hota/bulwark/town/area/mageGuild3",
+        "border": "hota/bulwark/town/border/mageGuild3",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/mageGuild3",
+        "x": 558,
+        "y": 55,
+        "z": 3
+      },
+      "mageGuild4": {
+        "animation": "hota/bulwark/town/buildings/TBBuM401",
+        "area": "hota/bulwark/town/area/mageGuild4",
+        "border": "hota/bulwark/town/border/mageGuild4",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/mageGuild4",
+        "x": 558,
+        "y": 33,
+        "z": 3
+      },
+      "dwellingUpLvl3": {
+        "animation": "hota/bulwark/town/buildings/TBBuU201",
+        "area": "hota/bulwark/town/area/dwellingUpLvl3",
+        "border": "hota/bulwark/town/border/dwellingUpLvl3",
+        "campaignBonus": "hota/bulwark/town/icons/campaignBonuses/dwellingUpLvl3",
+        "x": 581,
+        "y": 220,
+        "z": 1
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "cove": {
+    "faction": "cove",
+    "barracksProposal": {
+      "id": "dwellingUpLvl2",
+      "units": [
+        "crewmate",
+        "seaman"
+      ]
+    },
+    "icons": "hota/cove/town/townhall",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "hota/cove/town/buildings/TBCVHAL4",
+        "area": "hota/cove/town/area/TBCVHAL4",
+        "border": "hota/cove/town/border/TBCVHAL4",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvhal4",
+        "x": 0,
+        "y": 85,
+        "z": 1
+      },
+      "marketplace": {
+        "animation": "hota/cove/town/buildings/TBCVMARK",
+        "area": "hota/cove/town/area/TBCVMARK",
+        "border": "hota/cove/town/border/TBCVMARK",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvmark",
+        "x": 157,
+        "y": 289,
+        "z": 3
+      },
+      "castle": {
+        "animation": "hota/cove/town/buildings/TBCVCAS3",
+        "area": "hota/cove/town/area/TBCVCAS3",
+        "border": "hota/cove/town/border/TBCVCAS3",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvcas3",
+        "x": 438,
+        "y": 109,
+        "z": 2
+      },
+      "dwellingUpLvl4": {
+        "animation": "hota/cove/town/buildings/TBCVASS2",
+        "area": "hota/cove/town/area/TBCVASS2",
+        "border": "hota/cove/town/border/TBCVASS2",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvass2",
+        "x": 696,
+        "y": 12
+      },
+      "dwellingUpLvl7": {
+        "animation": "hota/cove/town/buildings/TBCVWHR2",
+        "area": "hota/cove/town/area/TBCVWHR2",
+        "border": "hota/cove/town/border/TBCVWHR2",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvwhr2",
+        "x": 291,
+        "y": 236,
+        "z": 3
+      },
+      "mageGuild1": {
+        "animation": "hota/cove/town/buildings/TBCVGMG1",
+        "area": "hota/cove/town/area/TBCVGMG1",
+        "border": "hota/cove/town/border/TBCVGMG1",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvgmg1",
+        "x": 337,
+        "y": 110,
+        "z": 1
+      },
+      "mageGuild2": {
+        "animation": "hota/cove/town/buildings/TBCVGMG2",
+        "area": "hota/cove/town/area/TBCVGMG2",
+        "border": "hota/cove/town/border/TBCVGMG2",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvgmg2",
+        "x": 319,
+        "y": 85,
+        "z": 1
+      },
+      "mageGuild3": {
+        "animation": "hota/cove/town/buildings/TBCVGMG3",
+        "area": "hota/cove/town/area/TBCVGMG3",
+        "border": "hota/cove/town/border/TBCVGMG3",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvgmg3",
+        "x": 300,
+        "y": 61,
+        "z": 1
+      },
+      "mageGuild4": {
+        "animation": "hota/cove/town/buildings/TBCVGMG4",
+        "area": "hota/cove/town/area/TBCVGMG4",
+        "border": "hota/cove/town/border/TBCVGMG4",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvgmg4",
+        "x": 281,
+        "y": 39,
+        "z": 1
+      },
+      "dwellingUpLvl2": {
+        "animation": "hota/cove/town/buildings/TBCVSAY2",
+        "area": "hota/cove/town/area/TBCVSAY2",
+        "border": "hota/cove/town/border/TBCVSAY2",
+        "campaignBonus": "hota/cove/town/icons/campaignBonuses/BoCvsay2",
+        "x": 84,
+        "y": 33
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "factory": {
+    "faction": "factory",
+    "barracksProposal": {
+      "id": "dwellingUpLvl6",
+      "units": [
+        "gunslinger",
+        "bountyHunter"
+      ]
+    },
+    "icons": "hota/factory/town/townhall/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "hota/factory/town/buildings/TBFahal4",
+        "area": "hota/factory/town-screen/buildings-area/TZFahal4",
+        "border": "hota/factory/town-screen/buildings-border/TOFahal4",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFChal4",
+        "x": 0,
+        "y": 163,
+        "z": 0
+      },
+      "marketplace": {
+        "animation": "hota/factory/town/buildings/TBFamark",
+        "area": "hota/factory/town-screen/buildings-area/TZFamark",
+        "border": "hota/factory/town-screen/buildings-border/TOFamark",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCmrk1",
+        "x": 316,
+        "y": 310,
+        "z": 2
+      },
+      "castle": {
+        "animation": "hota/factory/town/buildings/TBFaCAS3",
+        "area": "hota/factory/town-screen/buildings-area/TZFaCAS3",
+        "border": "hota/factory/town-screen/buildings-border/TOFaCAS3",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCcas3",
+        "x": 366,
+        "y": 17
+      },
+      "dwellingUpLvl4": {
+        "animation": "hota/factory/town/buildings/TBFaup_3",
+        "area": "hota/factory/town-screen/buildings-area/TZFaup_3",
+        "border": "hota/factory/town-screen/buildings-border/TOFaup_3",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCman2",
+        "x": 516,
+        "y": 211,
+        "z": 3
+      },
+      "dwellingUpLvl7": {
+        "animation": "hota/factory/town/buildings/TBFaup_6",
+        "area": "hota/factory/town-screen/buildings-area/TZFaup_6",
+        "border": "hota/factory/town-screen/buildings-border/TOFaup_6",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCsrp2",
+        "x": 0,
+        "y": 51
+      },
+      "mageGuild1": {
+        "animation": "hota/factory/town/buildings/TBFamage",
+        "area": "hota/factory/town-screen/buildings-area/TZFamage",
+        "border": "hota/factory/town-screen/buildings-border/TOFamage",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgmg1",
+        "x": 132,
+        "y": 235,
+        "z": -1
+      },
+      "mageGuild2": {
+        "animation": "hota/factory/town/buildings/TBFamag2",
+        "area": "hota/factory/town-screen/buildings-area/TZFamag2",
+        "border": "hota/factory/town-screen/buildings-border/TOFamag2",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgmg2",
+        "x": 132,
+        "y": 211,
+        "z": -1
+      },
+      "mageGuild3": {
+        "animation": "hota/factory/town/buildings/TBFamag3",
+        "area": "hota/factory/town-screen/buildings-area/TZFamag3",
+        "border": "hota/factory/town-screen/buildings-border/TOFamag3",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgmg3",
+        "x": 132,
+        "y": 189,
+        "z": -1
+      },
+      "mageGuild4": {
+        "animation": "hota/factory/town/buildings/TBFamag4",
+        "area": "hota/factory/town-screen/buildings-area/TZFamag4",
+        "border": "hota/factory/town-screen/buildings-border/TOFamag4",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgmg4",
+        "x": 132,
+        "y": 166,
+        "z": -1
+      },
+      "mageGuild5": {
+        "animation": "hota/factory/town/buildings/TBFamag5",
+        "area": "hota/factory/town-screen/buildings-area/TZFamag5",
+        "border": "hota/factory/town-screen/buildings-border/TOFamag5",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgmg5",
+        "x": 132,
+        "y": 117,
+        "z": -1
+      },
+      "dwellingUpLvl6": {
+        "animation": "hota/factory/town/buildings/TBFaup_5",
+        "area": "hota/factory/town-screen/buildings-area/TZFaup_5",
+        "border": "hota/factory/town-screen/buildings-border/TOFaup_5",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCwtc2",
+        "x": 714,
+        "y": 5
+      },
+      "dwellingUpLvl8": {
+        "animation": "hota/factory/town/buildings/TBFaup_7",
+        "area": "hota/factory/town-screen/buildings-area/TZFaup_7",
+        "border": "hota/factory/town-screen/buildings-border/TOFaup_7",
+        "campaignBonus": "hota/factory/town/icons/campaignBonuses/BOFCgnt1",
+        "x": 427,
+        "y": 162,
+        "z": 2
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": null,
+      "dwellingExpansion1": null,
+      "dwellingExpansion2": null
+    }
+  },
+  "grove": {
+    "faction": "grove",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "groveguard",
+        "grovekeeper"
+      ]
+    },
+    "icons": "grove/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "grove/buildings/13-capitol",
+        "area": "grove/town-screen/buildings-area/13-capitol",
+        "border": "grove/town-screen/buildings-border/13-capitol",
+        "x": 382,
+        "y": 0
+      },
+      "marketplace": {
+        "animation": "grove/buildings/14-marketplace",
+        "area": "grove/town-screen/buildings-area/14-marketplace",
+        "border": "grove/town-screen/buildings-border/14-marketplace",
+        "x": 264,
+        "y": 219,
+        "z": 2
+      },
+      "castle": {
+        "animation": "grove/buildings/09-castle",
+        "area": "grove/town-screen/buildings-area/09-castle",
+        "border": "grove/town-screen/buildings-border/09-castle",
+        "x": 62,
+        "y": 53,
+        "z": 0
+      },
+      "dwellingUpLvl4": {
+        "animation": "grove/buildings/41-dwelling-upgrade-5",
+        "area": "grove/town-screen/buildings-area/40-dwelling-upgrade-4",
+        "border": "grove/town-screen/buildings-border/40-dwelling-upgrade-4",
+        "x": 622,
+        "y": 258
+      },
+      "dwellingUpLvl7": {
+        "animation": "grove/buildings/43-dwelling-upgrade-7",
+        "area": "grove/town-screen/buildings-area/43-dwelling-upgrade-7",
+        "border": "grove/town-screen/buildings-border/43-dwelling-upgrade-7",
+        "x": 0,
+        "y": 263,
+        "z": 0
+      },
+      "mageGuild1": {
+        "animation": "grove/buildings/00-mages-guild-1",
+        "area": "grove/town-screen/buildings-area/00-mages-guild-1",
+        "border": "grove/town-screen/buildings-border/00-mages-guild-1",
+        "x": 664,
+        "y": 200
+      },
+      "mageGuild2": {
+        "animation": "grove/buildings/01-mages-guild-2",
+        "area": "grove/town-screen/buildings-area/01-mages-guild-2",
+        "border": "grove/town-screen/buildings-border/01-mages-guild-2",
+        "x": 664,
+        "y": 177
+      },
+      "mageGuild3": {
+        "animation": "grove/buildings/02-mages-guild-3",
+        "area": "grove/town-screen/buildings-area/02-mages-guild-3",
+        "border": "grove/town-screen/buildings-border/02-mages-guild-3",
+        "x": 664,
+        "y": 135
+      },
+      "mageGuild4": {
+        "animation": "grove/buildings/03-mages-guild-4",
+        "area": "grove/town-screen/buildings-area/02-mages-guild-4",
+        "border": "grove/town-screen/buildings-border/02-mages-guild-4",
+        "x": 664,
+        "y": 135
+      },
+      "mageGuild5": {
+        "animation": "grove/buildings/03-mages-guild-5",
+        "area": "grove/town-screen/buildings-area/02-mages-guild-5",
+        "border": "grove/town-screen/buildings-border/02-mages-guild-5",
+        "x": 664,
+        "y": 122
+      },
+      "dwellingUpLvl3": {
+        "animation": "grove/buildings/40-dwelling-upgrade-4",
+        "area": "grove/town-screen/buildings-area/39-dwelling-upgrade-3",
+        "border": "grove/town-screen/buildings-border/39-dwelling-upgrade-3",
+        "x": 555,
+        "y": 19,
+        "z": 0
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "highlands-town_00bastille": {
+    "faction": "bastille-old",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "bodefender",
+        "bomountainguard"
+      ]
+    },
+    "icons": "bastille/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "bastille/town-screen/buildings/TBFGhal4",
+        "area": "bastille/town-screen/buildings-area/TZFGhal4",
+        "border": "bastille/town-screen/buildings-border/TOFGhal4",
+        "x": 0,
+        "y": 0
+      },
+      "marketplace": {
+        "animation": "bastille/town-screen/buildings/TBFGmark",
+        "area": "bastille/town-screen/buildings-area/TZFGmark",
+        "border": "bastille/town-screen/buildings-border/TOFGmark",
+        "x": 0,
+        "y": 0
+      },
+      "castle": {
+        "animation": "bastille/town-screen/buildings/TBFGCAS3",
+        "area": "bastille/town-screen/buildings-area/TZFGCAS3",
+        "border": "bastille/town-screen/buildings-border/TOFGCAS3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl4": {
+        "animation": "bastille/town-screen/buildings/TBFGup_3",
+        "area": "bastille/town-screen/buildings-area/TZFGup_3",
+        "border": "bastille/town-screen/buildings-border/TOFGup_3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl7": {
+        "animation": "bastille/town-screen/buildings/TBFGup_6",
+        "area": "bastille/town-screen/buildings-area/TZFGup_6",
+        "border": "bastille/town-screen/buildings-border/TOFGup_6",
+        "x": 0,
+        "y": 0
+      },
+      "mageGuild1": {
+        "animation": "bastille/town-screen/buildings/TBFGmage",
+        "area": "bastille/town-screen/buildings-area/TZFGmage",
+        "border": "bastille/town-screen/buildings-border/TOFGmage",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild2": {
+        "animation": "bastille/town-screen/buildings/TBFGmag2",
+        "area": "bastille/town-screen/buildings-area/TZFGmag2",
+        "border": "bastille/town-screen/buildings-border/TOFGmag2",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild3": {
+        "animation": "bastille/town-screen/buildings/TBFGmag3",
+        "area": "bastille/town-screen/buildings-area/TZFGmag3",
+        "border": "bastille/town-screen/buildings-border/TOFGmag3",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild4": {
+        "animation": "bastille/town-screen/buildings/TBFGmag4",
+        "area": "bastille/town-screen/buildings-area/TZFGmag4",
+        "border": "bastille/town-screen/buildings-border/TOFGmag4",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild5": {
+        "animation": "bastille/town-screen/buildings/TBFGmag5",
+        "area": "bastille/town-screen/buildings-area/TZFGmag5",
+        "border": "bastille/town-screen/buildings-border/TOFGmag5",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "dwellingUpLvl1": {
+        "animation": "bastille/town-screen/buildings/TBFGup_0",
+        "area": "bastille/town-screen/buildings-area/TZFGup_0",
+        "border": "bastille/town-screen/buildings-border/TOFGup_0",
+        "x": 0,
+        "y": 0
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "highlands-town_01classic": {
+    "faction": "bastille",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "bdefender",
+        "bmountainguard"
+      ]
+    },
+    "icons": "bastille/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "bastille/town-screen/buildings/TBFGhal4",
+        "area": "bastille/town-screen/buildings-area/TZFGhal4",
+        "border": "bastille/town-screen/buildings-border/TOFGhal4",
+        "x": 0,
+        "y": 0
+      },
+      "marketplace": {
+        "animation": "bastille/town-screen/buildings/TBFGmark",
+        "area": "bastille/town-screen/buildings-area/TZFGmark",
+        "border": "bastille/town-screen/buildings-border/TOFGmark",
+        "x": 0,
+        "y": 0
+      },
+      "castle": {
+        "animation": "bastille/town-screen/buildings/TBFGCAS3",
+        "area": "bastille/town-screen/buildings-area/TZFGCAS3",
+        "border": "bastille/town-screen/buildings-border/TOFGCAS3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl4": {
+        "animation": "bastille/town-screen/buildings/TBFGup_3",
+        "area": "bastille/town-screen/buildings-area/TZFGup_3",
+        "border": "bastille/town-screen/buildings-border/TOFGup_3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl7": {
+        "animation": "bastille/town-screen/buildings/TBFGup_6",
+        "area": "bastille/town-screen/buildings-area/TZFGup_6",
+        "border": "bastille/town-screen/buildings-border/TOFGup_6",
+        "x": 0,
+        "y": 0
+      },
+      "mageGuild1": {
+        "animation": "bastille/town-screen/buildings/TBFGmage",
+        "area": "bastille/town-screen/buildings-area/TZFGmage",
+        "border": "bastille/town-screen/buildings-border/TOFGmage",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild2": {
+        "animation": "bastille/town-screen/buildings/TBFGmag2",
+        "area": "bastille/town-screen/buildings-area/TZFGmag2",
+        "border": "bastille/town-screen/buildings-border/TOFGmag2",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild3": {
+        "animation": "bastille/town-screen/buildings/TBFGmag3",
+        "area": "bastille/town-screen/buildings-area/TZFGmag3",
+        "border": "bastille/town-screen/buildings-border/TOFGmag3",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild4": {
+        "animation": "bastille/town-screen/buildings/TBFGmag4",
+        "area": "bastille/town-screen/buildings-area/TZFGmag4",
+        "border": "bastille/town-screen/buildings-border/TOFGmag4",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild5": {
+        "animation": "bastille/town-screen/buildings/TBFGmag5",
+        "area": "bastille/town-screen/buildings-area/TZFGmag5",
+        "border": "bastille/town-screen/buildings-border/TOFGmag5",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "dwellingUpLvl1": {
+        "animation": "bastille/town-screen/buildings/TBFGup_0",
+        "area": "bastille/town-screen/buildings-area/TZFGup_0",
+        "border": "bastille/town-screen/buildings-border/TOFGup_0",
+        "x": 0,
+        "y": 0
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "highlands-town_02renaissance": {
+    "faction": "highlands",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "bdefender",
+        "bmountainguard"
+      ]
+    },
+    "icons": "highlands/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "highlands/town-screen/buildings/TBFGhal4",
+        "area": "highlands/town-screen/buildings-area/TZFGhal4",
+        "border": "highlands/town-screen/buildings-border/TOFGhal4",
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "marketplace": {
+        "animation": "highlands/town-screen/buildings/TBFGmark",
+        "area": "highlands/town-screen/buildings-area/TZFGmark",
+        "border": "highlands/town-screen/buildings-border/TOFGmark",
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "castle": {
+        "animation": "highlands/town-screen/buildings/TBFGCAS3",
+        "area": "highlands/town-screen/buildings-area/TZFGCAS3",
+        "border": "highlands/town-screen/buildings-border/TOFGCAS3",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "dwellingUpLvl4": {
+        "animation": "highlands/town-screen/buildings/TBFGup_3",
+        "area": "highlands/town-screen/buildings-area/TZFGup_3",
+        "border": "highlands/town-screen/buildings-border/TOFGup_3",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "dwellingUpLvl7": {
+        "animation": "highlands/town-screen/buildings/TBFGup_6",
+        "area": "highlands/town-screen/buildings-area/TZFGup_6",
+        "border": "highlands/town-screen/buildings-border/TOFGup_6",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "mageGuild1": {
+        "animation": "highlands/town-screen/buildings/TBFGmage",
+        "area": "highlands/town-screen/buildings-area/TZFGmage",
+        "border": "highlands/town-screen/buildings-border/TOFGmage",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "mageGuild2": {
+        "animation": "highlands/town-screen/buildings/TBFGmag2",
+        "area": "highlands/town-screen/buildings-area/TZFGmag2",
+        "border": "highlands/town-screen/buildings-border/TOFGmag2",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "mageGuild3": {
+        "animation": "highlands/town-screen/buildings/TBFGmag3",
+        "area": "highlands/town-screen/buildings-area/TZFGmag3",
+        "border": "highlands/town-screen/buildings-border/TOFGmag3",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "mageGuild4": {
+        "animation": "highlands/town-screen/buildings/TBFGmag4",
+        "area": "highlands/town-screen/buildings-area/TZFGmag4",
+        "border": "highlands/town-screen/buildings-border/TOFGmag4",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "mageGuild5": {
+        "animation": "highlands/town-screen/buildings/TBFGmag5",
+        "area": "highlands/town-screen/buildings-area/TZFGmag5",
+        "border": "highlands/town-screen/buildings-border/TOFGmag5",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dwellingUpLvl1": {
+        "animation": "highlands/town-screen/buildings/TBFGup_0",
+        "area": "highlands/town-screen/buildings-area/TZFGup_0",
+        "border": "highlands/town-screen/buildings-border/TOFGup_0",
+        "x": 0,
+        "y": 0,
+        "z": 2
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "highlands-town_03heritage": {
+    "faction": "highlands",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "bdefender",
+        "bmountainguard"
+      ]
+    },
+    "icons": "highlands/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "highlands/town-screen/buildings/TBFGhal4",
+        "area": "highlands/town-screen/buildings-area/TZFGhal4",
+        "border": "highlands/town-screen/buildings-border/TOFGhal4",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "marketplace": {
+        "animation": "highlands/town-screen/buildings/TBFGmark",
+        "area": "highlands/town-screen/buildings-area/TZFGmark",
+        "border": "highlands/town-screen/buildings-border/TOFGmark",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "castle": {
+        "animation": "highlands/town-screen/buildings/TBFGCAS3",
+        "area": "highlands/town-screen/buildings-area/TZFGCAS3",
+        "border": "highlands/town-screen/buildings-border/TOFGCAS3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl4": {
+        "animation": "highlands/town-screen/buildings/TBFGup_3",
+        "area": "highlands/town-screen/buildings-area/TZFGup_3",
+        "border": "highlands/town-screen/buildings-border/TOFGup_3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl7": {
+        "animation": "highlands/town-screen/buildings/TBFGup_6",
+        "area": "highlands/town-screen/buildings-area/TZFGup_6",
+        "border": "highlands/town-screen/buildings-border/TOFGup_6",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "mageGuild1": {
+        "animation": "highlands/town-screen/buildings/TBFGmage",
+        "area": "highlands/town-screen/buildings-area/TZFGmage",
+        "border": "highlands/town-screen/buildings-border/TOFGmage",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild2": {
+        "animation": "highlands/town-screen/buildings/TBFGmag2",
+        "area": "highlands/town-screen/buildings-area/TZFGmag2",
+        "border": "highlands/town-screen/buildings-border/TOFGmag2",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild3": {
+        "animation": "highlands/town-screen/buildings/TBFGmag3",
+        "area": "highlands/town-screen/buildings-area/TZFGmag3",
+        "border": "highlands/town-screen/buildings-border/TOFGmag3",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild4": {
+        "animation": "highlands/town-screen/buildings/TBFGmag4",
+        "area": "highlands/town-screen/buildings-area/TZFGmag4",
+        "border": "highlands/town-screen/buildings-border/TOFGmag4",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild5": {
+        "animation": "highlands/town-screen/buildings/TBFGmag5",
+        "area": "highlands/town-screen/buildings-area/TZFGmag5",
+        "border": "highlands/town-screen/buildings-border/TOFGmag5",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "dwellingUpLvl1": {
+        "animation": "highlands/town-screen/buildings/TBFGup_0",
+        "area": "highlands/town-screen/buildings-area/TZFGup_0",
+        "border": "highlands/town-screen/buildings-border/TOFGup_0",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl8": {
+        "animation": "highlands/town-screen/buildings/TBFGup_6E",
+        "area": "highlands/town-screen/buildings-area/TZFGup_6E",
+        "border": "highlands/town-screen/buildings-border/TOFGup_6E",
+        "x": 0,
+        "y": 0
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": null,
+      "dwellingExpansion1": null,
+      "dwellingExpansion2": null
+    }
+  },
+  "highlands-town_04modern": {
+    "faction": "highlands",
+    "barracksProposal": {
+      "id": "dwellingUpLvl1",
+      "units": [
+        "bdefender",
+        "bmountainguard"
+      ]
+    },
+    "icons": "highlands/town-hall.json",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "highlands/town-screen/buildings/TBFGhal4",
+        "area": "highlands/town-screen/buildings-area/TZFGhal4",
+        "border": "highlands/town-screen/buildings-border/TOFGhal4",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "marketplace": {
+        "animation": "highlands/town-screen/buildings/TBFGmark",
+        "area": "highlands/town-screen/buildings-area/TZFGmark",
+        "border": "highlands/town-screen/buildings-border/TOFGmark",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "castle": {
+        "animation": "highlands/town-screen/buildings/TBFGCAS3",
+        "area": "highlands/town-screen/buildings-area/TZFGCAS3",
+        "border": "highlands/town-screen/buildings-border/TOFGCAS3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl4": {
+        "animation": "highlands/town-screen/buildings/TBFGup_3",
+        "area": "highlands/town-screen/buildings-area/TZFGup_3",
+        "border": "highlands/town-screen/buildings-border/TOFGup_3",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl7": {
+        "animation": "highlands/town-screen/buildings/TBFGup_6",
+        "area": "highlands/town-screen/buildings-area/TZFGup_6",
+        "border": "highlands/town-screen/buildings-border/TOFGup_6",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "mageGuild1": {
+        "animation": "highlands/town-screen/buildings/TBFGmage",
+        "area": "highlands/town-screen/buildings-area/TZFGmage",
+        "border": "highlands/town-screen/buildings-border/TOFGmage",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild2": {
+        "animation": "highlands/town-screen/buildings/TBFGmag2",
+        "area": "highlands/town-screen/buildings-area/TZFGmag2",
+        "border": "highlands/town-screen/buildings-border/TOFGmag2",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild3": {
+        "animation": "highlands/town-screen/buildings/TBFGmag3",
+        "area": "highlands/town-screen/buildings-area/TZFGmag3",
+        "border": "highlands/town-screen/buildings-border/TOFGmag3",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "mageGuild4": {
+        "animation": "highlands/town-screen/buildings/TBFGmag4",
+        "area": "highlands/town-screen/buildings-area/TZFGmag4",
+        "border": "highlands/town-screen/buildings-border/TOFGmag4",
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "dwellingUpLvl1": {
+        "animation": "highlands/town-screen/buildings/TBFGup_0",
+        "area": "highlands/town-screen/buildings-area/TZFGup_0",
+        "border": "highlands/town-screen/buildings-border/TOFGup_0",
+        "x": 0,
+        "y": 0
+      },
+      "dwellingUpLvl8": {
+        "animation": "highlands/town-screen/buildings/TBFGup_6E",
+        "area": "highlands/town-screen/buildings-area/TZFGup_6E",
+        "border": "highlands/town-screen/buildings-border/TOFGup_6E",
+        "x": 0,
+        "y": 0
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4"
+        ]
+      },
+      "legendaryDwelling": null,
+      "dwellingExpansion1": null,
+      "dwellingExpansion2": null
+    }
+  },
+  "refugee-town_01origins": {
+    "faction": "refugee",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "rfgSharp",
+        "rfgSharpV"
+      ]
+    },
+    "icons": "refugee/town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "refugee/town-screen/buildings/HALL/RFGTS-HALL4.def",
+        "x": 0,
+        "y": 0,
+        "border": "refugee/town-screen/buildings-border/RFGBB-HALL4.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-HALL4.png"
+      },
+      "marketplace": {
+        "animation": "refugee/town-screen/buildings/COMMON/RFGTS-MARKET.def",
+        "x": 0,
+        "y": 0,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MARKET.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MARKET.png"
+      },
+      "castle": {
+        "animation": "refugee/town-screen/buildings/CASTLE/RFGTS-CASTLE3.def",
+        "x": 0,
+        "y": 0,
+        "border": "refugee/town-screen/buildings-border/RFGBB-CASTLE3.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-CASTLE3.png"
+      },
+      "dwellingUpLvl4": {
+        "animation": "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL4U.def",
+        "x": 0,
+        "y": 0,
+        "border": "refugee/town-screen/buildings-border/RFGBB-LVL4U",
+        "area": "refugee/town-screen/buildings-area/RFGBA-LVL4U.png"
+      },
+      "dwellingUpLvl7": {
+        "animation": "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL7U.def",
+        "x": 0,
+        "y": 0,
+        "border": "refugee/town-screen/buildings-border/RFGBB-LVL7",
+        "area": "refugee/town-screen/buildings-area/RFGBA-LVL7.png"
+      },
+      "mageGuild1": {
+        "animation": "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD1.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD1.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD1.png"
+      },
+      "mageGuild2": {
+        "animation": "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD2.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD2.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD2.png"
+      },
+      "mageGuild3": {
+        "animation": "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD3.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD3.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD3.png"
+      },
+      "mageGuild4": {
+        "animation": "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD4.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD4.png"
+      },
+      "mageGuild5": {
+        "animation": "refugee/town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD5.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-MAGEGUILD5.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-MAGEGUILD5.png"
+      },
+      "dwellingUpLvl3": {
+        "animation": "refugee/town-screen/buildings/DWELLINGS/RFGTS-LVL3U.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "refugee/town-screen/buildings-border/RFGBB-LVL3U.png",
+        "area": "refugee/town-screen/buildings-area/RFGBA-LVL3U.png"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "refugee-town_02renaissance": {
+    "faction": "refugee",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "rfgcSagit",
+        "rfgcSharp"
+      ]
+    },
+    "icons": "town-hall.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "town-screen/buildings/HALL/RFGTS-HALL4.def",
+        "x": 0,
+        "y": 0,
+        "border": "town-screen/buildings-border/RFGBB-HALL4.png",
+        "area": "town-screen/buildings-area/RFGBA-HALL4.png"
+      },
+      "marketplace": {
+        "animation": "town-screen/buildings/COMMON/RFGTS-MARKET.def",
+        "x": 0,
+        "y": 0,
+        "border": "town-screen/buildings-border/RFGBB-MARKET.png",
+        "area": "town-screen/buildings-area/RFGBA-MARKET.png"
+      },
+      "castle": {
+        "animation": "town-screen/buildings/CASTLE/RFGTS-CASTLE3.def",
+        "x": 0,
+        "y": 0,
+        "border": "town-screen/buildings-border/RFGBB-CASTLE3.png",
+        "area": "town-screen/buildings-area/RFGBA-CASTLE3.png"
+      },
+      "dwellingUpLvl4": {
+        "animation": "town-screen/buildings/DWELLINGS/RFGTS-LVL4U.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-LVL4U",
+        "area": "town-screen/buildings-area/RFGBA-LVL4U.png"
+      },
+      "dwellingUpLvl7": {
+        "animation": "town-screen/buildings/DWELLINGS/RFGTS-LVL7U.def",
+        "x": 0,
+        "y": 0,
+        "border": "town-screen/buildings-border/RFGBB-LVL7",
+        "area": "town-screen/buildings-area/RFGBA-LVL7.png"
+      },
+      "mageGuild1": {
+        "animation": "town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD1.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-MAGEGUILD1.png",
+        "area": "town-screen/buildings-area/RFGBA-MAGEGUILD1.png"
+      },
+      "mageGuild2": {
+        "animation": "town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD2.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-MAGEGUILD2.png",
+        "area": "town-screen/buildings-area/RFGBA-MAGEGUILD2.png"
+      },
+      "mageGuild3": {
+        "animation": "town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD3.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-MAGEGUILD3.png",
+        "area": "town-screen/buildings-area/RFGBA-MAGEGUILD3.png"
+      },
+      "mageGuild4": {
+        "animation": "town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-MAGEGUILD4.png",
+        "area": "town-screen/buildings-area/RFGBA-MAGEGUILD4.png"
+      },
+      "mageGuild5": {
+        "animation": "town-screen/buildings/MAGEGUILD/RFGTS-MAGEGUILD5.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-MAGEGUILD5.png",
+        "area": "town-screen/buildings-area/RFGBA-MAGEGUILD5.png"
+      },
+      "dwellingUpLvl3": {
+        "animation": "town-screen/buildings/DWELLINGS/RFGTS-LVL3U.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "town-screen/buildings-border/RFGBB-LVL3U.png",
+        "area": "town-screen/buildings-area/RFGBA-LVL3U.png"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "refugee-town_03reborn": {
+    "faction": "refugee",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "rfgcSagit",
+        "rfgcSharp"
+      ]
+    },
+    "icons": "RFGB-Thumbnails.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "townscreen/RFGB-HALL4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-HALL4.png",
+        "area": "townscreen/RFGBA-HALL4.png"
+      },
+      "marketplace": {
+        "animation": "townscreen/RFGB-COMMON-MARKETPLACE.def",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "border": "townscreen/RFGBB-COMMON-MARKETPLACE.png",
+        "area": "townscreen/RFGBA-COMMON-MARKETPLACE.png"
+      },
+      "castle": {
+        "animation": "townscreen/RFGB-CASTLE3.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-CASTLE3.png",
+        "area": "townscreen/RFGBA-CASTLE3.png"
+      },
+      "dwellingUpLvl4": {
+        "animation": "townscreen/RFGB-LVL4U.def",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "border": "townscreen/RFGBB-LVL4U",
+        "area": "townscreen/RFGBA-LVL4U.png"
+      },
+      "dwellingUpLvl7": {
+        "animation": "townscreen/RFGB-LVL7U.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-LVL7U",
+        "area": "townscreen/RFGBA-LVL7U.png"
+      },
+      "mageGuild1": {
+        "animation": "townscreen/RFGB-MG1.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG1.png",
+        "area": "townscreen/RFGBA-MG1.png"
+      },
+      "mageGuild2": {
+        "animation": "townscreen/RFGB-MG2.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG2.png",
+        "area": "townscreen/RFGBA-MG2.png"
+      },
+      "mageGuild3": {
+        "animation": "townscreen/RFGB-MG3.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG3.png",
+        "area": "townscreen/RFGBA-MG3.png"
+      },
+      "mageGuild4": {
+        "animation": "townscreen/RFGB-MG4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG4.png",
+        "area": "townscreen/RFGBA-MG4.png"
+      },
+      "mageGuild5": {
+        "animation": "townscreen/RFGB-MG5.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG5.png",
+        "area": "townscreen/RFGBA-MG5.png"
+      },
+      "dwellingUpLvl3": {
+        "animation": "townscreen/RFGB-LVL3U.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-LVL3U.png",
+        "area": "townscreen/RFGBA-LVL3U.png"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  },
+  "refugee-town_04modern": {
+    "faction": "refugee",
+    "barracksProposal": {
+      "id": "dwellingUpLvl3",
+      "units": [
+        "rfgcVagabond",
+        "nomad"
+      ]
+    },
+    "icons": "RFGB-Thumbnails.def",
+    "guildLevels": [
+      "mageGuild1",
+      "mageGuild2",
+      "mageGuild3",
+      "mageGuild4",
+      "mageGuild5"
+    ],
+    "sources": {
+      "capitol": {
+        "animation": "townscreen/RFGB-HALL4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-HALL4.png",
+        "area": "townscreen/RFGBA-HALL4.png"
+      },
+      "marketplace": {
+        "animation": "townscreen/RFGB-COMMON-MARKETPLACE.def",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "border": "townscreen/RFGBB-COMMON-MARKETPLACE.png",
+        "area": "townscreen/RFGBA-COMMON-MARKETPLACE.png"
+      },
+      "castle": {
+        "animation": "townscreen/RFGB-CASTLE3.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-CASTLE3.png",
+        "area": "townscreen/RFGBA-CASTLE3.png"
+      },
+      "dwellingUpLvl4": {
+        "animation": "townscreen/RFGB-LVL3U.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-LVL3U",
+        "area": "townscreen/RFGBA-LVL3U.png"
+      },
+      "dwellingUpLvl7": {
+        "animation": "townscreen/RFGB-LVL7A2.def",
+        "x": 0,
+        "y": 0,
+        "z": 3,
+        "border": "townscreen/RFGBB-LVL7A2.png",
+        "area": "townscreen/RFGBA-LVL7A2.png"
+      },
+      "mageGuild1": {
+        "animation": "townscreen/RFGB-MG1.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG1.png",
+        "area": "townscreen/RFGBA-MG1.png"
+      },
+      "mageGuild2": {
+        "animation": "townscreen/RFGB-MG2.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG2.png",
+        "area": "townscreen/RFGBA-MG2.png"
+      },
+      "mageGuild3": {
+        "animation": "townscreen/RFGB-MG3.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG3.png",
+        "area": "townscreen/RFGBA-MG3.png"
+      },
+      "mageGuild4": {
+        "animation": "townscreen/RFGB-MG4.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG4.png",
+        "area": "townscreen/RFGBA-MG4.png"
+      },
+      "mageGuild5": {
+        "animation": "townscreen/RFGB-MG5.def",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "border": "townscreen/RFGBB-MG5.png",
+        "area": "townscreen/RFGBA-MG5.png"
+      },
+      "dwellingUpLvl3": {
+        "animation": "townscreen/RFGB-LVL2U.def",
+        "x": 0,
+        "y": 0,
+        "border": "townscreen/RFGBB-LVL2U.png",
+        "area": "townscreen/RFGBA-LVL2U.png"
+      }
+    },
+    "missing": [],
+    "reuse": {
+      "royalPalace": "capitol",
+      "tradeCenter": "marketplace",
+      "greatCitadel": "castle",
+      "royalBarracks": null,
+      "academy1": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy2": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "academy3": {
+        "fromCurrentGuild": [
+          "mageGuild1",
+          "mageGuild2",
+          "mageGuild3",
+          "mageGuild4",
+          "mageGuild5"
+        ]
+      },
+      "legendaryDwelling": "dwellingUpLvl7",
+      "dwellingExpansion1": "dwellingUpLvl7",
+      "dwellingExpansion2": "dwellingUpLvl7"
+    }
+  }
+}

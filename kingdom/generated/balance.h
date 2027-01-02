@@ -62,6 +62,33 @@ inline constexpr int caps_cleansePerStackRound=1;
 inline constexpr int caps_battleManaRegenRounds=10;
 inline constexpr int caps_tentPercentActions=5;
 inline constexpr int caps_fullEconomists=3;
+inline constexpr int runic_artifactNo=62;
+inline constexpr int runic_defensePenalty=2;
+inline constexpr int runic_attack=28;
+inline constexpr int runic_defense=34;
+inline constexpr int runic_damageMin=45;
+inline constexpr int runic_damageMax=60;
+inline constexpr int runic_hp=440;
+inline constexpr int runic_speed=9;
+inline constexpr int runic_gold=8500;
+inline constexpr int runic_rareAmount=6;
+inline constexpr int runic_level=8;
+inline constexpr int runic_upgradeGold=5000;
+inline constexpr int runic_upgradeOre=4;
+inline constexpr int runic_maxTriggersPerStackRound=1;
+struct Stage { std::string_view id,pl,en; int gold,wood,ore,rare; };
+inline constexpr std::array<Stage,10> stages{{
+ {"royalPalace","Pałac Królewski","Royal Palace",40000,20,20,10},
+ {"tradeCenter","Centrum Handlowe","Trade Center",15000,10,10,0},
+ {"royalBarracks","Królewskie Koszary","Royal Barracks",25000,15,15,5},
+ {"academy1","Akademia Transformacji I","Transformation Academy I",7500,5,5,0},
+ {"academy2","Akademia Transformacji II","Transformation Academy II",15000,10,10,5},
+ {"academy3","Akademia Transformacji III","Transformation Academy III",30000,15,15,10},
+ {"legendaryDwelling","Legendarne Siedlisko","Legendary Dwelling",45000,20,20,20},
+ {"dwellingExpansion1","Rozbudowa Siedliska I","Dwelling Expansion I",40000,15,15,15},
+ {"dwellingExpansion2","Rozbudowa Siedliska II","Dwelling Expansion II",75000,25,25,25},
+ {"greatCitadel","Wielka Cytadela","Grand Citadel",50000,30,30,10},
+}};
 struct Path { std::string_view id; std::array<std::string_view,4> skills; };
 inline constexpr std::array<Path,10> paths{{
  {"marksman",{"archery","offence","logistics","leadership"}},

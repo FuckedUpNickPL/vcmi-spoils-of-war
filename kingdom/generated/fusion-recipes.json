@@ -1,0 +1,147 @@
+{
+  "castleRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "seraphCrown",
+      "heavenlySword",
+      "eternalAmulet"
+    ]
+  },
+  "rampartRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "emeraldCrown",
+      "goldenHeart",
+      "forestRing"
+    ]
+  },
+  "towerRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "stormCrown",
+      "lightningSceptre",
+      "titanCore"
+    ]
+  },
+  "infernoRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "hellCrown",
+      "doomBlade",
+      "demonHeart"
+    ]
+  },
+  "necropolisRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "deadCrown",
+      "eternalBook",
+      "soulAmulet"
+    ]
+  },
+  "dungeonRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "blackCrown",
+      "bloodyClaw",
+      "abyssHeart"
+    ]
+  },
+  "strongholdRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "colossusHelm",
+      "ancestralClaws",
+      "titanBelt"
+    ]
+  },
+  "fortressRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "hydraCrown",
+      "ancientFang",
+      "marshAmulet"
+    ]
+  },
+  "confluxRegalia": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "fireCrown",
+      "phoenixFeather",
+      "rebirthCrystal"
+    ]
+  },
+  "ancientHeart": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "faerieEye",
+      "rustFang",
+      "crystalScale",
+      "azureHorn"
+    ]
+  },
+  "abyssCompass": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "hunterNeedle",
+      "depthsLens",
+      "krakenTentacle"
+    ]
+  },
+  "eternalEngineCore": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "dawnRotor",
+      "titanPiston",
+      "masterCoil"
+    ]
+  },
+  "eternalWinterHorn": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "ancestorTusk",
+      "skaldMouthpiece",
+      "frostNail"
+    ]
+  },
+  "bloodMoonNecklace": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "spiderQueenFang",
+      "huntressChain",
+      "eclipseStone"
+    ]
+  },
+  "exilesLantern": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "survivorsFlame",
+      "liberatedShackles",
+      "lastHopeCrystal"
+    ]
+  },
+  "runicKingsLegacy": {
+    "slot": "MISC",
+    "fusedComponents": true,
+    "components": [
+      "mountainLordsCrown",
+      "primordialForgeHammer",
+      "nidhoggHeart"
+    ]
+  }
+}

@@ -1,3 +1,4 @@
+# ARCHIWUM: wycofany wariant osobnej panoramy. Nie używać do produkcji.
 # Technical diagrams only. No original art is embedded.
 def start(w,h):
  global parts

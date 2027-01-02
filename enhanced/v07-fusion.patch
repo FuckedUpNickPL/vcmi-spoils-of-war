@@ -1,0 +1,93 @@
+--- a/lib/entities/artifact/ArtifactUtils.h
++++ b/lib/entities/artifact/ArtifactUtils.h
+@@ -8,17 +8,21 @@
+  *
+  */
+ #pragma once
++#include <optional>
+ 
+ #include "../../constants/EntityIdentifiers.h"
+ 
+ VCMI_LIB_NAMESPACE_BEGIN
+ 
+ class CGHeroInstance;
++class CArtifact;
+ class CArtifactSet;
+ struct ArtSlotInfo;
+ 
+ namespace ArtifactUtils
+ {
++	// PRE_FIRST signals a full set of accessory slots. No value means native placement.
++	DLL_LINKAGE std::optional<ArtifactPosition> kingdomFusionSlot(const CArtifactSet & holder, ArtifactPosition clicked, const CArtifact & result);
+ 	DLL_LINKAGE bool checkIfSlotValid(const CArtifactSet & artSet, const ArtifactPosition & slot);
+ 	DLL_LINKAGE ArtifactPosition getArtAnyPosition(const CArtifactSet * target, const ArtifactID & aid);
+ 	DLL_LINKAGE ArtifactPosition getArtEquippedPosition(const CArtifactSet * target, const ArtifactID & aid);
+--- a/lib/entities/artifact/ArtifactUtils.cpp
++++ b/lib/entities/artifact/ArtifactUtils.cpp
+@@ -22,6 +22,34 @@
+ #include <vcmi/spells/Spell.h>
+ 
+ VCMI_LIB_NAMESPACE_BEGIN
++
++std::optional<ArtifactPosition> ArtifactUtils::kingdomFusionSlot(const CArtifactSet & holder, ArtifactPosition clicked, const CArtifact & result)
++{
++	if(!result.isFused() || result.getModScope() != "kingdom-evolution" || !isSlotEquipment(clicked))
++		return std::nullopt;
++
++	const auto & slots = result.getPossibleSlots().at(holder.bearerType());
++	if(slots.size() != 5 || !vstd::contains(slots, ArtifactPosition::MISC1))
++		return std::nullopt;
++	if(vstd::contains(slots, clicked))
++		return clicked;
++
++	// Match the component selection used by visitAssembledArtifact, including duplicate inventory items.
++	CArtifactFittingSet fitting(holder);
++	for(const auto * part : result.getConstituents())
++	{
++		const auto pos = fitting.getArtPos(part->getId(), false, false);
++		if(pos == ArtifactPosition::PRE_FIRST)
++			return ArtifactPosition::PRE_FIRST;
++		fitting.lockSlot(pos);
++		if(vstd::contains(slots, pos))
++			return pos;
++	}
++	for(const auto & slot : slots)
++		if(holder.isPositionFree(slot))
++			return slot;
++	return ArtifactPosition::PRE_FIRST;
++}
+ 
+ DLL_LINKAGE bool ArtifactUtils::checkIfSlotValid(const CArtifactSet & artSet, const ArtifactPosition & slot)
+ {
+--- a/lib/gameState/GameStatePackVisitor.cpp
++++ b/lib/gameState/GameStatePackVisitor.cpp
+@@ -995,7 +995,12 @@
+ 	}
+ 
+ 	// Find a slot for combined artifact
+-	if(ArtifactUtils::isSlotEquipment(pack.al.slot) && ArtifactUtils::isSlotBackpack(*slotsInvolved.begin()))
++	if(const auto target = ArtifactUtils::kingdomFusionSlot(*artSet, pack.al.slot, *builtArt))
++	{
++		assert(*target != ArtifactPosition::PRE_FIRST);
++		pack.al.slot = *target;
++	}
++	else if(ArtifactUtils::isSlotEquipment(pack.al.slot) && ArtifactUtils::isSlotBackpack(*slotsInvolved.begin()))
+ 	{
+ 		pack.al.slot = ArtifactPosition::BACKPACK_START;
+ 	}
+--- a/server/CGameHandler.cpp
++++ b/server/CGameHandler.cpp
+@@ -3036,7 +3036,12 @@
+ 		{
+ 			COMPLAIN_RET("assembleArtifacts: It's impossible to assemble requested artifact!");
+ 		}
+-		if(!destArtifact->canBePutAt(hero, artifactSlot, true)
++		if(const auto target = ArtifactUtils::kingdomFusionSlot(*hero, artifactSlot, *combinedArt))
++		{
++			if(*target == ArtifactPosition::PRE_FIRST)
++				COMPLAIN_RET("No free accessory slot for this fused artifact.");
++		}
++		else if(!destArtifact->canBePutAt(hero, artifactSlot, true)
+ 			&& !destArtifact->canBePutAt(hero, ArtifactPosition::BACKPACK_START, true))
+ 		{
+ 			COMPLAIN_RET("assembleArtifacts: It's impossible to give the artholder requested artifact!");

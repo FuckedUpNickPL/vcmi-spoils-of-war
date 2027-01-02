@@ -1,3 +1,5 @@
+> ARCHIWUM. Projekt wycofany. Obowiązuje ASSETS.md oraz TEST_PLAN.md.
+
 # Castle • plan pilotażu
 
 ## Jak czytać pliki

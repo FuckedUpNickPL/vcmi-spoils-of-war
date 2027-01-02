@@ -1,6 +1,6 @@
 # Interfejs bohatera
 
-files.csv zawiera 42 eksporty z nazwami i ścieżkami. Każdy PNG jest osobnym obrazem. Bez tekstu, klawiszy, ozdobnego panelu i obramowania oryginalnego UI.
+files.csv zawiera 33 eksporty z nazwami i ścieżkami. Każdy PNG jest osobnym obrazem. Bez tekstu, klawiszy, ozdobnego panelu i obramowania oryginalnego UI.
 
 | Zastosowanie | Wymiary 1× | Źródło |
 |---|---|---|
@@ -10,7 +10,7 @@ files.csv zawiera 42 eksporty z nazwami i ścieżkami. Każdy PNG jest osobnym o
 | Portret mały | 48×32 | GUIClasses, PortraitsSmall i siatka wyboru |
 | Portret duży | 58×64 | CHeroOverview i obszar portretu CHeroWindow |
 
-To wymiary pól i standardów UI. Pliki HPS/HPL z konkretnej instalacji wymagają pomiaru, zwłaszcza dla portretów modowych. Nie nadpisywać wrodzonej specjalizacji. Nowa ikona wymaga dodatkowego elementu UI. Inżynieria ma zachować ten sam motyw na wszystkich poziomach, z rosnącą złożonością, rozpoznawalny na 32×32. Nie dodawać cyfr ani gwiazdek rangi do umiejętności.
+W bitmaps/ potwierdzono HPS 48×32 oraz HPL 58×64 dla 000KN i 129MK. Nie ma gwarantowanego pustego pasa wewnątrz wszystkich twarzy. Portrety modowe wymagają osobnego sprawdzenia. Nie nadpisywać wrodzonej specjalizacji. Nowa ikona wymaga dodatkowego elementu UI. Inżynieria ma zachować ten sam motyw na wszystkich poziomach, z rosnącą złożonością, rozpoznawalny na 32×32. Nie dodawać cyfr ani gwiazdek rangi do umiejętności.
 
 ## Rangi • wymagania dla nowej warstwy
 
