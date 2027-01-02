@@ -16,6 +16,12 @@ jobs:
           persist-credentials: false
       - run: bash kingdom/tests/run.sh
       - run: g++ -std=c++17 -Wall -Wextra -Werror enhanced/test_rules.cpp -o /tmp/regression && /tmp/regression
+      - name: Validate distribution contents
+        run: |
+          staging="$(mktemp -d)"
+          mkdir "$staging/Mods"
+          touch "$staging/CMakeLists.txt"
+          python3 kingdom/distribution/prepare.py "$staging"
   engine:
     needs: rules
     runs-on: ubuntu-24.04

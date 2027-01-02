@@ -1,0 +1,13 @@
+{
+  "name": "Łupy Wojenne — menu PL",
+  "description": "Statyczne menu główne Dziedzictwa Królestw dla profilu WoG.",
+  "author": "VCMI Enhanced",
+  "version": "0.7.0",
+  "modType": "Interface",
+  "depends": [
+    "wake-of-gods.mainmenu"
+  ],
+  "compatibility": {
+    "min": "1.7.3"
+  }
+}

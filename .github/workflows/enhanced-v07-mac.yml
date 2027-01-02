@@ -1,0 +1,96 @@
+name: Enhanced v0.7 Intel (test DMG)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/enhanced-v0.7'
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "12.0"
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/checkout@v6
+        with:
+          repository: vcmi/vcmi
+          ref: d9c2c7e95cc6ca2aeabd7dd002a84f9edbcdf67e
+          path: vcmi
+          submodules: false
+
+      - name: Test rules and stage Kingdom content
+        run: |
+          bash enhanced/check.sh vcmi
+          bash kingdom/tests/run.sh
+          bash kingdom/apply.sh vcmi
+          python3 kingdom/distribution/prepare.py vcmi
+
+      - name: Fetch required submodules
+        working-directory: vcmi
+        run: |
+          git submodule update --init --recursive --depth 1 AI/FuzzyLite dependencies launcher/lib/innoextract test/googletest
+
+      - name: Select Xcode
+        run: |
+          echo "DEVELOPER_DIR=/Applications/Xcode_16.2.app/Contents/Developer" >> "$GITHUB_ENV"
+
+      - name: Install dependencies
+        working-directory: vcmi
+        run: |
+          pipx install conan
+          source CI/install_conan_dependencies.sh dependencies-mac-intel
+          conan profile detect
+          conan install . --output-folder=conan-generated --build=never \
+            --profile=dependencies/conan_profiles/macos-intel \
+            --profile=dependencies/conan_profiles/base/apple-system
+
+      - name: Configure
+        working-directory: vcmi
+        run: |
+          cmake --preset macos-conan-ninja-release \
+            -DCMAKE_OSX_ARCHITECTURES=x86_64 \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0 \
+            -DENABLE_DISCORD=OFF
+
+      - name: Build
+        working-directory: vcmi
+        run: cmake --build --preset macos-conan-ninja-release --parallel 3
+
+      - name: Package DMG
+        working-directory: vcmi/out/build/macos-conan-ninja-release
+        run: cpack -C Release -G DragNDrop -D CPACK_PACKAGE_FILE_NAME=VCMI-1.7.3-Enhanced-v0.7-Intel-test
+
+      - name: Check packaged Intel executables
+        working-directory: vcmi/out/build/macos-conan-ninja-release
+        run: |
+          mount=$(mktemp -d)
+          hdiutil attach VCMI-1.7.3-Enhanced-v0.7-Intel-test.dmg -readonly -nobrowse -mountpoint "$mount"
+          trap 'hdiutil detach "$mount"' EXIT
+          count=0
+          while IFS= read -r -d '' exe; do
+            if file "$exe" | grep -q 'Mach-O.*executable'; then
+              echo "$exe"
+              test "$(lipo -archs "$exe")" = x86_64
+              xcrun vtool -show-build "$exe" | grep -E 'minos 12[.]0(\.0)?$'
+              count=$((count+1))
+            fi
+          done < <(find "$mount" -type f -path '*/Contents/MacOS/*' -print0)
+          test "$count" -ge 4
+          for name in vcmiclient vcmiserver vcmieditor vcmilauncher; do
+            test -x "$mount/VCMI.app/Contents/MacOS/$name"
+          done
+          mods="$mount/VCMI.app/Contents/Resources/Data/Mods"
+          test -f "$mods/kingdom-evolution/Content/config/artifacts.json"
+          test -f "$mods/kingdom-evolution/Documentation/Ksiega_Krolestw.epub"
+          test -f "$mods/ke07-menu-pl/Content/Data/ke07/menu/main_pl.png"
+          shasum -a 256 VCMI-1.7.3-Enhanced-v0.7-Intel-test.dmg
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VCMI-1.7.3-Enhanced-v0.7-Intel-test
+          path: vcmi/out/build/macos-conan-ninja-release/VCMI-1.7.3-Enhanced-v0.7-Intel-test.dmg
+          if-no-files-found: error

@@ -84,3 +84,11 @@ Sprawdzono lokalnie klienta i serwer na 1.7.3. Interfejs ukrywa niedostępne fuz
 
 ## Zatwierdzone A–C
 49 składników, 16 fuzji MISC. Klasy MAJOR/RELIC, wartości 5000/10000 i sumy 15000/40000. W Utopii jedno zastąpienie z szansą 0/5/15/30%, najpierw zestaw potem część. Bank 20% bez smoków w modelu, do powiązania z listą obiektów. Testy rozkładu, walidacja 65 definicji, manifestu i 195 referencji, prywatny staging 228 grafik. Nadal wymagane efekty w grze, integracja pozostałych mechanik i testy zapisów przed DMG.
+
+## Materiały PL i menu
+Sprawdzono integralność pełnej paczki Księgi Królestw, 16 ilustracji odpowiada numerom kompletów, EPUB identyczny z osobnym załącznikiem. Przewodnik i krótki opis launchera odłożono lokalnie do przeglądu przed wydaniem. Teksty opisują zakres docelowy, a stan wdrożenia wynika z kodu i testów. ZIP menu i opisów przekracza limit transferu załącznika 32 MiB. Do sprawdzenia przede wszystkim statyczne tło RGB 800 × 600 i teksty lub manifest tej paczki.
+
+Otrzymano KE07_Menu_PL.ora. Kompozyt 3200 × 2400 z trzema warstwami źródłowymi (ilustracja, tytuł, motto) wyeksportowano do PNG RGB 800 × 600. Prywatna paczka KE07_Menu_PL.zip zawiera opcjonalny motyw ke07-menu-pl dla WoG, z zależnością wake-of-gods.mainmenu i bez nakładki ACREDIT.SMK. Porównano polecenia przycisków i pozostałe ekrany z konfiguracją WoG 9.1.82. Manifest, plik obrazu i ZIP zweryfikowane. Test w launcherze Mac, w tym z lokalnym WoG 9.1.77, pozostaje otwarty. Dostarczony opis PL identyczny z wersją Księgi Królestw.
+
+## Pakowanie v0.7 na GitHubie
+Dystrybucja obejmuje statyczne menu PL, 65 artefaktów i ich 195 grafik, EPUB i opis PL. Skrypt zweryfikowano lokalnie, CI sprawdza pakowanie przy pushu. Workflow macOS Intel jest uruchamiany ręcznie i kontroluje zawartość DMG oraz x86_64 i minimum 12.0. Kod zawiera definicje, fuzję i nagrodę Utopii. Premie bojowe, pozostałe mechaniki Kingdom oraz pełny test zapisów i rozgrywki pozostają do integracji i weryfikacji. Nie zbudowano finalnego DMG.
